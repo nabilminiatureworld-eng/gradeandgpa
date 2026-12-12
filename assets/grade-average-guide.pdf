@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 886 >>
+stream
+BT /F1 18 Tf 56 760 Td (Grade Average Guide - Simple Mean of Equal Grades) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Average grade = sum of percentage grades / number of grades.) Tj 0 -20 Td (Example: 88 + 92 + 79 + 95 + 84 = 438; 438 / 5 = 87.6%, a B+ [plus/minus].) Tj 0 -20 Td (Every grade counts the same. Blank rows are ignored; a typed 0 counts in full.) Tj 0 -20 Td (Median of the example [sorted 79, 84, 88, 92, 95] is 88; range is 95 - 79 = 16.) Tj 0 -20 Td (Dropping the lowest [79]: 359 / 4 = 89.75%. Remove it from total AND count.) Tj 0 -20 Td (Next score needed = target x [grades + 1] - current total.) Tj 0 -20 Td (From 438 over 5: average 85% needs 72 next; 88% needs 90; 90% needs 102.) Tj 0 -20 Td (Plus/minus scale: A+ 97, A 93, A- 90, B+ 87, B 83, B- 80, C+ 77, C 73, C- 70,) Tj 0 -20 Td (D+ 67, D 63, D- 60, F below 60. Syllabus cutoffs are the final authority.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 710 >>
+stream
+BT /F1 18 Tf 56 760 Td (When a Simple Average Is the Wrong Method) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Weighted categories: homework 95% at 20% + tests 78% at 80% = 81.4%,) Tj 0 -20 Td (not the simple average 86.5%. Use a weighted calculator.) Tj 0 -20 Td (Different point totals: 9/10 and 60/100 average 75% as percentages, but) Tj 0 -20 Td (69/110 = 62.73% by points. Use a points calculator.) Tj 0 -20 Td (Letter grades: average grade points [A=4, B=3, C=2, D=1, F=0],) Tj 0 -20 Td (weighted by credits for GPA. A, B, A, C, B = 16.0 / 5 = 3.2.) Tj 0 -20 Td (Sources: NIST SP 1500-28 mean/median definitions; NCES High School) Tj 0 -20 Td (Transcript Studies grade points. Both accessed 12 Dec 2026.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000001184 00000 n 
+0000001310 00000 n 
+0000002071 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2141
+%%EOF

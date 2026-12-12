@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 678 >>
+stream
+BT /F1 18 Tf 56 760 Td (Class Grade Tracker - One Class, Every Category) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Formula: class grade = sum[category average x weight] / total weight.) Tj 0 -20 Td (Example: Homework 93x15 + Quizzes 82x20 + Tests 87x40 + Project 90x10) Tj 0 -20 Td (+ Final 85x15 = 8,690 / 100 = 86.9%, a B [B+ starts at 87%].) Tj 0 -20 Td (Weights for a finished grade total 100%, final row included.) Tj 0 -20 Td (Total under 100% = so-far grade or a missing category. Check the syllabus.) Tj 0 -20 Td (Plus/minus scale: A+ 97, A 93, A- 90, B+ 87, B 83, B- 80, C+ 77, C 73,) Tj 0 -20 Td (C- 70, D+ 67, D 63, D- 60, F below 60. Letter from exact percentage.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 776 >>
+stream
+BT /F1 18 Tf 56 760 Td (Leverage Table + Tracker Rows [print and fill in]) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (One extra point on a category average lifts the class grade by weight/100:) Tj 0 -20 Td (Tests 40% -> +0.40 | Quizzes 20% -> +0.20 | Homework/Final 15% -> +0.15) Tj 0 -20 Td (Project 10% -> +0.10. Five extra points: +2.0, +1.0, +0.75, +0.5.) Tj 0 -20 Td (Category ______ Average ____% Weight ____% | Category ______ Average ____%) Tj 0 -20 Td (Weight ____% | Category ______ Average ____% Weight ____% | Final ____%) Tj 0 -20 Td (Missing work usually counts as zero inside its category; excused work is) Tj 0 -20 Td (left out. NCES: A=4 B=3 C=2 D=1 F=0; grading not standardised across) Tj 0 -20 Td (schools/teachers [NCES HSTS, accessed 12 December 2026].) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000976 00000 n 
+0000001102 00000 n 
+0000001929 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1999
+%%EOF

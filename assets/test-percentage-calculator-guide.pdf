@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 458 >>
+stream
+BT /F1 18 Tf 56 760 Td (Test Percentage Guide - Formula and Fractions) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Test % = earned / possible x 100. Wrong = total - correct.) Tj 0 -20 Td (15/20 = 75% [C]   16/20 = 80% [B-]  11/13 = 84.62% [B]) Tj 0 -20 Td (12/15 = 80% [B-]  10/12 = 83.33% [B] 11/15 = 73.33% [C]) Tj 0 -20 Td (10/15 = 66.67% [D] 14/20 = 70% [C-] 13/15 = 86.67% [B]) Tj 0 -20 Td (Letters: common plus/minus scale [A- 90, B+ 87, B 83, B- 80].) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 464 >>
+stream
+BT /F1 18 Tf 56 760 Td (Can-Miss, Points and Rounding) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Correct needed = round UP [target % x total / 100].) Tj 0 -20 Td (For 90% on 35 questions: 32 correct needed, so 3 can be missed.) Tj 0 -20 Td (Different-value questions: add points, never average percentages.) Tj 0 -20 Td (89.5% exact is B+; rounded first it is 90%, an A-. Policy decides.) Tj 0 -20 Td (Checked 12 Dec 2026. Teacher scale and pass mark are final.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000756 00000 n 
+0000000882 00000 n 
+0000001397 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1467
+%%EOF

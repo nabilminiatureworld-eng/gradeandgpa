@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 666 >>
+stream
+BT /F1 18 Tf 56 760 Td (CGPA to Percentage Chart - Three Rules Side by Side) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (CGPA    CBSE x9.5    x10     [CGPA-0.75] x10) Tj 0 -20 Td (10.0      95.0       100          92.5) Tj 0 -20 Td ( 9.5      90.25       95          87.5) Tj 0 -20 Td ( 9.0      85.5        90          82.5) Tj 0 -20 Td ( 8.5      80.75       85          77.5) Tj 0 -20 Td ( 8.0      76.0        80          72.5) Tj 0 -20 Td ( 7.5      71.25       75          67.5) Tj 0 -20 Td ( 7.0      66.5        70          62.5) Tj 0 -20 Td ( 6.0      57.0        60          52.5) Tj 0 -20 Td (There is no universal formula. Your institution rule decides.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 713 >>
+stream
+BT /F1 18 Tf 56 760 Td (Which Rule Is Mine - Checklist and Reverse Lookup) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (CBSE school CGPA [legacy CCE marksheet]: x9.5 indicative.) Tj 0 -20 Td (University CGPA: the rule on your grade card or ordinance.) Tj 0 -20 Td (Form names a multiplier: use the form's rule, state it.) Tj 0 -20 Td (No rule printed: ask the registrar; label any estimate.) Tj 0 -20 Td (Reverse: CGPA = % / multiplier [undo offset first].) Tj 0 -20 Td (87.4 / 9.5 = 9.2 CGPA.   76 / 9.5 = 8.0 CGPA.) Tj 0 -20 Td (For forms: Percentage = ______ by rule ______ [state both].) Tj 0 -20 Td (CGPA to 4.0 GPA: no official table; 8.5 -> 3.40 is an) Tj 0 -20 Td (estimate only. Checked 12 December 2026.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000964 00000 n 
+0000001090 00000 n 
+0000001854 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1924
+%%EOF

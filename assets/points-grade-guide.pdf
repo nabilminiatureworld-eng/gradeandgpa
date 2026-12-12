@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 909 >>
+stream
+BT /F1 18 Tf 56 760 Td (Points Grade Guide - Total Points to Percentage and Letter) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Grade [%] = total points earned / total points possible x 100.) Tj 0 -20 Td (Example: 45/50 + 38/40 + 17/20 + 92/100 = 192 of 210 = 91.43%, an A-.) Tj 0 -20 Td (32 out of 35 points is the same ratio: 91.43%, an A- [A on a 10-point scale].) Tj 0 -20 Td (Do not average the percentages: 90, 95, 85, 92 average 90.5%, not 91.43%.) Tj 0 -20 Td (Extra credit: add bonus to points earned only. +5 gives 197/210 = 93.81%, an A.) Tj 0 -20 Td (Missing work due: 0 earned, full possible. Dropped work: remove both columns.) Tj 0 -20 Td (Grade so far divides by points graded so far, not the whole course total.) Tj 0 -20 Td (Plus/minus scale: A+ 97, A 93, A- 90, B+ 87, B 83, B- 80, C+ 77, C 73, C- 70,) Tj 0 -20 Td (D+ 67, D 63, D- 60, F below 60. Syllabus cutoffs are the final authority.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 805 >>
+stream
+BT /F1 18 Tf 56 760 Td (Points Needed per Letter + 1,000-Point Class) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Points needed in all = letter cutoff x total class points.) Tj 0 -20 Td (100 points: A 93, A- 90, B+ 87, B 83.  500 points: A 465, A- 450, B+ 435, B 415.) Tj 0 -20 Td (1,000 points: A 930, A- 900, B+ 870, B 830, B- 800, C 730, D- 600.) Tj 0 -20 Td (Still needed = points needed in all - points earned so far.) Tj 0 -20 Td (Example: 610 earned, 300 left, 1,000-point class: A- needs 290 of 300 [96.7%].) Tj 0 -20 Td (One point = 100 / total points: 0.48% in 210 points, 0.1% in 1,000 points.) Tj 0 -20 Td (Grade points for GPA are different: A=4, B=3, C=2, D=1, F=0 [NCES].) Tj 0 -20 Td (Sources: NCES High School Transcript Studies; NIST SP 1500-28.) Tj 0 -20 Td (Both accessed 12 Dec 2026.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000001207 00000 n 
+0000001333 00000 n 
+0000002189 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2259
+%%EOF

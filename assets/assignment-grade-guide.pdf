@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 720 >>
+stream
+BT /F1 18 Tf 56 760 Td (Assignment Grade Guide - Percentage and Course Impact) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Assignment grade [%] = points earned / points possible x 100.) Tj 0 -20 Td (Preset: 43 of 50 = 86%, a B on the common plus/minus scale [B from 83, B+ from 87].) Tj 0 -20 Td (Course contribution = grade x weight / 100. At 10% weight: 86 x 10 / 100 = 8.6) Tj 0 -20 Td (of the 10 possible course points - 1.4 points below a perfect score.) Tj 0 -20 Td (One raw point = 100 / points possible percentage points [2 points on a 50-point task].) Tj 0 -20 Td (Points needed: A- [90%] = 45/50, B+ [87%] = 43.5/50, B [83%] = 41.5/50.) Tj 0 -20 Td (Weight unknown? Set it to 0 for percentage and letter only.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 831 >>
+stream
+BT /F1 18 Tf 56 760 Td (Rubrics, Late Penalties, Extra Credit and Categories) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Rubric: add criteria first - 17/20 + 26/30 + 27/30 + 18/20 = 88/100 = 88%.) Tj 0 -20 Td (Do not average unequal criterion percentages; bigger criteria count more.) Tj 0 -20 Td (Late penalty: 10% of score turns 86% into 77.4%; 10 points off makes 76%.) Tj 0 -20 Td (Extra credit counts in full here: 52/50 = 104%, worth 10.4 points at 10% weight.) Tj 0 -20 Td (Inside a category the weight is shared: 20% homework / 8 items = 2.5% each.) Tj 0 -20 Td (Missing zero on a 10% assignment loses all 10 course points; 50% recovers 5.) Tj 0 -20 Td (Sources: Canvas assignment-group weighting guide; UChicago Canvas weighting) Tj 0 -20 Td (guide, accessed 12 Dec 2026. Teacher scale and policy decide official grades.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000001018 00000 n 
+0000001144 00000 n 
+0000002026 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2096
+%%EOF

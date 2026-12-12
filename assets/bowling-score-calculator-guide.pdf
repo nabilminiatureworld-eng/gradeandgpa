@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 547 >>
+stream
+BT /F1 18 Tf 56 760 Td (Bowling Score Sheet - Ten Frames) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Frame   1    2    3    4    5    6    7    8    9    10) Tj 0 -20 Td (Balls  ___  ___  ___  ___  ___  ___  ___  ___  ___  _____) Tj 0 -20 Td (Total  ___  ___  ___  ___  ___  ___  ___  ___  ___  _____) Tj 0 -20 Td (Notation: X strike, / spare, - miss, F foul [0 pins].) Tj 0 -20 Td (Open frame = its pins. Spare = 10 + next ball.) Tj 0 -20 Td (Strike = 10 + next two balls. 10th = sum of its balls.) Tj 0 -20 Td (Perfect game = 12 strikes = 300.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 607 >>
+stream
+BT /F1 18 Tf 56 760 Td (Average and Handicap Worksheet) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Average = total pins / games, fractions dropped.) Tj 0 -20 Td (Example: 1,845 / 12 = 153.75, recorded 153.) Tj 0 -20 Td (Handicap = percentage x [basis - average], fractions dropped.) Tj 0 -20 Td (Example: 90% of 220 with a 150 average = 0.9 x 70 = 63 pins.) Tj 0 -20 Td (Your league sets basis and percentage; 90% of 220 is an) Tj 0 -20 Td (example, not a universal rule. Report scratch separately.) Tj 0 -20 Td (Ten-pin only. Independent; not affiliated with USBC.) Tj 0 -20 Td (Checked 12 December 2026.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000845 00000 n 
+0000000971 00000 n 
+0000001629 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1699
+%%EOF

@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 666 >>
+stream
+BT /F1 18 Tf 56 760 Td (Course Grade Planner - Syllabus Components to Final Grade) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Formula: course grade = sum[component score x weight] / total weight.) Tj 0 -20 Td (Example: assignments 90 at 30%, midterm 78 at 30%, final 84 at 40%) Tj 0 -20 Td (= 27 + 23.4 + 33.6 = 84%, a B [3.0 grade points].) Tj 0 -20 Td (Grade so far = points earned / weight graded: 50.4 / 60 = 84% before the final.) Tj 0 -20 Td (Plus/minus scale: A+ 97, A 93, A- 90, B+ 87, B 83, B- 80, C+ 77, C 73,) Tj 0 -20 Td (C- 70, D+ 67, D 63, D- 60, F below 60. Your syllabus scale rules.) Tj 0 -20 Td (Source: common US scale, checked 12 December 2026.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 825 >>
+stream
+BT /F1 18 Tf 56 760 Td (Needed on the Final + Credit-Hour GPA Consequence) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Needed = [target - points earned] / final weight.) Tj 0 -20 Td (Preset course [50.4 earned, 40% final]: A- 90 needs 99, B+ 87 needs 91.5,) Tj 0 -20 Td (B 83 needs 81.5, B- 80 needs 74, C 73 needs 56.5, pass 60 needs 24.) Tj 0 -20 Td (Floor with 0 on the final: 50.4%. Ceiling with 100: 90.4%.) Tj 0 -20 Td (GPA: quality points = grade points x credit hours. B [3.0] in a 3-credit) Tj 0 -20 Td (course = 9.0 quality points; in a 4-credit course = 12.0.) Tj 0 -20 Td (NCES: grade points A=4 B=3 C=2 D=1 F=0; cutoffs are not nationally) Tj 0 -20 Td (standardised [NCES High School Transcript Studies, accessed 12 Dec 2026].) Tj 0 -20 Td (Pass/fail, withdrawal, curve and repeat rules: registrar and syllabus.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000964 00000 n 
+0000001090 00000 n 
+0000001966 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2036
+%%EOF

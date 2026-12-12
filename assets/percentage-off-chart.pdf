@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 543 >>
+stream
+BT /F1 18 Tf 56 760 Td (Percentage Off Chart - Sale Price and Savings) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Savings = original price x percent / 100.) Tj 0 -20 Td (Sale price = original price - savings = price x [1 - percent/100].) Tj 0 -20 Td (Preset: $120 at 25% off saves $30, sale price $90 before tax.) Tj 0 -20 Td (Pay multipliers: 10% off pay 90%, 20% pay 80%, 25% pay 75%,) Tj 0 -20 Td (30% pay 70%, 40% pay 60%, 50% pay 50%, 75% pay 25%, 90% pay 10%.) Tj 0 -20 Td (On $100: 5%=$95, 15%=$85, 35%=$65, 60%=$40, 70%=$30, 80%=$20.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 710 >>
+stream
+BT /F1 18 Tf 56 760 Td (Stacked, Tax, Reverse and BOGO - The Traps) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Stacked discounts multiply: 25% then extra 10% = 0.75 x 0.90) Tj 0 -20 Td (= pay 67.5%, effective 32.5% off, not 35%. $120 -> $90 -> $81.) Tj 0 -20 Td (Tax here is on the sale price: 8% of $90 = $7.20, total $97.20.) Tj 0 -20 Td (Coupon tax treatment varies by state; no universal rule.) Tj 0 -20 Td (Reverse: original = sale / [1 - percent/100]. $90 / 0.75 = $120.) Tj 0 -20 Td (BOGO free [equal prices] = 50% off pair; BOGO 50% off = 25% off.) Tj 0 -20 Td (FTC Guides Against Deceptive Pricing, 16 CFR Part 233, checked) Tj 0 -20 Td (12 Dec 2026: a fictitious former price makes a false bargain.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000841 00000 n 
+0000000967 00000 n 
+0000001728 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1798
+%%EOF

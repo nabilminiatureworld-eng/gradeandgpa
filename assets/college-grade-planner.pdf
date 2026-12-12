@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 885 >>
+stream
+BT /F1 18 Tf 56 760 Td (College Grade Planner - One Course From Syllabus Weights) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Course grade = sum of [category score x category weight] / total weight entered.) Tj 0 -20 Td (Example: midterm 82 at 25% + final 88 at 35% + projects 91 at 25% + homework 94) Tj 0 -20 Td (at 15% = 20.5 + 30.8 + 22.75 + 14.1 = 88.15%, a B+ [plus/minus scale].) Tj 0 -20 Td (Simple average of the same scores is 88.75% - weighting matters because the) Tj 0 -20 Td (35% final pulls harder than the 15% homework.) Tj 0 -20 Td (Blank row = ungraded, excluded. Typed 0 = real zero, counts in full.) Tj 0 -20 Td (Weights not totalling 100% = grade so far on entered categories only.) Tj 0 -20 Td (Plus/minus scale: A+ 97, A 93, A- 90, B+ 87, B 83, B- 80, C+ 77, C 73, C- 70,) Tj 0 -20 Td (D+ 67, D 63, D- 60, F below 60. Syllabus cutoffs and rounding rules decide.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 924 >>
+stream
+BT /F1 18 Tf 56 760 Td (Before the Final + From Course Grade to GPA Points) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Preset before the final: 57.35 points earned over 65% weight = 88.23% so far, B+.) Tj 0 -20 Td (Floor with 0 on the final: 57.35% F. Ceiling with 100: 92.35% A-.) Tj 0 -20 Td (Needed on the 35% final: B+ 87 needs 84.7; A- 90 needs 93.3; A 93 needs 101.9) Tj 0 -20 Td ([out of reach without extra credit]. Needed = [target - earned] / final weight.) Tj 0 -20 Td (Sensitivity: 1 point on the final = 0.35 course points; homework = 0.15.) Tj 0 -20 Td (Letter to GPA: B+ = 3.3 grade points; quality points = 3.3 x credit hours) Tj 0 -20 Td ([9.9 at 3 credits, 13.2 at 4]. GPA = total quality points / total credit hours.) Tj 0 -20 Td (Sources: NCES High School Transcript Studies [nces.ed.gov] and UNC Asheville) Tj 0 -20 Td (Registrar [unca.edu], accessed 12 Dec 2026. Registrar tables differ; yours rules.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000001183 00000 n 
+0000001309 00000 n 
+0000002284 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2354
+%%EOF

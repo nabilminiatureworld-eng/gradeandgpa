@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 620 >>
+stream
+BT /F1 18 Tf 56 760 Td (Test Score Chart - Raw Score to Percentage and Letter) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Formula: test score [%] = points earned / points possible x 100.) Tj 0 -20 Td (Points missed = points possible - points earned. Example: 42 of 50 = 84%, a B, 8 missed.) Tj 0 -20 Td (Plus/minus scale used on the page: A+ 97, A 93, A- 90, B+ 87, B 83, B- 80,) Tj 0 -20 Td (C+ 77, C 73, C- 70, D+ 67, D 63, D- 60, F below 60.) Tj 0 -20 Td (Letter comes from the exact percentage; display rounds to one decimal.) Tj 0 -20 Td (Source: common US scale, checked 12 December 2026. Your school may differ.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 698 >>
+stream
+BT /F1 18 Tf 56 760 Td (Points Needed per Letter [50-point test] + Common Scores) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (A+ 48.5, A 46.5, A- 45, B+ 43.5, B 41.5, B- 40, C+ 38.5, C 36.5, C- 35,) Tj 0 -20 Td (D+ 33.5, D 31.5, D- 30. Any total: cutoff x points possible / 100, round up.) Tj 0 -20 Td (Common scores: 42/50 = 84% B; 34/40 = 85% B; 18/20 = 90% A-; 28/37 = 75.7% C;) Tj 0 -20 Td (37.5/45 = 83.3% B; 27/40 = 67.5% D+; 75/80 = 93.8% A.) Tj 0 -20 Td (Each point is worth 100 / points possible percentage points.) Tj 0 -20 Td (NCES: grade points A=4 B=3 C=2 D=1 F=0; cutoffs are not nationally standardised) Tj 0 -20 Td ([NCES High School Transcript Studies, accessed 12 December 2026].) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000918 00000 n 
+0000001044 00000 n 
+0000001793 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1863
+%%EOF

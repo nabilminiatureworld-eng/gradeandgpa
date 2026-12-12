@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 810 >>
+stream
+BT /F1 18 Tf 56 760 Td (Semester Grade Chart - Quarters + Exam) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Formula: semester grade = Q1 x w1 + Q2 x w2 + exam x we, divided by total weight.) Tj 0 -20 Td (Common example 40/40/20: 89 x 0.4 + 92 x 0.4 + 85 x 0.2 = 89.4%, a B+.) Tj 0 -20 Td (Other common examples: 45/45/10, 37.5/37.5/25, 50/50 no exam, trimester thirds.) Tj 0 -20 Td (Your handbook or syllabus split is the authority; there is no national standard.) Tj 0 -20 Td (Plus/minus scale: A+ 97, A 93, A- 90, B+ 87, B 83, B- 80, C+ 77, C 73, C- 70,) Tj 0 -20 Td (D+ 67, D 63, D- 60, F below 60. Letter from exact percentage.) Tj 0 -20 Td (Source: common US scale checked 12 December 2026; NCES grade points A=4 B=3) Tj 0 -20 Td (C=2 D=1 F=0, GPAs not standardized across schools [accessed 12 Dec 2026].) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 813 >>
+stream
+BT /F1 18 Tf 56 760 Td (Exam Score Needed [20% exam] + Worked Examples) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Needed = [target - banked points] / exam weight. Banked = Q1 x w1 + Q2 x w2.) Tj 0 -20 Td (Quarter average 95: need 70 for 90, 55 for 87, 35 for 83.) Tj 0 -20 Td (Quarter average 92: need 82 for 90, 67 for 87, 47 for 83.) Tj 0 -20 Td (Quarter average 90: need 90 for 90, 75 for 87, 55 for 83.) Tj 0 -20 Td (Quarter average 88: need 98 for 90, 83 for 87, 63 for 83.) Tj 0 -20 Td (Quarter average 85: 90 out of reach [110], need 95 for 87, 75 for 83.) Tj 0 -20 Td (Examples: 45/45/10 with 92/94/78 = 91.5% A-; trimester 78/84/90 = 84% B;) Tj 0 -20 Td (failed quarter 55/85/80 on 40/40/20 = 72% C-. Never enter 0 for an exam) Tj 0 -20 Td (you have not taken; leave the row out or type a trial score.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000001108 00000 n 
+0000001234 00000 n 
+0000002098 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2168
+%%EOF

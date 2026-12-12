@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 668 >>
+stream
+BT /F1 18 Tf 56 760 Td (Current Grade Tracker - Grade So Far) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Formula: current grade = sum[grade x weight] / sum[weights graded so far].) Tj 0 -20 Td (Divide by completed weight, not 100. Future work is left out, never entered as zero.) Tj 0 -20 Td (Example: Homework 95 [10], Quizzes 88 [15], Test 1 81 [20], Test 2 86 [20].) Tj 0 -20 Td (Weighted points 950 + 1,320 + 1,620 + 1,720 = 5,610. Current grade 5,610 / 65 = 86.3%, a B.) Tj 0 -20 Td (Weights not adding to 100% mid-term is correct: the rest is not graded yet.) Tj 0 -20 Td (Source: common US plus/minus scale, checked 12 December 2026. Your syllabus may differ.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 776 >>
+stream
+BT /F1 18 Tf 56 760 Td (Remaining Weight, Missing Work and Portal Checks) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Banked points in the example: 56.1. Remaining weight: 35. Final range 56.1% to 91.1%.) Tj 0 -20 Td (Average needed on the rest: 90% overall needs 96.9%; 87% needs 88.3%; 83% needs 76.9%.) Tj 0 -20 Td (Missing label with no score is often excluded; a recorded zero counts at full weight.) Tj 0 -20 Td (Zero instead of 86 on Test 2: 59.8%. Test 2 not graded yet and left out: 86.4%.) Tj 0 -20 Td (Portal mismatch checks: weights, missing policy, drops, excused, extra credit, rounding.) Tj 0 -20 Td (NCES: grade points A=4 B=3 C=2 D=1 F=0; cutoffs are not nationally standardised) Tj 0 -20 Td ([NCES High School Transcript Studies, accessed 12 December 2026].) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000966 00000 n 
+0000001092 00000 n 
+0000001919 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1989
+%%EOF

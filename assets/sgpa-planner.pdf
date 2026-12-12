@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 718 >>
+stream
+BT /F1 18 Tf 56 760 Td (SGPA Planner - Semester Grade Point Average by Credits) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (SGPA = sum of [grade points x credits] / total credits, one semester, 10-point scale.) Tj 0 -20 Td (Preset: Maths 9x4 + Physics 8x4 + Chemistry 9x3 + English 10x2 + CS 8x3) Tj 0 -20 Td (= 36 + 32 + 27 + 20 + 24 = 139 credit points / 16 credits = 8.69 SGPA.) Tj 0 -20 Td (UGC grade points: O 10, A+ 9, A 8, B+ 7, B 6, C 5, P 4, F 0, Ab 0.) Tj 0 -20 Td (Failed/absent: 0 points, credits still count. Non-credit courses: excluded.) Tj 0 -20 Td (Simple average of preset points is 8.8 - wrong, because credits differ.) Tj 0 -20 Td (Source: UGC Guidelines on Adoption of CBCS, accessed 12 Dec 2026.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 684 >>
+stream
+BT /F1 18 Tf 56 760 Td (SGPA to CGPA and Percentage - Institution Rules Decide) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (CGPA = total credit points all semesters / total credits all semesters.) Tj 0 -20 Td (Example: 8.0 over 20 credits + 9.0 over 24 credits = 376 / 44 = 8.55 CGPA.) Tj 0 -20 Td (Never average SGPAs unless every semester has identical credits.) Tj 0 -20 Td (Percentage: NO universal formula. For SGPA 8.69: x10 = 86.9%,) Tj 0 -20 Td ([SGPA - 0.75] x 10 = 79.4%, x9.5 = 82.5% [CBSE school CGPA rule,) Tj 0 -20 Td (Circular 24, 28 May 2010 - not a university SGPA rule].) Tj 0 -20 Td (Use the formula printed by YOUR university, or ask for a conversion certificate.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000001016 00000 n 
+0000001142 00000 n 
+0000001877 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1947
+%%EOF

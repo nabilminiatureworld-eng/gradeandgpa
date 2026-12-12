@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 918 >>
+stream
+BT /F1 18 Tf 56 760 Td (Attendance Tracker Sheet - Four-Week P/A/T/E Grid) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Name: ____________  Class / subject: ____________  Month: ____________  Target: ______%) Tj 0 -20 Td (Codes: P = present, A = absent, T = tardy/late, E = excused absence. Leave holidays and cancelled sessions blank - they count in neither total.) Tj 0 -20 Td (Week 1:  Mon ___  Tue ___  Wed ___  Thu ___  Fri ___   Present ___ / Held ___ = ______%) Tj 0 -20 Td (Week 2:  Mon ___  Tue ___  Wed ___  Thu ___  Fri ___   Present ___ / Held ___ = ______%) Tj 0 -20 Td (Week 3:  Mon ___  Tue ___  Wed ___  Thu ___  Fri ___   Present ___ / Held ___ = ______%) Tj 0 -20 Td (Week 4:  Mon ___  Tue ___  Wed ___  Thu ___  Fri ___   Present ___ / Held ___ = ______%) Tj 0 -20 Td (Month total: Present ______ / Held ______ x 100 = ______% attendance. Check each subject separately as well as the overall figure.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 1005 >>
+stream
+BT /F1 18 Tf 56 760 Td (Attendance Formulas, Target Table and Chronic-Absence Line) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Attendance % = classes attended / total classes held x 100. Example: 42 / 50 x 100 = 84%.) Tj 0 -20 Td (Below target: classes to attend in a row = [target x total  100 x attended] / [100  target], rounded up. From 42 of 50 to 90%: [4500  4200] / 10 = 30 classes; 72 / 80 = 90%.) Tj 0 -20 Td (At or above target: classes you can miss = [100 x attended  target x total] / target, rounded down. At 45 of 50 with a 75% target: 10 classes; 45 / 60 = 75%.) Tj 0 -20 Td (Of 180 school days: 90% = attend 162, miss at most 18. Missing 10% or more [about 18 days, roughly two a month] is chronic absenteeism, excused or unexcused - U.S. Department of Education and Attendance Works definition, accessed 12 December 2026.) Tj 0 -20 Td (Your school or course handbook sets your real target and excused-absence rules. This sheet does the arithmetic; the school record is the official one.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000001216 00000 n 
+0000001342 00000 n 
+0000002399 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2469
+%%EOF

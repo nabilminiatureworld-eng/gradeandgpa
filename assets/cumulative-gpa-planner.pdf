@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 513 >>
+stream
+BT /F1 18 Tf 56 760 Td (Cumulative GPA Planner) Tj /F1 11 Tf 0 -20 Td (Calculator: https://gradeandgpa.com/cumulative-gpa-calculator/) Tj 0 -20 Td () Tj 0 -20 Td (Previous GPA ____ x GPA credits ____ = ____ quality points) Tj 0 -20 Td (This term: course / grade / credits / quality points) Tj 0 -20 Td (____  ____  ____  ____) Tj 0 -20 Td (____  ____  ____  ____) Tj 0 -20 Td (____  ____  ____  ____) Tj 0 -20 Td (New cumulative GPA = [previous quality points + new quality points] / all GPA credits = ____) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 668 >>
+stream
+BT /F1 18 Tf 56 760 Td (Cumulative GPA Planner - Target and Term Tracker) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Target GPA ____  Credits still to take ____) Tj 0 -20 Td (Needed average = [target x all credits - quality points earned] / credits still to take = ____) Tj 0 -20 Td (Term / term GPA / GPA credits / quality points / cumulative GPA after term) Tj 0 -20 Td (____  ____  ____  ____  ____) Tj 0 -20 Td (____  ____  ____  ____  ____) Tj 0 -20 Td (____  ____  ____  ____  ____) Tj 0 -20 Td (Use GPA credits [GPA hours], not earned credits. Pass/fail and withdrawn courses normally stay out. Confirm retake, transfer and rounding rules with your registrar.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000811 00000 n 
+0000000937 00000 n 
+0000001656 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1726
+%%EOF

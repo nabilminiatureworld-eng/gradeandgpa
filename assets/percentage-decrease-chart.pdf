@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 703 >>
+stream
+BT /F1 18 Tf 56 760 Td (Percentage Decrease Chart - Formula and Worked Example) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Percentage decrease = [starting value - ending value] / starting value x 100.) Tj 0 -20 Td (Preset: 80 to 60. Difference 20. 20 / 80 x 100 = 25% decrease. 75% remains.) Tj 0 -20 Td (Always divide by the STARTING value: 20 / 60 = 33.33% is the increase back,) Tj 0 -20 Td (not the decrease. Equal values = 0%. Ending at zero = 100% decrease.) Tj 0 -20 Td (Starting at zero: undefined [division by zero] - report the absolute change.) Tj 0 -20 Td (Source: U.S. Bureau of Labor Statistics, Calculating percent changes) Tj 0 -20 Td ([last modified 9 Feb 2023], accessed 12 Dec 2026.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 712 >>
+stream
+BT /F1 18 Tf 56 760 Td (Reverse, Successive and Look-Alike Percentages) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Decrease a number: new = start x [1 - percent/100]. 80 less 25% = 80 x 0.75 = 60.) Tj 0 -20 Td (Reverse: original = ending / [1 - percent/100]. 60 after 25% off: 60/0.75 = 80.) Tj 0 -20 Td (Successive: multiply remainders. 20% then 10%: 0.80 x 0.90 = 0.72 = 28% total,) Tj 0 -20 Td (not 30%. Recovery: a 25% fall needs a 33.33% rise to get back.) Tj 0 -20 Td (80 vs 60: decrease 25%, signed change -25%, percentage difference 28.57%) Tj 0 -20 Td ([divide by the average, 70]. A rate 80% to 60% falls 20 percentage points,) Tj 0 -20 Td (which is a 25% relative decrease. State which one you mean.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000001001 00000 n 
+0000001127 00000 n 
+0000001890 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1960
+%%EOF

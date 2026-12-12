@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 713 >>
+stream
+BT /F1 18 Tf 56 760 Td (Percentage Grade Chart - Score to Percentage and Letter) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Formula: percentage grade = score you got / total possible score x 100. Example: 38 / 50 x 100 = 76% = C [12 points missed].) Tj 0 -20 Td (Plus/minus scale: A+ 97-100%, A 93-96%, A 90-92%, B+ 87-89%, B 83-86%, B 80-82%, C+ 77-79%, C 73-76%, C 70-72%, D+ 67-69%, D 63-66%, D 60-62%, F below 60%.) Tj 0 -20 Td (10-point scale: A 90-100%, B 80-89%, C 70-79%, D 60-69%, F below 60%. 7-point scale: A 93-100%, B 85-92%, C 77-84%, D 70-76%, F below 70%.) Tj 0 -20 Td (Quick answers: 88% = B+, 85% = B, 78% = C+, 77% = C+, 75% = C, 68% = D+, 3/5 = 60% = D, 10/12 = 83.3% = B [plus/minus scale].) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 737 >>
+stream
+BT /F1 18 Tf 56 760 Td (Points Needed and Common Mistakes) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Points needed = target percentage / 100 x total possible, rounded up. Out of 50: A [90%] needs 45, B+ [87%] needs 44, B [83%] needs 42, C+ [77%] needs 39, C [73%] needs 37, D [60%] needs 30.) Tj 0 -20 Td (Combine assignments by adding earned and possible separately: 8/10 + 15/20 = 23/30 = 76.7% [C]. Never average percentages from different-sized work.) Tj 0 -20 Td (89.5% is a B+ unless your teacher rounds first. Bonus points can take a grade over 100%: 42/40 = 105%.) Tj 0 -20 Td (Source: common US scale conventions checked 12 December 2026; NCES notes grading is not standardised across schools. Your syllabus is the authority.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000001011 00000 n 
+0000001137 00000 n 
+0000001925 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1995
+%%EOF

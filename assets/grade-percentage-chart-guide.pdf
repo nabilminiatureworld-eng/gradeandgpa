@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1046 >>
+stream
+BT /F1 18 Tf 56 760 Td (Grade Percentage Chart - GradeAndGPA) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Common example scale, checked 12 December 2026.) Tj 0 -20 Td (Your syllabus or transcript key sets the cutoffs that count.) Tj 0 -20 Td () Tj 0 -20 Td (PLUS/MINUS BANDS [percentage, letter, GPA points]) Tj 0 -20 Td (97-100 A+ 4.0    93-96 A 4.0     90-92 A- 3.7) Tj 0 -20 Td (87-89  B+ 3.3    83-86 B 3.0     80-82 B- 2.7) Tj 0 -20 Td (77-79  C+ 2.3    73-76 C 2.0     70-72 C- 1.7) Tj 0 -20 Td (67-69  D+ 1.3    63-66 D 1.0     60-62 D- 0.7) Tj 0 -20 Td (Below 60 F 0.0) Tj 0 -20 Td () Tj 0 -20 Td (PLAIN 10-POINT BANDS [NCES transcript fallback, not a national rule]) Tj 0 -20 Td (90-100 A 4.0    80-89 B 3.0    70-79 C 2.0) Tj 0 -20 Td (60-69  D 1.0    Below 60 F 0.0) Tj 0 -20 Td () Tj 0 -20 Td (BOUNDARIES) Tj 0 -20 Td (Boundaries belong to the higher band: 93 is an A, 90 is an A-.) Tj 0 -20 Td (89.5 is a B+ on the exact percentage; it is an A- only if your) Tj 0 -20 Td (syllabus rounds to a whole percent first. Never round twice.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 1189 >>
+stream
+BT /F1 18 Tf 56 760 Td (EVERY PERCENTAGE, 100 DOWN TO 55 [plus/minus letter, points, plain]) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (100 A+ 4.0 A   99 A+ 4.0 A   98 A+ 4.0 A   97 A+ 4.0 A) Tj 0 -20 Td (96 A 4.0 A     95 A 4.0 A    94 A 4.0 A    93 A 4.0 A) Tj 0 -20 Td (92 A- 3.7 A    91 A- 3.7 A   90 A- 3.7 A   89 B+ 3.3 B) Tj 0 -20 Td (88 B+ 3.3 B    87 B+ 3.3 B   86 B 3.0 B    85 B 3.0 B) Tj 0 -20 Td (84 B 3.0 B     83 B 3.0 B    82 B- 2.7 B   81 B- 2.7 B) Tj 0 -20 Td (80 B- 2.7 B    79 C+ 2.3 C   78 C+ 2.3 C   77 C+ 2.3 C) Tj 0 -20 Td (76 C 2.0 C     75 C 2.0 C    74 C 2.0 C    73 C 2.0 C) Tj 0 -20 Td (72 C- 1.7 C    71 C- 1.7 C   70 C- 1.7 C   69 D+ 1.3 D) Tj 0 -20 Td (68 D+ 1.3 D    67 D+ 1.3 D   66 D 1.0 D    65 D 1.0 D) Tj 0 -20 Td (64 D 1.0 D     63 D 1.0 D    62 D- 0.7 D   61 D- 0.7 D) Tj 0 -20 Td (60 D- 0.7 D    59-0 F 0.0 F [every percentage below 60]) Tj 0 -20 Td () Tj 0 -20 Td (A letter converts back to a range only. B+ midpoint 88.5 is the) Tj 0 -20 Td (middle of a band for illustration, not an official conversion.) Tj 0 -20 Td (A+ is capped at 4.0 here; some colleges use 4.3 or 4.33.) Tj 0 -20 Td () Tj 0 -20 Td (gradeandgpa.com/grade-percentage-chart/) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000001345 00000 n 
+0000001471 00000 n 
+0000002712 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2782
+%%EOF

@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 706 >>
+stream
+BT /F1 18 Tf 56 760 Td (PowerSchool Grade Checker - Category Weighting) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Category weighting: sum of [rounded category % x weight] / total weight used.) Tj 0 -20 Td (Preset: Homework 92x20 + Quizzes 85x20 + Tests 88x40 + Projects 94x20) Tj 0 -20 Td (= 1840 + 1700 + 3520 + 1880 = 8940 / 100 = 89.4% [B+ on common scale].) Tj 0 -20 Td (Weights not at 100 yet? Divide by the weight used - grade so far, not final.) Tj 0 -20 Td (PowerTeacher Pro rounds each category % to a whole number before weighting.) Tj 0 -20 Td (Simple average of preset categories is 89.75% - wrong, weights differ.) Tj 0 -20 Td (Not affiliated with PowerSchool. No login needed or asked for.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 806 >>
+stream
+BT /F1 18 Tf 56 760 Td (Total Points, Drop Lowest, Exempt and Term Weighting) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Total points: points earned / points possible x 100.) Tj 0 -20 Td (PowerSchool example: 1250 / 1600 = 78.125% [their docs show 78%].) Tj 0 -20 Td (Drop lowest: lowest by percentage, not points; shown crossed out, not counted.) Tj 0 -20 Td (Exempt/excluded: removed from earned AND possible - as if it does not exist.) Tj 0 -20 Td (Missing: often counts as zero until turned in; blank usually not counted yet.) Tj 0 -20 Td (Term weighting example: Q1 88 at 40% + Q2 91 at 60% = 89.8% semester grade.) Tj 0 -20 Td (Sources: PowerSchool Traditional Grade Calculations + Drop Lowest articles,) Tj 0 -20 Td (accessed 12 Dec 2026. District grade scales and settings decide official grades.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000001004 00000 n 
+0000001130 00000 n 
+0000001987 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2057
+%%EOF

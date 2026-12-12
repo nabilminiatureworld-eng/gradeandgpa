@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 520 >>
+stream
+BT /F1 18 Tf 56 760 Td (Win Percentage Chart - Formula and the 14-6-2 Example) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Win % [ties = half a win] = [wins + 0.5 x ties] / [wins+losses+ties] x 100.) Tj 0 -20 Td (Preset 14-6-2: [14 + 1] / 22 = 15/22 = 68.2%, standings .682.) Tj 0 -20 Td (No ties: win % = wins / [wins + losses] x 100. 90-72 = 55.6% [.556].) Tj 0 -20 Td (10-6-1 = 10.5/17 = 61.8% [.618]. .500 = as many wins as losses.) Tj 0 -20 Td (Decimal form: percentage / 100, three decimals, leading zero dropped.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 653 >>
+stream
+BT /F1 18 Tf 56 760 Td (Tie Rules by League - NFL, MLB and Soccer Points) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (NFL: tie = one-half win and one-half loss [tie-breaking procedures].) Tj 0 -20 Td (MLB: PCT = wins / [wins + losses]; games play to a winner, no tie column.) Tj 0 -20 Td (Soccer [Premier League]: 3 pts win, 1 draw, 0 loss - ranked by points.) Tj 0 -20 Td (14-6-2 soccer points: 44 of 66 possible = 66.7% points percentage,) Tj 0 -20 Td (vs 68.2% half-win % and 63.6% wins-over-all-matches.) Tj 0 -20 Td (Games behind = [[leader W - your W] + [your L - leader L]] / 2.) Tj 0 -20 Td (Sources checked 12 Dec 2026; see page for citations.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000818 00000 n 
+0000000944 00000 n 
+0000001648 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1718
+%%EOF

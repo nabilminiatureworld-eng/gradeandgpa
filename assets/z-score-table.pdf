@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 633 >>
+stream
+BT /F1 18 Tf 56 760 Td (Z Score Table - Percentile and Area for Common Z Values) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (z = [x - mean] / standard deviation. Preset: [85 - 70] / 10 = 1.5.) Tj 0 -20 Td (Percentile = area left of z x 100. z=1.5: left 0.9332, right 0.0668,) Tj 0 -20 Td (93.32nd percentile [calculator displays 93.3].) Tj 0 -20 Td (z: -3 0.13% | -2 2.28% | -1 15.87% | 0 50% | 1 84.13% | 1.5 93.32%) Tj 0 -20 Td (1.645 95% | 1.96 97.5% | 2 97.72% | 2.576 99.5% | 3 99.87%.) Tj 0 -20 Td (Source: standard normal CDF, NIST/SEMATECH e-Handbook table,) Tj 0 -20 Td (checked 12 Dec 2026. Percentile assumes normal data.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 594 >>
+stream
+BT /F1 18 Tf 56 760 Td (Empirical Rule and Population vs Sample SD) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (68-95-99.7 rule: within 1 SD 68.27%, within 2 SD 95.45%,) Tj 0 -20 Td (within 3 SD 99.73% of a normal distribution.) Tj 0 -20 Td (Population: z = [x - mu] / sigma, sigma divides by n.) Tj 0 -20 Td (Sample: z = [x - x-bar] / s, s divides by n - 1 [Bessel].) Tj 0 -20 Td (Gap of 15: sigma=10 gives z=1.50; s=10.54 [n=10] gives z=1.42.) Tj 0 -20 Td (Back to raw score: x = mu + z x sigma. 70 + 1.5 x 10 = 85.) Tj 0 -20 Td (Percentile is position in the group, not percentage of marks.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000931 00000 n 
+0000001057 00000 n 
+0000001702 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1772
+%%EOF

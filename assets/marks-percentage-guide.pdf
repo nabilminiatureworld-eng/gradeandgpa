@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 636 >>
+stream
+BT /F1 18 Tf 56 760 Td (Marks Percentage Guide - Formula and Worked Example) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Percentage = [marks obtained / total marks] x 100.) Tj 0 -20 Td (Several subjects: add obtained, add totals, divide once.) Tj 0 -20 Td (Preset: Maths 85/100 + English 78/100 + Science 92/100 + History 70/80) Tj 0 -20 Td (= 325 / 380 = 85.5% [B on the common plus/minus scale].) Tj 0 -20 Td (Do NOT average subject percentages when totals differ:) Tj 0 -20 Td (85, 78, 92, 87.5 average to 85.6% - wrong; correct aggregate is 85.5%.) Tj 0 -20 Td (Target marks = target % x total / 100, rounded up [90% of 380 = 342].) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 622 >>
+stream
+BT /F1 18 Tf 56 760 Td (Common Marks Fractions as Percentages) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (16/20 = 80.00%   11/15 = 73.33%   14/15 = 93.33%) Tj 0 -20 Td (26/30 = 86.67%   23/30 = 76.67%   12/14 = 85.71%) Tj 0 -20 Td (10/14 = 71.43%   8/11 = 72.73%) Tj 0 -20 Td (Shortcut: total of 20 -> marks x 5; total of 50 -> marks x 2;) Tj 0 -20 Td (total of 25 -> marks x 4; total of 100 -> marks already are the %.) Tj 0 -20 Td (Pass marks and grade bands are set by your school or board -) Tj 0 -20 Td (the percentage is arithmetic, the grade is their decision.) Tj 0 -20 Td (Computed and checked 12 December 2026.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000934 00000 n 
+0000001060 00000 n 
+0000001733 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1803
+%%EOF

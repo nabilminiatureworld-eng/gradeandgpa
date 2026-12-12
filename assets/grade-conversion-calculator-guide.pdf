@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 614 >>
+stream
+BT /F1 18 Tf 56 760 Td (Grade Conversion Chart - Bands, Points and Methods) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Percent to letter to 4.0 points [common plus/minus scale]:) Tj 0 -20 Td (A+ 97-100 = 4.0   A 93-96 = 4.0   A- 90-92 = 3.7) Tj 0 -20 Td (B+ 87-89 = 3.3    B 83-86 = 3.0   B- 80-82 = 2.7) Tj 0 -20 Td (C+ 77-79 = 2.3    C 73-76 = 2.0   C- 70-72 = 1.7) Tj 0 -20 Td (D+ 67-69 = 1.3    D 63-66 = 1.0   D- 60-62 = 0.7   F below 60 = 0.0) Tj 0 -20 Td (88% = B+ 3.3 by band. Proportion [88/100 x 4 = 3.52] is a different method.) Tj 0 -20 Td (AP weighted +1.0, Honors +0.5. An F never receives a bonus.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 840 >>
+stream
+BT /F1 18 Tf 56 760 Td (Scale Conversion, Weighted Ranges and ECTS) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Proportional estimate = GPA / source maximum x target maximum.) Tj 0 -20 Td (8.5 on 10 -> 3.40 estimate. 3.4 on 4.0 -> 4.25 estimate, not a weighted GPA.) Tj 0 -20 Td (A 4.5 weighted GPA is 3.5-4.0 unweighted depending on course mix:) Tj 0 -20 Td (re-average course by course without bonuses for the exact figure.) Tj 0 -20 Td (ECTS: no universal GPA table. A top ~10%, B next ~25%, C next ~30%,) Tj 0 -20 Td (D next ~25%, E lowest ~10% of passing students [distribution approach].) Tj 0 -20 Td (Orientation only: A about 4.0, B about 3.3-3.7, C about 2.7-3.0,) Tj 0 -20 Td (D about 2.3, E about 2.0. Institution or evaluator decides officially.) Tj 0 -20 Td (Checked 12 December 2026. Transcript legend is the final authority.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000912 00000 n 
+0000001038 00000 n 
+0000001929 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1999
+%%EOF

@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 500 >>
+stream
+BT /F1 18 Tf 56 760 Td (Score Percentage Chart - Formula and Fraction Answers) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Score % = your score / maximum score x 100.) Tj 0 -20 Td (18/20 = 90% [A-]   17/20 = 85% [B]   16/20 = 80% [B-]) Tj 0 -20 Td (15/20 = 75% [C]    14/20 = 70% [C-]  13/20 = 65% [D]) Tj 0 -20 Td (6/7 = 85.71% [B]   7/11 = 63.64% [D]  8/9 = 88.89% [B+]) Tj 0 -20 Td (12/15 = 80% [B-]   13/15 = 86.67% [B]) Tj 0 -20 Td (Letters: common plus/minus scale [A- 90, B+ 87, B 83, B- 80].) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 555 >>
+stream
+BT /F1 18 Tf 56 760 Td (Combining Scores, Targets and Mistakes) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Combine: add scores and maximums first. 7/10 + 11/14 = 18/24 = 75%.) Tj 0 -20 Td (Never average percentages from different totals.) Tj 0 -20 Td (Target: needed score = target % x maximum. 85% of 40 = 34.) Tj 0 -20 Td (Extra credit can exceed 100%: 21/20 = 105% [gradebook may cap it].) Tj 0 -20 Td (No universal pass mark: common scale D- from 60%; syllabus decides.) Tj 0 -20 Td (Checked 12 Dec 2026. School scale is final authority for letters.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000798 00000 n 
+0000000924 00000 n 
+0000001530 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1600
+%%EOF

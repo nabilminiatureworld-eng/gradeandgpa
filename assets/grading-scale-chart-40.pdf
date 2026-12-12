@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 621 >>
+stream
+BT /F1 18 Tf 56 760 Td (Grading Scale Chart - 40-Point Test [60% Passing Grade]) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Score -> percentage -> letter: 40=100 A+, 39=97.5 A+, 38=95 A, 37=92.5 A-,) Tj 0 -20 Td (36=90 A-, 35=87.5 B+, 34=85 B, 33=82.5 B-, 32=80 B-, 31=77.5 C+, 30=75 C,) Tj 0 -20 Td (29=72.5 C-, 28=70 C-, 27=67.5 D+, 26=65 D, 25=62.5 D-, 24=60 D- [pass],) Tj 0 -20 Td (23=57.5 F and below. Each point = 2.5 percentage points.) Tj 0 -20 Td (Minimum passing score = total x passing % / 100, rounded up: 24 points.) Tj 0 -20 Td (A grade [93%+] starts at 38 points. Letters: plus/minus scale, no rounding.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 736 >>
+stream
+BT /F1 18 Tf 56 760 Td (Points Needed + Awkward Totals) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Points needed = total x boundary / 100, rounded up to a whole point.) Tj 0 -20 Td (40-point test: A+ 39, A 38, A- 36, B+ 35, B 34, B- 32, C+ 31, C 30,) Tj 0 -20 Td (C- 28, D+ 27, D 26, D- 24. Each point worth = 100 / total.) Tj 0 -20 Td (Awkward total example, 37 points: 90% = 33.3 points, so 33 = 89.2% B+) Tj 0 -20 Td (and 34 = 91.9% A-. No score is exactly 90%; 34 is the first A-range score.) Tj 0 -20 Td (Half marks: double the total and read rows as half points [manual].) Tj 0 -20 Td (No national grading standard; syllabus cut-offs rule. NCES grade points) Tj 0 -20 Td (A=4 B=3 C=2 D=1 F=0 [nces.ed.gov, accessed 12 Dec 2026].) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000919 00000 n 
+0000001045 00000 n 
+0000001832 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1902
+%%EOF

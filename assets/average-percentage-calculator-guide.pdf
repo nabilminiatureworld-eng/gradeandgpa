@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 514 >>
+stream
+BT /F1 18 Tf 56 760 Td (Average Percentage Worksheet - Three Methods) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Simple: [p1 + p2 + ... + pn] / n. Equal groups only.) Tj 0 -20 Td (Weighted: sum[percent x weight] / sum[weight].) Tj 0 -20 Td (Pooled: sum[parts] / sum[totals] x 100. Same as weighted) Tj 0 -20 Td (when weights are denominators.) Tj 0 -20 Td (Preset: 80% of 50 and 90% of 150. Simple 85%,) Tj 0 -20 Td (weighted/pooled [40 + 135] / 200 = 87.5%.) Tj 0 -20 Td (Gap = 2.5 percentage points [not 2.5%].) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 573 >>
+stream
+BT /F1 18 Tf 56 760 Td (Denominator Trap and Blank Rows) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Trap: 90% of 30 and 60% of 300 average 75% simply,) Tj 0 -20 Td (but the overall rate is 207 / 330 = 62.73%.) Tj 0 -20 Td (Tests: 18/20 and 30/50 pool to 48/70 = 68.57%, not 75%.) Tj 0 -20 Td (Percent ____  Weight ____  Part ____  Total ____) Tj 0 -20 Td (Percent ____  Weight ____  Part ____  Total ____) Tj 0 -20 Td (Percent ____  Weight ____  Part ____  Total ____) Tj 0 -20 Td (Rounded percents give approximate pooled answers.) Tj 0 -20 Td (Checked 12 December 2026.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000812 00000 n 
+0000000938 00000 n 
+0000001562 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1632
+%%EOF

@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 679 >>
+stream
+BT /F1 18 Tf 56 760 Td (Exam Grade Planner - What You Need on Any Upcoming Exam) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Formula: needed = [grade you want - current x [100 - exam weight] / 100]) Tj 0 -20 Td (/ [exam weight / 100]. Example: 82% now, 85% wanted, 20% exam:) Tj 0 -20 Td ([85 - 82 x 0.80] / 0.20 = 97% needed on the exam [A+].) Tj 0 -20 Td (Above 100%: target not reachable on this exam alone; the page shows the) Tj 0 -20 Td (highest grade still reachable. At or below 0%: target already secured.) Tj 0 -20 Td (Plus/minus scale: A+ 97, A 93, A- 90, B+ 87, B 83, B- 80, C+ 77, C 73,) Tj 0 -20 Td (C- 70, D+ 67, D 63, D- 60, F below 60. Checked 12 December 2026.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 741 >>
+stream
+BT /F1 18 Tf 56 760 Td (Weight Table, Mid-Course Exams and Checklist) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (At 82% wanting 85%: 10% exam needs 112% [not reachable], 20% needs 97%,) Tj 0 -20 Td (25% needs 94%, 30% needs 92%, 40% needs 89.5%.) Tj 0 -20 Td (Mid-course exam: effective weight = exam weight / work graded after it.) Tj 0 -20 Td (30% graded at 82% + 10% exam, wanting 85% standing: weight 25%, need 94%.) Tj 0 -20 Td (Checklist: syllabus weight for THIS exam; current grade without the) Tj 0 -20 Td (placeholder zero; must-pass, curve, drop/replace rules checked.) Tj 0 -20 Td (NCES: grade points A=4 B=3 C=2 D=1 F=0; grading is not standardised) Tj 0 -20 Td (across schools/teachers [NCES HSTS, accessed 12 December 2026].) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000977 00000 n 
+0000001103 00000 n 
+0000001895 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1965
+%%EOF

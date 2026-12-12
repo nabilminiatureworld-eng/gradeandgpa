@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weighted Grade Calculator – Category Weights &amp; What-If</title>
+<meta name="description" content="Weighted grade calculator: enter each category average and syllabus weight to see your course grade, letter grade and total weight graded. Free, no sign-up.">
+<link rel="canonical" href="https://gradeandgpa.com/weighted-grade-calculator/">
+<meta property="og:title" content="Weighted Grade Calculator – Category Weights &amp; What-If">
+<meta property="og:description" content="Weighted grade calculator: enter each category average and syllabus weight to see your course grade, letter grade and total weight graded. Free, no sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gradeandgpa.com/weighted-grade-calculator/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Weighted Grade Calculator", "url": "https://gradeandgpa.com/weighted-grade-calculator/", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "description": "Weighted grade calculator: enter each category average and syllabus weight to see your course grade, letter grade and total weight graded. Free, no sign-up.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gradeandgpa.com/"}, {"@type": "ListItem", "position": 2, "name": "Grade Calculators", "item": "https://gradeandgpa.com/"}, {"@type": "ListItem", "position": 3, "name": "Weighted Grade Calculator", "item": "https://gradeandgpa.com/weighted-grade-calculator/"}]}, {"@type": "Organization", "name": "GradeAndGPA", "url": "https://gradeandgpa.com/"}, {"@type": "HowTo", "name": "How to calculate a weighted grade", "step": [{"@type": "HowToStep", "position": 1, "text": "Copy the category weights from your syllabus or grade portal; they should total 100%."}, {"@type": "HowToStep", "position": 2, "text": "Work out each category average as a percentage, or take the average your gradebook shows."}, {"@type": "HowToStep", "position": 3, "text": "Enter each category once, with its average grade and its weight; leave ungraded categories blank."}, {"@type": "HowToStep", "position": 4, "text": "Read your weighted grade, letter grade and total weight entered; a total under 100% means a so-far grade."}, {"@type": "HowToStep", "position": 5, "text": "Check the contribution of each category before deciding where to study next."}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate my weighted grade?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply each category average by its weight, add the products, and divide by the total weight graded. Homework 92% at 20%, quizzes 88% at 15%, midterm 78% at 25% and a final of 85% at 40% give 8,510 divided by 100 = 85.10%, a B. Enter those four rows above and the calculator shows the same result."}}, {"@type": "Question", "name": "Do weights have to add up to 100%?", "acceptedAnswer": {"@type": "Answer", "text": "For a finished course grade, yes. Mid-term they will not: divide by the weight graded so far for a so-far grade instead. The calculator always shows the total weight you entered and warns you when it is not 100%, so a partial total is never silently treated as final."}}, {"@type": "Question", "name": "Does an ungraded category count as zero?", "acceptedAnswer": {"@type": "Answer", "text": "No. Leave its grade box blank, or leave the row out, and it stays out of the average. Enter 0 only when the work was graded zero or your teacher counts missing work as zero. Counting an ungraded 40% final as zero would turn the example 85.17% so-far grade into 51.10%."}}, {"@type": "Question", "name": "What if a category has no grades yet?", "acceptedAnswer": {"@type": "Answer", "text": "It is excluded from your current grade, because there is nothing to average. Its weight is the remaining weight you use in the needed-on-the-rest formula below, and you can test scores for it by typing a trial grade into its row."}}, {"@type": "Question", "name": "Can I enter points instead of percentages?", "acceptedAnswer": {"@type": "Answer", "text": "Not in these rows: each row takes a grade percentage and a weight percentage. Convert points first (46 out of 50 = 92%) and enter the percentage, or use the grade calculator points page for a course graded by total points."}}, {"@type": "Question", "name": "Total points or equal items inside a category?", "acceptedAnswer": {"@type": "Answer", "text": "Work that out before entering the category average. Two quizzes of 8/10 and 45/50 average 88.33% by total points (53 of 60) but 85% if each item counts equally. Canvas assignment groups and PowerSchool categories use total points inside the category by default; some teachers average the percentages. If the gradebook already shows a category average, enter that average directly."}}, {"@type": "Question", "name": "My teacher drops the lowest quiz. How do I handle that?", "acceptedAnswer": {"@type": "Answer", "text": "Leave the dropped score out when you average that category, then enter the category average here. There is no drop-lowest setting in this calculator, and some gradebooks drop whichever score helps most when point values differ, so check the syllabus rule."}}, {"@type": "Question", "name": "What is the difference between missing and excused work?", "acceptedAnswer": {"@type": "Answer", "text": "Missing work usually counts as zero until it is handed in, so include a 0 in the category average if your teacher counts it that way. Excused work leaves the maths entirely: exclude it from the category average so it neither helps nor hurts."}}, {"@type": "Question", "name": "Why does my result not match Canvas or PowerSchool?", "acceptedAnswer": {"@type": "Answer", "text": "Check, in order: the category-average method (total points or equal items), dropped scores, excused or missing work counted differently, ungraded groups left in or out, weights copied wrong from the syllabus, and rounding. Canvas and PowerSchool both leave a category with no graded items out and divide by the combined graded weight."}}, {"@type": "Question", "name": "Why does 90% on screen still show a B?", "acceptedAnswer": {"@type": "Answer", "text": "The letter comes from the unrounded grade. A grade of 89.996% displays as 90% but is still below a 90% A- line, so it stays a B+ on the plus/minus scale this calculator uses, unless your school rounds before assigning letters."}}, {"@type": "Question", "name": "Can weights be decimals like 12.5%?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Decimal weights work: four labs at 12.5% each plus a 20% midterm and a 30% final total 100%, and grades of 92, 100, 78, 85, 81 and 88 give 86.975%. Relative weights also work, because the formula divides by the total weight entered."}}, {"@type": "Question", "name": "Can my weighted grade go above 100%?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with extra credit. Enter the real category average above 100 and the calculator keeps it in the weighted average. Whether your school caps the official grade at 100 is a syllabus rule, not arithmetic."}}, {"@type": "Question", "name": "What do I need on the rest for an A, B or C?", "acceptedAnswer": {"@type": "Answer", "text": "Use needed = (target x 100 - points already banked) divided by remaining weight, worked through below. In the example, finishing at 85% needs 84.75% on a 40% final and finishing at 90% needs 97.25%. Above 100% means out of reach without extra credit; below 0 means already secured. The final grade calculator solves the single-final version for every letter."}}, {"@type": "Question", "name": "Is a weighted grade the same as a weighted GPA?", "acceptedAnswer": {"@type": "Answer", "text": "No. A weighted grade combines categories inside one course into a percentage. A weighted GPA combines whole courses and adds bonus points for AP, IB or Honors difficulty, which is why it can pass 4.0. Finish the course grade here, then use the weighted GPA calculator for the GPA step."}}, {"@type": "Question", "name": "How is a weighted grade different from a simple average?", "acceptedAnswer": {"@type": "Answer", "text": "A simple average counts every category equally; a weighted grade counts each by its syllabus share. Homework 97%, quizzes 93%, midterm 88% and final 64% at weights 10, 10, 20 and 60 average 85.5% plainly but only 75.0% weighted, because the weakest score owns three-fifths of the course."}}, {"@type": "Question", "name": "How much can one category move my grade?", "acceptedAnswer": {"@type": "Answer", "text": "By its weight divided by 100, per point. One extra point in a 40%-weight category lifts your course grade 0.40 points; the same point in a 15% category lifts it 0.15 points. Study time earns most where remaining weight is heaviest."}}, {"@type": "Question", "name": "What is the Excel or Google Sheets formula?", "acceptedAnswer": {"@type": "Answer", "text": "With category averages in B2:B5 and weights as plain numbers (20, 15 and so on) in C2:C5, use =SUMPRODUCT(B2:B5,C2:C5)/SUM(C2:C5). Do not divide by 100 twice if the weight cells are already percent-formatted."}}, {"@type": "Question", "name": "Is this my official grade, and is it private?", "acceptedAnswer": {"@type": "Answer", "text": "No to official, yes to private. This page checks arithmetic in your browser; nothing you type is sent anywhere or saved. Syllabus rules, curves, late penalties, drop rules and rounding policy belong to your school, and the gradebook remains the official record."}}]}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="/"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="6" fill="none" stroke="#0E6655" stroke-width="1.75"/><path d="M19 10.5A6 6 0 1 0 19 17.5" fill="none" stroke="#16233B" stroke-width="1.75"/><path d="M14 14h6" stroke="#0E6655" stroke-width="1.75"/></svg>GradeAndGPA</a>
+<button type="button" class="btn btn-ghost menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
+<nav class="main" id="mainNav" aria-label="Calculator clusters"><a href="/grade-calculators/">Grade Calculators</a><a href="/gpa-calculators/">GPA Calculators</a><a href="/exam-score-calculators/">Exam Score Calculators</a><a href="/percentage-math-calculators/">Percentage &amp; Math Calculators</a><a href="/teacher-classroom-calculators/">Teacher &amp; Classroom</a><a href="/school-age-sport-calculators/">School, Age &amp; Sport</a></nav>
+<button type="button" class="btn btn-ghost" id="searchBtn">Search</button>
+<form class="site-search" id="siteSearch" role="search"><label class="sr-only" for="siteSearchInput">Search calculators</label><input id="siteSearchInput" type="search" placeholder="Search calculators"><button type="submit" class="btn">Search</button></form>
+</div></header>
+<main><div class="wrap">
+
+<div class="crumbs"><a href="/">Home</a> &rsaquo; Grade Calculators &rsaquo; Weighted Grade Calculator</div>
+<h1>Weighted Grade Calculator</h1>
+<p class="byline">By the GradeAndGPA Team &middot; Last updated 12 December 2026 &middot; Category weights from your syllabus, sources below</p>
+<section class="direct-answer" aria-label="Direct answer">
+<p><strong>Direct answer:</strong> A weighted grade calculator multiplies each category average by its syllabus weight, adds the products, and divides by the total weight graded. Homework 92% at 20%, quizzes 88% at 15%, midterm 78% at 25% and final 85% at 40% give (1,840 + 1,320 + 1,950 + 3,400) &divide; 100 = 85.10%. Leave ungraded categories blank; do not enter them as zero.</p>
+<p class="formula">Weighted grade = &Sigma; (category average &times; category weight) &divide; &Sigma; (weights of graded categories)</p>
+</section>
+<div class="calc-card"><div data-calc="rows" data-config="{&quot;kind&quot;: &quot;weighted&quot;, &quot;rows&quot;: [[&quot;Homework&quot;, 92, 20], [&quot;Quizzes&quot;, 88, 15], [&quot;Midterm&quot;, 78, 25], [&quot;Final exam&quot;, 85, 40]]}"></div></div>
+<p class="note">Free, no sign-up, and your grades stay in your browser. Each row is one category: its average grade as a percentage and its weight as a percentage. Add or remove rows for labs, projects, participation, essays or classwork. The result updates as you type and shows your weighted grade, the plus/minus letter grade, and the total weight entered, with a warning when weights do not total 100%. To test a what-if score, type a trial grade into a remaining category row and watch the result move; clear it again to return to your so-far grade.</p>
+<div class="tool-actions">
+<button type="button" class="btn btn-ghost" onclick="window.print()">Print</button>
+<a class="btn btn-ghost" href="/assets/weighted-grade-planner.pdf" download>Free weighted grade planner PDF</a>
+<button type="button" class="btn btn-ghost" onclick="navigator.clipboard.writeText(location.href);this.textContent='Link copied'">Share</button>
+<button type="button" class="btn btn-ghost" onclick="speechSynthesis.speak(new SpeechSynthesisUtterance(document.querySelector('.direct-answer').innerText))">Listen to the direct answer</button>
+</div>
+<p>This weighted grade calculator is built for one course graded by category weights: homework, quizzes, tests, labs, projects, participation, midterm and final exam, each worth a fixed share of your grade in the syllabus. Students also call the result a weighted average grade or weighted course grade, and search for how to calculate grades by weight or a category-weighted grade; every name means the same maths. Enter each category once, with its average, and you get your grade so far and the total weight behind it. It is not a weighted GPA, which weights whole courses by credit hours and difficulty (AP, IB, Honors): use the <a href="/weighted-gpa-calculator/">weighted GPA calculator</a> for that. For a general points-or-percent grade, start from the <a href="/">grade calculator</a>.</p>
+<nav class="toc" aria-label="Table of contents"><strong>On this page</strong><ol>
+<li><a href="#final-grade-calculator-weighted">Final grade calculator weighted</a></li>
+<li><a href="#how-to-calculate">How to calculate a weighted grade</a></li>
+<li><a href="#weights-not-100">What if your weights do not add up to 100%?</a></li>
+<li><a href="#examples">Worked examples</a></li>
+<li><a href="#mistakes">Common mistakes</a></li>
+<li><a href="#letter-scale">Letter grade scale</a></li>
+<li><a href="#free-pdf">Free PDF and planner kit</a></li>
+<li><a href="#faqs">Frequently asked questions</a></li>
+<li><a href="#related">Related calculators</a></li>
+</ol></nav>
+<div class="ad-slot" aria-hidden="true">Advertisement</div>
+
+<h2 id="final-grade-calculator-weighted">Final Grade Calculator Weighted</h2>
+<p>A final grade calculator weighted by categories answers two questions at once: what is my course grade from the categories already graded, and what must the remaining categories average to finish where I want? That is different from a single-final-exam question. If only one final exam is left and you already know your current grade, the <a href="/final-grade-calculator/">final grade calculator</a> solves it in three numbers, and the <a href="/exam-grade-calculator/">exam grade calculator</a> covers a single remaining exam. If several categories are still open, a final plus a project, or tests still to come, stay here: enter every category, leave the ungraded ones blank for your so-far grade, then type trial grades into the open rows to see where each score lands. To check one test percentage first, use the <a href="/easy-grader/">easy grader</a>; for a term split into quarters and an exam, the <a href="/semester-grade-calculator/">semester grade calculator</a> presets that shape.</p>
+
+<h3 id="formula">Weighted Grade Formula</h3>
+<p class="formula">Weighted grade = &Sigma; (category average &times; category weight) &divide; &Sigma; (weights of graded categories)</p>
+<p>Weights as percents (20, 15, 25, 40) or decimals (0.20, 0.15, 0.25, 0.40) give the same answer if you are consistent; this calculator takes percents. When every category is graded and the weights total 100, dividing by 100 turns each product into contribution points that add up to your grade. Each category average is itself a percentage first: points earned divided by points possible, times 100, unless your teacher averages item percentages equally, which the category-average section below untangles. The companion formula for remaining work is needed average = (target &times; total weight &minus; &Sigma; graded average &times; weight) &divide; remaining weight. Above 100% means out of reach without extra credit; below 0 means the target is already secured.</p>
+
+<h3 id="contribution">Contribution of Each Category</h3>
+<p>Contribution = category average &times; weight &divide; 100, in course percentage points. The calculator shows the combined result; the table below shows the working for the pre-filled example, and it is the fastest way to see where your grade is won or lost. It also shows sensitivity: improving a 40%-weight category by 1 point lifts your course grade 0.40 points, while the same point in a 15% category lifts it only 0.15, so remaining weight is where study time earns most.</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Category</th><th>Average</th><th>Weight</th><th>Contribution</th></tr></thead>
+<tbody>
+<tr><td>Homework</td><td>92%</td><td>20%</td><td>18.40</td></tr>
+<tr><td>Quizzes</td><td>88%</td><td>15%</td><td>13.20</td></tr>
+<tr><td>Midterm</td><td>78%</td><td>25%</td><td>19.50</td></tr>
+<tr><td>Final exam</td><td>85%</td><td>40%</td><td>34.00</td></tr>
+<tr><td><strong>Course grade</strong></td><td></td><td><strong>100%</strong></td><td><strong>85.10%</strong></td></tr>
+</tbody></table></div>
+<p class="note">Source: worked example, arithmetic verified 12 December 2026. Your syllabus sets the real weights.</p>
+<figure class="chart"><svg viewBox="0 0 560 230" role="img" aria-label="Bar chart of points banked per category against each category maximum: homework 18.40 of 20, quizzes 13.20 of 15, midterm 19.50 of 25, final exam 34.00 of 40" width="100%">
+<line x1="45" y1="180" x2="545" y2="180" stroke="#6B7280"/>
+<rect x="70" y="105" width="34" height="75" fill="#cbd5e1"/><rect x="108" y="111" width="34" height="69" fill="#0E6655"/>
+<rect x="195" y="124" width="34" height="56" fill="#cbd5e1"/><rect x="233" y="130" width="34" height="50" fill="#B85C00"/>
+<rect x="320" y="86" width="34" height="94" fill="#cbd5e1"/><rect x="358" y="107" width="34" height="73" fill="#16233B"/>
+<rect x="445" y="30" width="34" height="150" fill="#cbd5e1"/><rect x="483" y="52" width="34" height="128" fill="#B85C00"/>
+<text x="106" y="98" text-anchor="middle" font-size="12" font-weight="bold">18.40 / 20</text>
+<text x="231" y="117" text-anchor="middle" font-size="12" font-weight="bold">13.20 / 15</text>
+<text x="356" y="79" text-anchor="middle" font-size="12" font-weight="bold">19.50 / 25</text>
+<text x="481" y="23" text-anchor="middle" font-size="12" font-weight="bold">34.00 / 40</text>
+<text x="106" y="200" text-anchor="middle" font-size="12">Homework</text>
+<text x="231" y="200" text-anchor="middle" font-size="12">Quizzes</text>
+<text x="356" y="200" text-anchor="middle" font-size="12">Midterm</text>
+<text x="481" y="200" text-anchor="middle" font-size="12">Final exam</text>
+</svg><figcaption>Points banked per category (dark) against each category maximum (pale). The final exam banks the most and still has the most room to move. Worked example, 12 December 2026.</figcaption></figure>
+
+<h3 id="current-vs-final">Current Grade vs Final Grade</h3>
+<p>Your current, so-far grade divides by graded weight only. The same student before the final, with the final row left blank, stands at (1,840 + 1,320 + 1,950) &divide; 60 = <strong>85.17%</strong>, with 40% of the course still open; the <a href="/current-grade-calculator/">current grade calculator</a> is built around that so-far view. Counting the ungraded final as zero would show 51.10%, which is a worst case, not your grade. Read current grade and weight graded together: 85.17% at 60% graded can still move a lot, while at 95% graded it is nearly settled. Canvas and PowerSchool gradebooks work the same way: an assignment group or category with no graded items is left out and the rest is divided by its combined weight, as the Canvas Instructor Guide and PowerSchool category-weighting documentation describe (sources below). The <a href="/canvas-grade-calculator/">Canvas grade calculator</a> and <a href="/powerschool-grade-calculator/">PowerSchool grade calculator</a> mirror those two gradebooks.</p>
+
+<h3 id="weighted-vs-unweighted">Weighted Grades vs Unweighted Grades</h3>
+<p>An unweighted, simple average counts every score equally; weighted grading counts each category by its syllabus share, however many assignments sit inside it. Homework 97% (10%), quizzes 93% (10%), midterm 88% (20%) and final 64% (60%) average 85.5% plainly, a B, but weight to 9.7 + 9.3 + 17.6 + 38.4 = <strong>75.0%</strong>, a C: ten and a half points of difference, because the weakest score owns three-fifths of the course. The two methods agree only when all weights are equal, which the <a href="/grade-average-calculator/">grade average calculator</a> handles, or in a points-based course, where grade = total points earned divided by total points possible and big assignments naturally count more, which is the <a href="/grade-calculator-points/">grade calculator points</a> page.</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Method</th><th>What is weighted</th><th>Example result</th><th>Use it when</th></tr></thead>
+<tbody>
+<tr><td>Weighted grade (this page)</td><td>Categories in one course, by syllabus %</td><td>75.0%</td><td>Syllabus lists category percentages</td></tr>
+<tr><td>Simple average</td><td>Nothing; every score equal</td><td>85.5%</td><td>All items count the same</td></tr>
+<tr><td>Total points</td><td>Assignments, by points possible</td><td>Earned &divide; possible</td><td>Course runs on one points total</td></tr>
+<tr><td>Weighted GPA</td><td>Whole courses, by credits and level</td><td>Can pass 4.0</td><td>AP, IB or Honors bonus points apply</td></tr>
+</tbody></table></div>
+<p class="note">Source: worked example above, verified 12 December 2026. Comparison of methods, not of products.</p>
+
+<h3 id="need-on-rest">What Do I Need on the Rest?</h3>
+<p>With 85.17% banked over 60% of the course and a 40% final remaining, finishing at 85% needs (8,500 &minus; 5,110) &divide; 40 = <strong>84.75%</strong> on the final, and finishing at 90% needs (9,000 &minus; 5,110) &divide; 40 = <strong>97.25%</strong>. This calculator has no separate needed-score box: type a trial final grade into the final row to test any score, use the formula above for an exact target, or use the <a href="/what-if-grade-calculator/">what-if grade calculator</a> for scenario planning and the <a href="/final-grade-calculator/">final grade calculator</a> for every letter at once.</p>
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>Final exam score</th><th>Course grade</th></tr></thead>
+<tbody>
+<tr><td>70%</td><td>79.10%</td></tr>
+<tr><td>80%</td><td>83.10%</td></tr>
+<tr><td>90%</td><td>87.10%</td></tr>
+<tr><td>100%</td><td>91.10%</td></tr>
+</tbody></table></div>
+<p class="note">Source: worked example, verified 12 December 2026. Each final-exam point moves the course grade 0.40 points at 40% weight.</p>
+<figure class="chart"><svg viewBox="0 0 560 225" role="img" aria-label="Line chart showing course grade rising 0.4 points per final-exam point: 71.1 percent at a final score of 50, 79.1 at 70, 83.1 at 80, 87.1 at 90 and 91.1 at 100, crossing 85 percent at a final score of 84.75" width="100%">
+<line x1="60" y1="180" x2="530" y2="180" stroke="#6B7280"/><line x1="60" y1="25" x2="60" y2="180" stroke="#6B7280"/>
+<text x="60" y="16" font-size="12" fill="#4F5B6D">Course grade (%)</text>
+<polyline points="60,146 248,107 342,88 436,68 530,49" fill="none" stroke="#0E6655" stroke-width="3"/>
+<circle cx="60" cy="146" r="4" fill="#0E6655"/><circle cx="248" cy="107" r="4" fill="#0E6655"/>
+<circle cx="342" cy="88" r="4" fill="#0E6655"/><circle cx="436" cy="68" r="4" fill="#0E6655"/>
+<circle cx="530" cy="49" r="4" fill="#0E6655"/>
+<text x="60" y="137" text-anchor="middle" font-size="12" font-weight="bold">71.1</text>
+<text x="248" y="98" text-anchor="middle" font-size="12" font-weight="bold">79.1</text>
+<text x="342" y="79" text-anchor="middle" font-size="12" font-weight="bold">83.1</text>
+<text x="436" y="59" text-anchor="middle" font-size="12" font-weight="bold">87.1</text>
+<text x="530" y="40" text-anchor="middle" font-size="12" font-weight="bold">91.1</text>
+<text x="60" y="200" text-anchor="middle" font-size="12">Final 50</text>
+<text x="248" y="200" text-anchor="middle" font-size="12">70</text>
+<text x="342" y="200" text-anchor="middle" font-size="12">80</text>
+<text x="436" y="200" text-anchor="middle" font-size="12">90</text>
+<text x="530" y="200" text-anchor="middle" font-size="12">100</text>
+</svg><figcaption>Course grade against final-exam score for the example student. The line crosses 85% at a final score of 84.75%. Worked example, 12 December 2026.</figcaption></figure>
+
+<h2 id="how-to-calculate">How to Calculate a Weighted Grade</h2>
+<ol class="steps">
+<li>Copy the category weights from your syllabus or grade portal: Canvas assignment groups, PowerSchool categories, Google Classroom, Schoology, Skyward, Infinite Campus, Blackboard, D2L Brightspace and Moodle all name them differently, but the weights are the same idea. They should total 100%.</li>
+<li>Work out each category average as a percentage, or take the category average your gradebook already shows.</li>
+<li>Multiply each average by its weight.</li>
+<li>Add the products and divide by the total weight of the categories that have grades.</li>
+<li>Compare with your letter scale, and check the contribution of each category before deciding where to study next.</li>
+</ol>
+<figure class="chart"><svg viewBox="0 0 460 215" role="img" aria-label="Pie chart of category weights: final exam 40 percent, midterm 25 percent, homework 20 percent, quizzes 15 percent" width="100%">
+<path d="M110 105 L110.0 20.0 A85 85 0 0 1 190.8 78.7 Z" fill="#0E6655"/>
+<path d="M110 105 L190.8 78.7 A85 85 0 0 1 178.8 155.0 Z" fill="#B85C00"/>
+<path d="M110 105 L178.8 155.0 A85 85 0 0 1 60.0 173.8 Z" fill="#16233B"/>
+<path d="M110 105 L60.0 173.8 A85 85 0 0 1 110.0 20.0 Z" fill="#B85C00"/>
+<rect x="225" y="34" width="14" height="14" fill="#0E6655"/><text x="247" y="45" font-size="13">Homework 20%</text>
+<rect x="225" y="60" width="14" height="14" fill="#B85C00"/><text x="247" y="71" font-size="13">Quizzes 15%</text>
+<rect x="225" y="86" width="14" height="14" fill="#16233B"/><text x="247" y="97" font-size="13">Midterm 25%</text>
+<rect x="225" y="112" width="14" height="14" fill="#B85C00"/><text x="247" y="123" font-size="13">Final exam 40%</text>
+</svg><figcaption>How the example course grade is split. The final exam alone is two-fifths of the grade. Worked example, 12 December 2026.</figcaption></figure>
+
+<h4 id="grades-by-weight">How to Calculate Grades by Weight</h4>
+<p>Inside a category, scores combine; between categories, weights decide. A category with many small scores and a low weight barely moves your grade, while a category with one score and a high weight swings it, which is why one test can matter more than five homeworks. It is also why entering each quiz as its own weighted row double-counts: enter the category once, with its average, at the category weight. The same shape fits a <a href="/class-grade-calculator/">class grade calculator</a> question or a <a href="/course-grade-calculator/">course grade calculator</a> breakdown; what changes is only the category names and weights. For a single category check, such as quizzes alone, the <a href="/quiz-grade-calculator/">quiz grade calculator</a> and <a href="/assignment-grade-calculator/">assignment grade calculator</a> work at assignment level.</p>
+
+<h4 id="category-average">Category Average: Total Points or Equal Items?</h4>
+<p>Two quizzes, 8 out of 10 and 45 out of 50. By total points: 53 divided by 60 = <strong>88.33%</strong>, because the bigger quiz pulls harder. Each item equally: (80% + 90%) divided by 2 = <strong>85%</strong>. Canvas assignment groups and PowerSchool categories use total points inside the category by default; some teachers average the item percentages instead. This calculator takes the finished category average, so settle the method first: if your number disagrees with the gradebook, this hidden choice is the most common cause, and if the gradebook shows a category average, type that average directly and skip the argument.</p>
+
+<h4 id="drop-missing-excused">Drop the Lowest Score, Missing and Excused Work</h4>
+<p>Drop-lowest: remove the dropped score inside its category before averaging, then enter the category average; note that some gradebooks drop whichever score helps most when point values differ, which is not always the lowest percentage. Missing work usually counts as zero until handed in, so include a 0 in the category average only if your teacher counts it that way. Excused work leaves the maths entirely: exclude it, so it neither helps nor hurts. Extra credit can push a category, and the course, above 100%; enter the real average and the calculator keeps it, while any cap at 100 remains your school policy. The <a href="/test-grade-calculator/">test grade calculator</a> helps turn one test score into the percentage a category average needs.</p>
+
+<h4 id="weighted-grades-and-gpa">Weighted Grades and GPA</h4>
+<p>Sequence matters. A weighted grade, this page, turns categories into one course percentage. A letter scale turns that percentage into a letter and grade points. GPA then weights courses by credit hours, which is the <a href="/gpa-calculator/">GPA calculator</a> step. Weighted GPA is a fourth, different idea: bonus points for AP, IB or Honors difficulty, which is why it can pass 4.0. Do not add AP or Honors bonuses here; finish the course grade first, then use the <a href="/weighted-gpa-calculator/">weighted GPA calculator</a>, or the <a href="/unweighted-gpa-calculator/">unweighted GPA calculator</a> for the plain 4.0 scale. A <a href="/midterm-grade-calculator/">midterm grade calculator</a> question sits one step earlier, inside the course, like this page.</p>
+
+<h4 id="excel-sheets">Weighted Grades in Excel and Google Sheets</h4>
+<p>Category averages in B2:B5, weights as plain numbers (20, 15 and so on) in C2:C5: <code>=SUMPRODUCT(B2:B5,C2:C5)/SUM(C2:C5)</code>. If the weight cells are percent-formatted, so 20% is stored as 0.20, the same formula still works; just do not divide by 100 twice. For graded categories only, leave ungraded average cells blank and use <code>=SUMPRODUCT((B2:B5&lt;&gt;"")*B2:B5,C2:C5)/SUMPRODUCT((B2:B5&lt;&gt;"")*C2:C5)</code>, which divides by graded weight exactly as this page does. Or use the calculator above and copy the numbers into your sheet.</p>
+
+<h2 id="weights-not-100">What If Your Weights Don't Add Up to 100%?</h2>
+<p>Under 100 usually means a category is missing from your list, participation is the classic, or work is not graded yet. The calculator divides by the weight you entered and shows that total with a warning, so you see a so-far grade, never a fake final and never a refusal. Over 100 usually means a duplicated category, a category weight added on top of its own assignments, or a grade typed into the weight box. Decimal weights are fine: four labs at 12.5% each plus a 20% midterm and a 30% final total 100%, and grades of 92, 100, 78, 85, 81 and 88 give 86.975%. If your syllabus itself totals 98%, do not quietly rescale it; ask the teacher which weight is the typo. Relative weights also work, since 1, 1 and 2 behave as 25%, 25% and 50% when the formula divides by total weight.</p>
+<figure class="chart"><svg viewBox="0 0 560 90" role="img" aria-label="Bar showing 60 percent of the example course graded and 40 percent still remaining" width="100%">
+<rect x="30" y="25" width="300" height="34" fill="#0E6655"/><rect x="330" y="25" width="200" height="34" fill="#cbd5e1"/>
+<text x="180" y="47" text-anchor="middle" font-size="13" fill="#ffffff" font-weight="bold">Graded 60%</text>
+<text x="430" y="47" text-anchor="middle" font-size="13" font-weight="bold">Remaining 40%</text>
+</svg><figcaption>Weight graded against weight remaining in the example before the final. A so-far grade is only as settled as the graded share behind it. Worked example, 12 December 2026.</figcaption></figure>
+
+<h5 id="examples">Worked Examples</h5>
+<p>Example A, finished course: the contribution table above gives 85.10%, a B. Example B, mid-term: no final yet gives 85.17% so far, needing 84.75% on the final for 85% overall and 97.25% for 90%. Example C, the plain-average trap: 97, 93, 88 and 64 at weights 10, 10, 20 and 60 give 75.0% weighted against 85.5% plain. Example D, category method: 8/10 plus 45/50 gives 88.33% by total points and 85% with equal items. Example E, decimal weights: four 12.5% labs, a 20% midterm and a 30% final with grades 92, 100, 78, 85, 81 and 88 give 86.975%. All arithmetic was verified on 12 December 2026, and entering any example above reproduces it exactly.</p>
+
+<h5 id="mistakes">Common Mistakes</h5>
+<ol class="steps">
+<li>Averaging category percentages without their weights.</li>
+<li>Entering ungraded work as zero instead of leaving it blank.</li>
+<li>Typing points, such as 180, into a percent box instead of 180 out of 200 = 90%.</li>
+<li>Double-counting: each quiz weighted, and the quiz category weighted again.</li>
+<li>Mixing weight scales, 20 beside 0.15, in one list.</li>
+<li>Rounding each category before combining; round once at the end, and remember the letter comes from the unrounded grade unless your school rounds first.</li>
+<li>Ignoring drop-lowest, missing and excused rules inside a category.</li>
+<li>Reading the result as your official grade; syllabus rules, curves, late penalties and rounding policy belong to your school.</li>
+</ol>
+<p>These are the problems students actually bring to this page, gathered from competitor FAQ and mistakes sections and a Medium step-by-step guide checked on 12 December 2026; no usable public posts were found on Reddit, Quora, YouTube, Facebook, Instagram, TikTok, X or LinkedIn in that check, so no quotes are invented here. The recurring panic is the gradebook mismatch, and the fix is almost always one of the eight items above: check the category method, the blank-versus-zero choice, and the weights copied from the syllabus before doubting the arithmetic.</p>
+
+<h5 id="letter-scale">Letter Grade Scale</h5>
+<p>This calculator letters your result on the plus/minus scale: A+ from 97, A from 93, A- from 90, B+ from 87, B from 83, B- from 80, C+ from 77, C from 73, C- from 70, D+ from 67, D from 63, D- from 60, and F below 60, so the example 85.10% is a B. The whole-letter scale many schools use is A 90 to 100, B 80 to 89, C 70 to 79, D 60 to 69 and F below 60. Scales vary by school and country and this calculator does not let you edit the cut-offs, so read the percentage as the exact answer and the letter as this scale's label; the <a href="/letter-grade-calculator/">letter grade calculator</a> and <a href="/grade-scale/">grade scale</a> pages show the bands in full.</p>
+<figure class="chart"><svg viewBox="0 0 560 110" role="img" aria-label="Horizontal band chart of plus and minus letter grades from F below 60 percent to A plus at 97 to 100 percent, with the example 85.10 percent inside the B band" width="100%">
+<rect x="30" y="30" width="298" height="36" fill="#6B7280"/><text x="179" y="53" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="bold">F</text>
+<rect x="330" y="30" width="13" height="36" fill="#B85C00"/><rect x="345" y="30" width="18" height="36" fill="#B85C00"/>
+<rect x="365" y="30" width="13" height="36" fill="#B85C00"/><rect x="380" y="30" width="13" height="36" fill="#1F5A96"/>
+<rect x="395" y="30" width="18" height="36" fill="#0E6655"/><rect x="415" y="30" width="13" height="36" fill="#1F5A96"/>
+<rect x="430" y="30" width="13" height="36" fill="#0E6655"/><rect x="445" y="30" width="18" height="36" fill="#16233B"/>
+<rect x="465" y="30" width="13" height="36" fill="#0E6655"/><rect x="480" y="30" width="13" height="36" fill="#0E6655"/>
+<rect x="495" y="30" width="18" height="36" fill="#16233B"/><rect x="515" y="30" width="13" height="36" fill="#0E6655"/>
+<text x="454" y="53" text-anchor="middle" font-size="11" fill="#ffffff" font-weight="bold">B</text>
+<text x="30" y="86" font-size="11">0</text><text x="322" y="86" font-size="11">60</text>
+<text x="472" y="86" font-size="11">90</text><text x="512" y="86" font-size="11">100</text>
+</svg><figcaption>Plus/minus letter bands used by this calculator. The example 85.10% sits in the B band, 83 to 86.99. Scale checked 12 December 2026; your school may draw the lines differently.</figcaption></figure>
+
+<section class="signup" aria-label="Free PDF, email signup and paid kit">
+<h2 id="free-pdf">Free Weighted Grade Planner PDF and Kit</h2>
+<p>Download the <a href="/assets/weighted-grade-planner.pdf" download>free weighted grade planner PDF</a>: a syllabus weight table to fill in, a contribution column, so-far and needed boxes, the category-average reminder and the mistakes checklist. No sign-up is needed for the PDF. A paid multi-course grade planner kit, with what-if tables per letter, a syllabus-decoder checklist and a gradebook-mismatch troubleshooting sheet, is prepared for Gumroad; the purchase link will appear here when the product is published, and no price is claimed until then. Email signup for exam-season reminders is not wired yet: the form below is a placeholder and does not send or store anything.</p>
+<form onsubmit="return false"><label>Email address <input type="email" placeholder="you@example.com" disabled></label>
+<button type="button" class="btn" disabled>Coming soon</button></form>
+<p class="note">Affiliate disclosure: no affiliate links are live on this page today. If study-tool affiliate links or sponsored placements are added later, they will be labelled here and beside the link, and they will never change the calculator maths.</p>
+</section>
+
+<div class="mascot" aria-label="Site guide">
+<p><strong>Site guide</strong> (simple helper answering from this page, not a person and not an AI chatbot). Pick a question:</p>
+<div class="tool-actions">
+<button type="button" class="btn btn-ghost" onclick="document.getElementById('mascotAnswer').textContent='Divide by the weight graded so far and check the total weight shown; a missing participation category is the usual cause. See the weights section below the calculator.'">Weights do not add to 100?</button>
+<button type="button" class="btn btn-ghost" onclick="document.getElementById('mascotAnswer').textContent='Leave its grade box blank so it stays out of your so-far grade. Zero is only for work graded zero or missing work your teacher counts as zero.'">Category still empty?</button>
+<button type="button" class="btn btn-ghost" onclick="document.getElementById('mascotAnswer').textContent='Needed = (target x total weight - graded average x weight added up) divided by remaining weight. The example needs 84.75 percent on a 40 percent final to finish at 85.'">Need a target?</button>
+</div>
+<p id="mascotAnswer" aria-live="polite"></p>
+</div>
+
+<h2 id="faqs">Frequently Asked Questions</h2>
+<details><summary>How do I calculate my weighted grade?</summary><p>Multiply each category average by its weight, add the products, and divide by the total weight graded. Homework 92% at 20%, quizzes 88% at 15%, midterm 78% at 25% and a final of 85% at 40% give 8,510 divided by 100 = 85.10%, a B. Enter those four rows above and the calculator shows the same result.</p></details><details><summary>Do weights have to add up to 100%?</summary><p>For a finished course grade, yes. Mid-term they will not: divide by the weight graded so far for a so-far grade instead. The calculator always shows the total weight you entered and warns you when it is not 100%, so a partial total is never silently treated as final.</p></details><details><summary>Does an ungraded category count as zero?</summary><p>No. Leave its grade box blank, or leave the row out, and it stays out of the average. Enter 0 only when the work was graded zero or your teacher counts missing work as zero. Counting an ungraded 40% final as zero would turn the example 85.17% so-far grade into 51.10%.</p></details><details><summary>What if a category has no grades yet?</summary><p>It is excluded from your current grade, because there is nothing to average. Its weight is the remaining weight you use in the needed-on-the-rest formula below, and you can test scores for it by typing a trial grade into its row.</p></details><details><summary>Can I enter points instead of percentages?</summary><p>Not in these rows: each row takes a grade percentage and a weight percentage. Convert points first (46 out of 50 = 92%) and enter the percentage, or use the grade calculator points page for a course graded by total points.</p></details><details><summary>Total points or equal items inside a category?</summary><p>Work that out before entering the category average. Two quizzes of 8/10 and 45/50 average 88.33% by total points (53 of 60) but 85% if each item counts equally. Canvas assignment groups and PowerSchool categories use total points inside the category by default; some teachers average the percentages. If the gradebook already shows a category average, enter that average directly.</p></details><details><summary>My teacher drops the lowest quiz. How do I handle that?</summary><p>Leave the dropped score out when you average that category, then enter the category average here. There is no drop-lowest setting in this calculator, and some gradebooks drop whichever score helps most when point values differ, so check the syllabus rule.</p></details><details><summary>What is the difference between missing and excused work?</summary><p>Missing work usually counts as zero until it is handed in, so include a 0 in the category average if your teacher counts it that way. Excused work leaves the maths entirely: exclude it from the category average so it neither helps nor hurts.</p></details><details><summary>Why does my result not match Canvas or PowerSchool?</summary><p>Check, in order: the category-average method (total points or equal items), dropped scores, excused or missing work counted differently, ungraded groups left in or out, weights copied wrong from the syllabus, and rounding. Canvas and PowerSchool both leave a category with no graded items out and divide by the combined graded weight.</p></details><details><summary>Why does 90% on screen still show a B?</summary><p>The letter comes from the unrounded grade. A grade of 89.996% displays as 90% but is still below a 90% A- line, so it stays a B+ on the plus/minus scale this calculator uses, unless your school rounds before assigning letters.</p></details><details><summary>Can weights be decimals like 12.5%?</summary><p>Yes. Decimal weights work: four labs at 12.5% each plus a 20% midterm and a 30% final total 100%, and grades of 92, 100, 78, 85, 81 and 88 give 86.975%. Relative weights also work, because the formula divides by the total weight entered.</p></details><details><summary>Can my weighted grade go above 100%?</summary><p>Yes, with extra credit. Enter the real category average above 100 and the calculator keeps it in the weighted average. Whether your school caps the official grade at 100 is a syllabus rule, not arithmetic.</p></details><details><summary>What do I need on the rest for an A, B or C?</summary><p>Use needed = (target x 100 - points already banked) divided by remaining weight, worked through below. In the example, finishing at 85% needs 84.75% on a 40% final and finishing at 90% needs 97.25%. Above 100% means out of reach without extra credit; below 0 means already secured. The final grade calculator solves the single-final version for every letter.</p></details><details><summary>Is a weighted grade the same as a weighted GPA?</summary><p>No. A weighted grade combines categories inside one course into a percentage. A weighted GPA combines whole courses and adds bonus points for AP, IB or Honors difficulty, which is why it can pass 4.0. Finish the course grade here, then use the weighted GPA calculator for the GPA step.</p></details><details><summary>How is a weighted grade different from a simple average?</summary><p>A simple average counts every category equally; a weighted grade counts each by its syllabus share. Homework 97%, quizzes 93%, midterm 88% and final 64% at weights 10, 10, 20 and 60 average 85.5% plainly but only 75.0% weighted, because the weakest score owns three-fifths of the course.</p></details><details><summary>How much can one category move my grade?</summary><p>By its weight divided by 100, per point. One extra point in a 40%-weight category lifts your course grade 0.40 points; the same point in a 15% category lifts it 0.15 points. Study time earns most where remaining weight is heaviest.</p></details><details><summary>What is the Excel or Google Sheets formula?</summary><p>With category averages in B2:B5 and weights as plain numbers (20, 15 and so on) in C2:C5, use =SUMPRODUCT(B2:B5,C2:C5)/SUM(C2:C5). Do not divide by 100 twice if the weight cells are already percent-formatted.</p></details><details><summary>Is this my official grade, and is it private?</summary><p>No to official, yes to private. This page checks arithmetic in your browser; nothing you type is sent anywhere or saved. Syllabus rules, curves, late penalties, drop rules and rounding policy belong to your school, and the gradebook remains the official record.</p></details>
+<p class="note">Sources: Canvas Instructor Guide on weighting by assignment groups (group percentage = points earned divided by points possible, times group weight; ungraded groups excluded) and PowerSchool category-weighting documentation (sum of category percentage times weight, divided by sum of weights), both checked 12 December 2026. Worked examples are original and arithmetic-verified the same date. No expert review, rating or review count is claimed for this page.</p>
+
+<h2 id="related">Related Calculators</h2>
+<ul class="related">
+<li><a href="/">Grade Calculator</a></li>
+<li><a href="/final-grade-calculator/">Final Grade Calculator</a></li>
+<li><a href="/weighted-gpa-calculator/">Weighted GPA Calculator</a></li>
+<li><a href="/current-grade-calculator/">Current Grade Calculator</a></li>
+<li><a href="/what-if-grade-calculator/">What-If Grade Calculator</a></li>
+<li><a href="/canvas-grade-calculator/">Canvas Grade Calculator</a></li>
+<li><a href="/powerschool-grade-calculator/">PowerSchool Grade Calculator</a></li>
+<li><a href="/semester-grade-calculator/">Semester Grade Calculator</a></li>
+<li><a href="/class-grade-calculator/">Class Grade Calculator</a></li>
+<li><a href="/course-grade-calculator/">Course Grade Calculator</a></li>
+</ul>
+
+</div></main>
+<footer class="site"><div class="wrap">
+<nav aria-label="About GradeAndGPA">
+<a href="/about/">About</a><a href="/sources/">Sources</a><a href="/affiliate-disclosure/">Affiliate disclosure</a><a href="/contact/">Contact</a><a href="/sponsor/">Sponsor</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a>
+</nav>
+<p>&copy; <span id="year">2026</span> GradeAndGPA.com. Free grade and GPA calculators for students, teachers and parents. Results are estimates; always confirm official grades with your school. Not affiliated with College Board, ACT, the IB, Instructure (Canvas) or PowerSchool.</p>
+</div></footer>
+
+<button type="button" class="mascot-btn" id="mascotOpen" aria-expanded="false" aria-controls="mascotPanel"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M17 3l6 6L10 22H4v-6z" fill="#F6D77A" stroke="#16233B" stroke-width="1.75"/><path d="M14.5 5.5l6 6" stroke="#0E6655" stroke-width="1.75"/><circle cx="10" cy="13" r="1.3" fill="#16233B"/><circle cx="14" cy="17" r="1.3" fill="#16233B"/></svg><span class="mascot-label">Need help?</span></button>
+<div class="mascot-panel" id="mascotPanel" hidden role="dialog" aria-label="Site guide">
+<div class="mascot-head"><strong>Site guide</strong><button type="button" class="btn btn-ghost" id="mascotClose">Close</button></div>
+<p class="small">Answers from this site pages. It is a simple helper, not a person.</p>
+<div class="mascot-log" id="mascotLog" aria-live="polite"></div>
+<div class="mascot-quick">
+<button type="button" class="btn btn-ghost mascot-quick-btn" data-q="final">Find my final grade</button>
+<button type="button" class="btn btn-ghost mascot-quick-btn" data-q="gpa">Calculate GPA</button>
+<button type="button" class="btn btn-ghost mascot-quick-btn" data-q="score">What score do I need?</button>
+<button type="button" class="btn btn-ghost mascot-quick-btn" data-q="faq">Read the FAQ</button>
+</div>
+<form id="mascotForm"><label class="field"><span>Ask about a calculator</span><input id="mascotInput" type="text" autocomplete="off" placeholder="Example: weighted grade"></label>
+<button type="submit" class="btn">Ask</button></form>
+</div>
+<div class="mobile-result-bar" id="mobileResultBar" aria-live="polite"></div>
+<script>
+(function(){
+var openBtn=document.getElementById('mascotOpen'),panel=document.getElementById('mascotPanel'),loaded=false;
+function loadMascot(){
+ if(loaded)return;loaded=true;
+ var log=document.getElementById('mascotLog');
+ var answers={final:'Use the <a href="/final-grade-calculator/">final grade calculator</a> with your current grade, target and final weight.',
+  gpa:'Use the <a href="/gpa-calculator/">GPA calculator</a> for weighted and unweighted GPA, or the <a href="/college-gpa-calculator/">college GPA calculator</a> by credit hours.',
+  score:'For an exam, try the <a href="/exam-grade-calculator/">exam grade calculator</a>. For remaining work, try the <a href="/what-if-grade-calculator/">what-if grade calculator</a>.',
+  faq:'This page has a FAQ section below the calculator. <a href="#faqs">Jump to the FAQ</a> if this page has one.'};
+ document.querySelectorAll('.mascot-quick-btn').forEach(function(b){b.addEventListener('click',function(){log.innerHTML='<p>'+answers[b.getAttribute('data-q')]+'</p>';});});
+ document.getElementById('mascotForm').addEventListener('submit',function(e){e.preventDefault();
+  var q=document.getElementById('mascotInput').value.toLowerCase();
+  var hit=null;document.querySelectorAll('a[href^="/"]').forEach(function(a){if(!hit&&q.length>2&&a.textContent.toLowerCase().indexOf(q)>-1)hit=a;});
+  log.innerHTML=hit?'<p>Try <a href="'+hit.getAttribute('href')+'">'+hit.textContent+'</a>.</p>':'<p>I do not know that one. Try the search at the top of the page, or browse the <a href="/grade-calculators/">grade calculators</a>.</p>';});
+}
+openBtn.addEventListener('click',function(){loadMascot();panel.hidden=false;openBtn.setAttribute('aria-expanded','true');document.getElementById('mascotClose').focus();});
+function close(){panel.hidden=true;openBtn.setAttribute('aria-expanded','false');openBtn.focus();}
+document.getElementById('mascotClose').addEventListener('click',close);
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!panel.hidden)close();});
+var menu=document.getElementById('menuBtn'),nav=document.getElementById('mainNav');
+if(menu)menu.addEventListener('click',function(){var o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o);});
+var searchBtn=document.getElementById('searchBtn'),searchForm=document.getElementById('siteSearch');
+if(searchBtn)searchBtn.addEventListener('click',function(){searchForm.classList.toggle('open');});
+if(searchForm)searchForm.addEventListener('submit',function(e){e.preventDefault();var q=document.getElementById('siteSearchInput').value.toLowerCase();var hit=null;
+ document.querySelectorAll('.tool-card').forEach(function(c){var show=!q||c.textContent.toLowerCase().indexOf(q)>-1;c.style.display=show?'':'none';if(show&&!hit)hit=c;});
+ if(hit)hit.scrollIntoView();});
+var bar=document.getElementById('mobileResultBar');
+function checkBar(){var r=document.querySelector('.result.show .result-main');if(!r){bar.classList.remove('show');document.body.classList.remove('has-result-bar');return;}
+ var rect=r.getBoundingClientRect();var off=rect.bottom<0||rect.top>window.innerHeight;
+ if(off&&window.innerWidth<760){bar.textContent=r.textContent;bar.classList.add('show');document.body.classList.add('has-result-bar');}
+ else{bar.classList.remove('show');document.body.classList.remove('has-result-bar');}}
+window.addEventListener('scroll',checkBar,{passive:true});setInterval(checkBar,800);
+})();
+</script>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

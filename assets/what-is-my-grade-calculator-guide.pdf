@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 592 >>
+stream
+BT /F1 18 Tf 56 760 Td (What Is My Grade - Mode Picker and Formulas) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Points class: grade = total earned / total possible x 100.) Tj 0 -20 Td (Preset: 45/50 + 18/20 + 82/100 + 47/50 = 192/220 = 87.27% [B+].) Tj 0 -20 Td (Weighted class: grade so far = sum[category avg x weight]) Tj 0 -20 Td (                / weight graded so far [not 100 mid-term].) Tj 0 -20 Td (Example: [90x20 + 80x30 + 95x10] / 60 = 85.83%.) Tj 0 -20 Td (Equal items only: add percentages, divide by the count.) Tj 0 -20 Td (Blank is not zero. Missing entered as zero counts.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 635 >>
+stream
+BT /F1 18 Tf 56 760 Td (Locked In, Best Possible and Portal Checklist) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Locked in = grade so far x share graded. 56.5 from 70% graded) Tj 0 -20 Td (= 80.71% so far; best possible 56.5 + 30 = 86.5%.) Tj 0 -20 Td (Inside a category: points first. 9/10 + 40/50 = 49/60 = 81.67%,) Tj 0 -20 Td (not the 85% average of percentages.) Tj 0 -20 Td (Portal mismatch checklist: missing zeros, drops applied,) Tj 0 -20 Td (extra credit placement, What-If scores on, rounding rule,) Tj 0 -20 Td (letter scale, revised weights, missing category.) Tj 0 -20 Td (Checked 12 December 2026. Syllabus rules win.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000890 00000 n 
+0000001016 00000 n 
+0000001702 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1772
+%%EOF

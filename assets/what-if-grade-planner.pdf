@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 831 >>
+stream
+BT /F1 18 Tf 56 760 Td (What-If Grade Planner - Projected Final and Needed Average) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Projected grade = current x finished share + expected average x remaining share.) Tj 0 -20 Td (Needed average = [desired - current x finished share] / remaining share.) Tj 0 -20 Td (Example: 86% current, 35% left, 92% expected = 55.9 + 32.2 = 88.1%, a B+.) Tj 0 -20 Td (Finishing at 90% needs [90 - 55.9] / 0.35 = 97.4% average on the remaining work.) Tj 0 -20 Td (Needed over 100% = target out of reach without extra credit or a curve.) Tj 0 -20 Td (Needed 0% = target already secured, even with zeros on everything left.) Tj 0 -20 Td (Plus/minus scale: A+ 97, A 93, A- 90, B+ 87, B 83, B- 80, C+ 77, C 73, C- 70,) Tj 0 -20 Td (D+ 67, D 63, D- 60, F below 60. Syllabus cutoffs are the final authority.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 858 >>
+stream
+BT /F1 18 Tf 56 760 Td (Scenario Table [86% current, 35% remaining] + Finding Remaining Weight) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Average on remaining work -> projected final: 0 -> 55.9% F; 50 -> 73.4% C;) Tj 0 -20 Td (60 -> 76.9% C; 70 -> 80.4% B-; 80 -> 83.9% B; 85 -> 85.7% B; 90 -> 87.4% B+;) Tj 0 -20 Td (92 -> 88.1% B+; 95 -> 89.2% B+; 100 -> 90.9% A-. Floor 55.9%, ceiling 90.9%.) Tj 0 -20 Td (Needed average per letter: A 106.0 [out of reach], A- 97.4, B+ 88.9, B 77.4, B- 68.9.) Tj 0 -20 Td (Remaining weight = syllabus weights of all ungraded work added together.) Tj 0 -20 Td (Points course: remaining points / total points x 100. 200 of 700 = 28.6%.) Tj 0 -20 Td (Canvas What-If Grades: student-only hypothetical scores in Canvas [Instructure) Tj 0 -20 Td (guide, updated 30 Sep 2026, accessed 12 Dec 2026]. Not affiliated with Canvas.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000001129 00000 n 
+0000001255 00000 n 
+0000002164 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2234
+%%EOF

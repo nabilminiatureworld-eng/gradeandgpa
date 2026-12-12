@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 468 >>
+stream
+BT /F1 18 Tf 56 760 Td (Gradebook Guide - Setup and Final Grades) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Category % = points earned / points possible x 100 [add points first].) Tj 0 -20 Td (Final % = sum[category % x weight] / weights with marks.) Tj 0 -20 Td (Preset: 95, 90, 92 at weights 20, 30, 50 = 92%, an A-.) Tj 0 -20 Td (Empty category excluded and renormalised - never counted as zero.) Tj 0 -20 Td (Blank weights = total-points mode, labelled as such.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 466 >>
+stream
+BT /F1 18 Tf 56 760 Td (Codes, Statistics and End-of-Term Check) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Blank ungraded/excluded - m missing zero counted - ex excused excluded.) Tj 0 -20 Td (Missing zero vs excused example: 80.25% vs 90.25% final grade.) Tj 0 -20 Td (Class finals 92, 84, 77, 95: mean 87, median 88.) Tj 0 -20 Td (Export CSV backup; clearing browser data deletes the register.) Tj 0 -20 Td (Checked 12 Dec 2026. Official SIS gradebook is final.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000766 00000 n 
+0000000892 00000 n 
+0000001409 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1479
+%%EOF

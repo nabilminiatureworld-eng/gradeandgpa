@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 762 >>
+stream
+BT /F1 18 Tf 56 760 Td (GPA Without Credits Chart - Equal-Weight Classes) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (GPA without credits = total grade points / number of graded classes.) Tj 0 -20 Td (Grade points: A+ 4.0, A 4.0, A- 3.7, B+ 3.3, B 3.0, B- 2.7, C+ 2.3, C 2.0,) Tj 0 -20 Td (C- 1.7, D+ 1.3, D 1.0, D- 0.7, F 0.0. A+ is capped at 4.0 on this scale.) Tj 0 -20 Td (Example: A-, B, A, B+, A = 3.7 + 3.0 + 4.0 + 3.3 + 4.0 = 18.0 points;) Tj 0 -20 Td (18.0 / 5 classes = 3.60 GPA [the calculator prints 3.6].) Tj 0 -20 Td (Exact when all classes carry equal credit or the school assigns none.) Tj 0 -20 Td (Leave pass/fail, withdrawn, incomplete and audit classes out entirely.) Tj 0 -20 Td (An F counts: 0.0 points, still one class in the denominator.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 837 >>
+stream
+BT /F1 18 Tf 56 760 Td (Equal Weight vs Credit Weight + Quick Mixes) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Preset grades with credits 3/4/3/3/1: 49.0 quality points / 14 credits = 3.50,) Tj 0 -20 Td (which is 0.10 below the equal-weight 3.60 - the B sits in the 4-credit class.) Tj 0 -20 Td (Divergence case: A in a 0.5-credit lab + C in a 4-credit course = 3.00 equal) Tj 0 -20 Td (weight, but 10.0 / 4.5 = 2.22 credit-weighted. Small classes get a big vote.) Tj 0 -20 Td (Quick mixes, 5 classes: 5A 4.00; 4A+1B 3.80; 3A+2B 3.60; 2A+3B 3.40; 5B 3.00.) Tj 0 -20 Td (One grade in 5 classes: B to A adds 0.20; B to B+ adds 0.06; A to F drops 0.80.) Tj 0 -20 Td (Sources: NCES High School Transcript Studies [nces.ed.gov] and UNC Asheville) Tj 0 -20 Td (Registrar [unca.edu], accessed 12 Dec 2026. Your school table is the authority.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000001060 00000 n 
+0000001186 00000 n 
+0000002074 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2144
+%%EOF

@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 727 >>
+stream
+BT /F1 18 Tf 56 760 Td (Midterm Grade Planner - Score Needed on the Midterm) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Formula: needed = [desired - current x [100 - weight] / 100] / [weight / 100].) Tj 0 -20 Td (Example: 84% before, want 88% after, midterm worth 25%: banked 84 x 0.75 = 63,) Tj 0 -20 Td (needed = [88 - 63] / 0.25 = 100%. Highest reachable at 100% on the midterm: 88%.) Tj 0 -20 Td (Keep your grade: set desired = current; you need that same % on the midterm.) Tj 0 -20 Td (Display rounds to nearest hundredth, NOT up - aim above the number shown.) Tj 0 -20 Td (Weight examples 15-30% on the page are examples only; syllabus decides.) Tj 0 -20 Td (Source: weighted-average formula, checked 12 December 2026.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 715 >>
+stream
+BT /F1 18 Tf 56 760 Td (Needed by Weight + Target Letters [84% before, by hand]) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Want 88%: weight 15% needs 110.67 [highest 86.4]; 20% needs 104 [87.2];) Tj 0 -20 Td (25% needs 100 [88]; 30% needs 97.33 [88.8]; 40% needs 94 [90.4].) Tj 0 -20 Td (At 25% weight, target letters: B+ 87 needs 96; B 83 needs 80; B- 80 needs 68;) Tj 0 -20 Td (C+ 77 needs 56; C 73 needs 40; D 63 and D- 60 already banked [63 points].) Tj 0 -20 Td (A- 90 would need 108 - recovery via later work and the final, still ahead.) Tj 0 -20 Td (NCES: grade points A=4 B=3 C=2 D=1 F=0; cutoffs not nationally standardised) Tj 0 -20 Td ([NCES High School Transcript Studies, accessed 12 December 2026].) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000001025 00000 n 
+0000001151 00000 n 
+0000001917 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1987
+%%EOF

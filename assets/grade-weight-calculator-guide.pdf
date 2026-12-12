@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 481 >>
+stream
+BT /F1 18 Tf 56 760 Td (Grade Weight Guide - Impact and Needed Formulas) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Move = [score - current grade] x weight / 100.) Tj 0 -20 Td (Preset: 88% current, 70% score, 15% weight: new grade 85.3%, move -2.7.) Tj 0 -20 Td (A zero at 15% weight from 88% gives 74.8%; a 50% score gives 82.3%.) Tj 0 -20 Td (Needed weight = [target - current] / [score - current] x 100.) Tj 0 -20 Td (Needed score = [target - current x [1 - weight]] / weight.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 479 >>
+stream
+BT /F1 18 Tf 56 760 Td (Effective Weight and Points Conversion) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (One of 8 equal homeworks in a 20% category: 20 / 8 = 2.5% of the course.) Tj 0 -20 Td (By points: 20 x 50/400 = 2.5% for a 50-point item in a 400-point category.) Tj 0 -20 Td (Points class: weight = points possible / total course points.) Tj 0 -20 Td (200 of 1,000 points = 20% weight; 25 of 1,000 = 2.5%.) Tj 0 -20 Td (Checked 12 Dec 2026. Your syllabus weights decide.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000779 00000 n 
+0000000905 00000 n 
+0000001435 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1505
+%%EOF

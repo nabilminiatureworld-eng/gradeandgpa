@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1020 >>
+stream
+BT /F1 18 Tf 56 760 Td (Percentage to GPA Chart - GradeAndGPA) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Common unweighted 4.0 plus/minus convention, checked 12 Dec 2026.) Tj 0 -20 Td (No universal official conversion exists; your school table wins.) Tj 0 -20 Td () Tj 0 -20 Td (PERCENT BAND   LETTER   GPA POINTS) Tj 0 -20 Td (97-100         A+       4.0) Tj 0 -20 Td (93-96          A        4.0) Tj 0 -20 Td (90-92          A-       3.7) Tj 0 -20 Td (87-89          B+       3.3) Tj 0 -20 Td (83-86          B        3.0) Tj 0 -20 Td (80-82          B-       2.7) Tj 0 -20 Td (77-79          C+       2.3) Tj 0 -20 Td (73-76          C        2.0) Tj 0 -20 Td (70-72          C-       1.7) Tj 0 -20 Td (67-69          D+       1.3) Tj 0 -20 Td (63-66          D        1.0) Tj 0 -20 Td (60-62          D-       0.7) Tj 0 -20 Td (Below 60       F        0.0) Tj 0 -20 Td () Tj 0 -20 Td (Examples: 93% = A 4.0. 85% = B 3.0, 2 points below B+.) Tj 0 -20 Td (72% = C- 1.7, 1 point below C. 89.5% = B+ 3.3, no rounding.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 1050 >>
+stream
+BT /F1 18 Tf 56 760 Td (METHODS COMPARED - READ THE LABEL) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Percent   Letter mapping   Linear estimate [percent / 25]) Tj 0 -20 Td (93%       A  4.0           3.72) Tj 0 -20 Td (85%       B  3.0           3.40) Tj 0 -20 Td (72%       C- 1.7           2.88) Tj 0 -20 Td (59%       F  0.0           2.36  [linear misleads at the low end]) Tj 0 -20 Td () Tj 0 -20 Td (Letter mapping is the transcript-style answer. Linear is a rough) Tj 0 -20 Td (estimate some portals use; never quote it as your GPA.) Tj 0 -20 Td (Percent / 9.5 is a 10-point CGPA [CBSE], not a 4.0 GPA.) Tj 0 -20 Td (Weighted GPA cannot come from one percentage.) Tj 0 -20 Td () Tj 0 -20 Td (APPLICATIONS) Tj 0 -20 Td (Report the GPA and scale your school reports. Colleges commonly) Tj 0 -20 Td (recalculate from the transcript. Do not invent a conversion.) Tj 0 -20 Td (Bands compress ranges, so converting back does not return the) Tj 0 -20 Td (original percent.) Tj 0 -20 Td () Tj 0 -20 Td (gradeandgpa.com/percentage-to-gpa-calculator/) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000001319 00000 n 
+0000001445 00000 n 
+0000002547 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2617
+%%EOF

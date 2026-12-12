@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 580 >>
+stream
+BT /F1 18 Tf 56 760 Td (Quiz Grade Chart - Formula and 20-Question Table) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Quiz grade % = correct answers / total questions x 100.) Tj 0 -20 Td (Example: 17 / 20 = 85% [B on common plus/minus scale, B+ starts at 87].) Tj 0 -20 Td (Each question worth: 10Q = 10 pts, 15Q = 6.67, 20Q = 5, 25Q = 4, 30Q = 3.33.) Tj 0 -20 Td (20 questions: miss 1 = 95% A, miss 2 = 90% A-, miss 3 = 85% B,) Tj 0 -20 Td (miss 4 = 80% B-, miss 5 = 75% C, miss 8 = 60% D- [lowest pass].) Tj 0 -20 Td (Partial credit: type decimals, e.g. 16.5 / 20 = 82.5% [B-].) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 628 >>
+stream
+BT /F1 18 Tf 56 760 Td (Drop Lowest, Category Weight and Negative Marking) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Drop lowest: 85, 90, 40, 95 average 77.5%; without the 40 they average 90%.) Tj 0 -20 Td (Different lengths: add correct and totals first [17/20 + 9/10 = 26/30 = 86.7%].) Tj 0 -20 Td (Category impact: quizzes at 15% weight, average 85% adds 12.75 course points;) Tj 0 -20 Td (average 95% adds 14.25 - a 1.5 point course-grade difference.) Tj 0 -20 Td (Negative marking 0.25: 16 correct, 4 wrong nets 15/20 = 75% [C].) Tj 0 -20 Td (Letter scales differ by school; syllabus scale is final. Checked 12 Dec 2026.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000878 00000 n 
+0000001004 00000 n 
+0000001683 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1753
+%%EOF

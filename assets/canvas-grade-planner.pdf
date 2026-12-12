@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 609 >>
+stream
+BT /F1 18 Tf 56 760 Td (Canvas Grade Planner - Weighted Assignment Groups) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Group % = points earned in group / points possible in group [add points,) Tj 0 -20 Td (do not average percentages]. Course grade = sum[group % x weight] /) Tj 0 -20 Td (total weight entered. Preset: 92x40 + 85x20 + 95x10 + 88x15 + 90x15) Tj 0 -20 Td (= 9000 / 100 = 90.0% [A-]. Contributions: 36.8 + 17 + 9.5 + 13.2 + 13.5.) Tj 0 -20 Td (Not affiliated with Instructure/Canvas. No login - manual entry only.) Tj 0 -20 Td (Source: Instructure Canvas guides, accessed 12 Dec 2026 [see page].) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 758 >>
+stream
+BT /F1 18 Tf 56 760 Td (Current vs Total, Drop Lowest, What-If) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Current grade = graded work only [default view]. Total grade = all) Tj 0 -20 Td (assignments, ungraded counts as zero. Preset without final: current) Tj 0 -20 Td (7650/85 = 90.0%; final as 0: 7650/100 = 76.5%; final 70: 87.0%;) Tj 0 -20 Td (final 100: 91.5%. Needed for 90.0 overall: [9000-7650]/15 = 90%.) Tj 0 -20 Td (Drop lowest removes the score giving the BEST group % [points matter]:) Tj 0 -20 Td (50/50, 65/100, 12/24 -> Canvas drops 65/100, leaving 62/74 = 83.78%,) Tj 0 -20 Td (not the 50% score. Never-drop assignments are protected. Excused = out.) Tj 0 -20 Td (Posted zero / missing-policy grade = in. Blank ungraded = current-view out.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000907 00000 n 
+0000001033 00000 n 
+0000001842 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1912
+%%EOF

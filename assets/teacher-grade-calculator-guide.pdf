@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 470 >>
+stream
+BT /F1 18 Tf 56 760 Td (Teacher Grade Guide - Stack and Course Check) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Stack % = [total - wrong] / total x 100. 3 wrong on 25 = 88%, B+.) Tj 0 -20 Td (Course % = sum[score x weight] / graded weight.) Tj 0 -20 Td (Homework 92 [20], quizzes 88 [30], tests 85 [50] = 87.3%, B+.) Tj 0 -20 Td (Mid-term: divide by graded weight and state the weight covered.) Tj 0 -20 Td (Blank excluded, zero counted, excused excluded permanently.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 449 >>
+stream
+BT /F1 18 Tf 56 760 Td (What a Student Still Needs) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Needed = [target x total weight - banked points] / remaining weight.) Tj 0 -20 Td (95/90/88 at 20/15/30 with 35 remaining: 88.86 needed for 90%.) Tj 0 -20 Td (Secured = letter already certain. Out of Reach = needs over 100%.) Tj 0 -20 Td (Half credit: 2.5 wrong on 15 = 83.33%, a B.) Tj 0 -20 Td (Checked 12 Dec 2026. Syllabus and school policy decide.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000768 00000 n 
+0000000894 00000 n 
+0000001394 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1464
+%%EOF
