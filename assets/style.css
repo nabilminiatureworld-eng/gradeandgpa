@@ -1812,3 +1812,74 @@ header.site #searchBtn{padding:7px 15px;min-height:38px;font-size:13.5px}
 @media(max-width:860px){.pdf-rich-grid{grid-template-columns:1fr;gap:26px;padding:26px 22px}
  .pdf-btn{width:100%}}
 .pdf-inside{grid-template-columns:1fr!important}
+
+/* ===== Full-page audit fixes (16 Dec, nabil: many problems) ===== */
+/* Side panel: natural height, sticky, related cards fill it, no empty purple */
+.calc-layout{align-items:start}
+.calc-side{height:auto!important}
+.calc-side .side-links{margin-top:0!important}
+.side-links a{position:relative;padding:13px 40px 13px 16px;background:rgba(246,215,122,.12)}
+.side-links a strong{display:block;color:#f6d77a;font-size:16px;line-height:1.3}
+.side-links a span{display:block;color:#d8ccff;font-size:13.5px;font-weight:600;line-height:1.4;margin-top:2px}
+.side-links a em{position:absolute;right:14px;top:50%;transform:translateY(-50%);
+ font-style:normal;color:#f6d77a;font-size:20px;font-weight:900}
+.side-links a:hover{background:rgba(246,215,122,.24)}
+@media(min-width:980px){.calc-layout-final .calc-side{position:sticky;top:88px;padding-bottom:24px}}
+/* Planner + Advanced inside purple calc card: readable gold headings, even fields */
+.calc-card .planner h3,.calc-card .stack h3,.calc-card .calc-extra h3{
+ color:#f6d77a!important;font-size:21px;line-height:1.3;margin:8px 0 14px}
+.calc-card .planner{border-top:2px dashed rgba(246,215,122,.45);padding-top:20px}
+.calc-card details summary{color:#f6d77a;font-weight:800;font-size:16.5px;cursor:pointer;padding:6px 0}
+.calc-card .planner-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;
+ background:rgba(246,215,122,.1);border:1px solid rgba(246,215,122,.35);
+ border-radius:16px;padding:16px;margin-bottom:14px}
+.calc-card .planner-row .field span{color:#f6d77a;font-weight:800}
+.calc-card .planner-row .field input{width:100%;box-sizing:border-box;height:50px}
+#plannerAdd{min-height:50px;padding:12px 26px;font-weight:800;border-radius:999px;
+ background:linear-gradient(180deg,#f8dc8f,#f6d77a)!important;color:#2a0a5e!important;
+ border:2px solid #2a0a5e!important;box-shadow:4px 4px 0 rgba(8,0,36,.55)}
+#plannerOut{margin-top:16px}
+#plannerOut .note{color:#d8ccff!important}
+@media(max-width:759px){.calc-card .planner-row{grid-template-columns:1fr 1fr;padding:14px}
+ #plannerAdd{width:100%}}
+/* Calc-extra tables readable on purple */
+.calc-card .calc-extra table{width:100%;border-collapse:collapse}
+.calc-card .calc-extra th,.calc-card .calc-extra td{padding:9px 12px;text-align:left}
+.calc-card .note{color:#d8ccff}
+/* Hero answer balance */
+.final-hero-answer{max-width:1240px}
+.da-grid{align-items:stretch}
+.da-tile{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.da-tile strong{font-size:44px;line-height:1}
+/* Less empty band bottom everywhere */
+.band{padding-bottom:88px!important}
+.home-carousel,.home-landing{padding-bottom:84px!important}
+@media(max-width:759px){.band{padding-bottom:76px!important}}
+/* Equal-height point/example/mistake cards */
+.band ol:not(.related):not(.toc-list)>li,.band ul:not(.related):not(.trust-strip):not(.side-links):not(.toc-list)>li{height:100%;box-sizing:border-box}
+/* Bottom related: equal cards */
+.related{grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))!important}
+.related a{height:100%;box-sizing:border-box;display:flex;align-items:center;min-height:58px}
+/* Tables: scroll inside wrap on mobile, never cut page */
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.table-wrap table{min-width:520px}
+@media(max-width:759px){.table-wrap table{font-size:14.5px}
+ .data-table th,.data-table td{padding:9px 10px;white-space:nowrap}}
+/* Feedback textarea clearly visible */
+.feedback-form textarea{border:2px solid #f6d77a;box-shadow:4px 4px 0 rgba(8,0,36,.5)}
+/* Mobile: sticky result bar + help + TOC never cover content/footer */
+@media(max-width:759px){
+ body{padding-bottom:52px}
+ .mascot-btn{bottom:64px!important}
+ footer.site{padding-left:64px}
+ .final-hero-books{margin-top:10px}
+ .da-question{margin-top:22px}
+}
+/* Action buttons sit on gold band: purple fill, gold text (gold-on-gold was invisible) */
+.tool-actions:has(> a[download])>.btn{
+ background:linear-gradient(170deg,#3b1478,#2a0a5e)!important;color:#f6d77a!important;
+ border-color:#2a0a5e!important;box-shadow:5px 5px 0 rgba(90,60,0,.55)}
+.tool-actions:has(> a[download])>.btn:hover{
+ background:linear-gradient(170deg,#4c1d95,#3b1478)!important;box-shadow:7px 7px 0 rgba(90,60,0,.55)}
+.band-purple .tool-actions:has(> a[download])>.btn{
+ background:linear-gradient(180deg,#f8dc8f,#f6d77a)!important;color:#2a0a5e!important}
