@@ -1262,3 +1262,23 @@ header.site nav.main a.active:hover,header.site nav.main a.active:focus-visible{
 header.site nav.main a:focus-visible{outline:3px solid #ffd60a;outline-offset:2px}
 figure.chart.chart-right,figure.chart.chart-left{clear:both}
 .band p,.band-yellow p{max-width:1060px}
+
+/* Balance answer box + hero text width (16 Dec screenshot) */
+.page-hero .direct-answer{padding:18px 20px;margin:14px 0}
+.da-grid{align-items:stretch;gap:22px}
+.da-text{display:flex;flex-direction:column;gap:16px}
+.da-text .da-tile{margin-top:auto}
+.da-side{display:flex}
+.da-formula-card{display:flex;flex-direction:column;flex:1}
+.da-formula-card .formula{flex:1;display:flex;align-items:center;
+ font-size:15px;padding:14px 16px}
+.page-hero-text p,.page-hero .hero-lede{max-width:none}
+.page-hero-layout{align-items:center}
+.home-hero .hero-lede{max-width:none}
+.landing-sub{max-width:900px}
+.page-hero-layout{align-items:stretch}
+.page-hero-visual{align-items:center}
+.hero-visual-card{width:100%;min-height:360px;display:flex;flex-direction:column;
+ justify-content:center;padding:38px 30px}
+.hero-visual-card .hero-chips span{font-size:17px;padding:10px 14px}
+@media(max-width:900px){.hero-visual-card{min-height:0;padding:26px 20px}}
