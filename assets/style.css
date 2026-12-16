@@ -1541,3 +1541,57 @@ main{padding-bottom:0}
 .footer-tagline{font-size:19px;font-weight:900;color:#f6d77a;margin:14px 0 6px}
 @media(max-width:900px){.brand-tagline{display:none}}
 .home-hero>.hero-floats{position:absolute!important;inset:0;z-index:0;pointer-events:none}
+
+/* ===== Header polish (16 Dec, nabil): Grade/GPA a little smaller,
+   logo + brand + tagline and every nav item with nice even gaps,
+   balanced spacing, no crowding on desktop or mobile ===== */
+header.site .wrap{gap:20px;min-height:62px;padding-top:7px;padding-bottom:7px}
+header.site .logo{font-size:19px;gap:9px}
+header.site .logo svg{width:40px;height:44px}
+header.site .brand-tagline{font-size:9.5px;margin-top:1px}
+header.site nav.main{flex:1 1 auto;justify-content:space-evenly;gap:4px;margin-left:4px}
+header.site nav.main a{font-size:12px;padding:6px 8px}
+header.site #searchBtn{padding:7px 15px;min-height:38px;font-size:13.5px}
+@media(max-width:1100px){
+ header.site .wrap{gap:14px}
+ header.site .logo{font-size:18px}
+ header.site .logo svg{width:36px;height:40px}
+ header.site nav.main a{font-size:11.5px;padding:6px 6px}
+ header.site #searchBtn{padding:6px 13px;font-size:13px}
+}
+/* Tablet: switch to Menu before the nav can crowd or overflow */
+@media(max-width:1120px){
+ header.site .wrap{flex-wrap:nowrap;position:relative;gap:12px;min-height:60px}
+ header.site .btn.menu-btn{display:inline-flex;margin-left:auto}
+ header.site nav.main{display:none}
+ header.site nav.main.open{display:flex;position:absolute;top:100%;left:0;right:0;z-index:56;
+  flex-direction:column;gap:2px;margin-left:0;
+  background:linear-gradient(180deg,#2a0a5e,#1b0640);
+  border-bottom:3px solid #f6d77a;padding:8px 12px 12px;
+  box-shadow:0 18px 36px rgba(8,0,36,.45)}
+ header.site nav.main.open a{font-size:15px;padding:11px 14px;border-radius:12px}
+ header.site .menu-btn{padding:6px 14px;font-size:13.5px;min-height:38px}
+ header.site #searchBtn{padding:6px 14px;font-size:13.5px;min-height:38px}
+ header.site .site-search.open{position:absolute;top:100%;left:0;right:0;z-index:56;
+  background:#2a0a5e;padding:10px 12px;border-bottom:3px solid #f6d77a}
+}
+@media(max-width:759px){
+ header.site .wrap{gap:10px;min-height:58px;padding-top:6px;padding-bottom:6px}
+ header.site .logo{font-size:17px;gap:7px}
+ header.site .logo svg{width:34px;height:37px}
+ header.site .menu-btn,header.site #searchBtn{padding:6px 13px;font-size:13.5px}
+}
+@media(max-width:1400px){
+ header.site .wrap{gap:14px}
+ header.site .logo{font-size:17.5px;gap:8px}
+ header.site .logo svg{width:36px;height:40px}
+ header.site .brand-tagline{font-size:9px}
+ header.site nav.main a{font-size:11px;padding:5px 6px}
+ header.site #searchBtn{padding:6px 13px;font-size:12.5px;min-height:36px}
+}
+
+@media(max-width:759px){
+ header.site .logo{font-size:17px;gap:7px}
+ header.site .logo svg{width:34px;height:37px}
+ header.site .menu-btn,header.site #searchBtn{padding:6px 13px;font-size:13.5px;min-height:38px}
+}
