@@ -1014,3 +1014,14 @@ mark,.mark{background:transparent;color:inherit;padding:0;font-weight:700}
  .tool-card,.hero-cta a{transition:none}
  .tool-card:hover,.hero-cta a:hover{transform:none}
 }
+
+/* Headings sit ON the ruled lines too (16 Dec, nabil: MUST wherever
+   ruled lines are used). Heading font/line-height tuned so the
+   baseline lands on a rule: 27px type in a 28px line box puts the
+   baseline at ~19-20px, exactly where the rule is drawn. */
+.band-yellow h2{font-size:27px;line-height:28px;margin:28px 0}
+.band-yellow .calc-heading{font-size:30px;line-height:28px;margin:0 0 14px}
+@media(max-width:759px){
+ .band-yellow h2{font-size:24px;line-height:28px}
+ .band-yellow .calc-heading{font-size:26px;line-height:28px}
+}
