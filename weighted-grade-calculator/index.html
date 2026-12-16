@@ -46,7 +46,7 @@
 <button type="button" class="btn btn-ghost" onclick="speechSynthesis.speak(new SpeechSynthesisUtterance(document.querySelector('.direct-answer').innerText))">Listen to the direct answer</button>
 </div>
 <p>This weighted grade calculator is built for one course graded by category weights: homework, quizzes, tests, labs, projects, participation, midterm and final exam, each worth a fixed share of your grade in the syllabus. Students also call the result a weighted average grade or weighted course grade, and search for how to calculate grades by weight or a category-weighted grade; every name means the same maths. Enter each category once, with its average, and you get your grade so far and the total weight behind it. It is not a weighted GPA, which weights whole courses by credit hours and difficulty (AP, IB, Honors): use the <a href="../weighted-gpa-calculator/">weighted GPA calculator</a> for that. For a general points-or-percent grade, start from the <a href="../">grade calculator</a>.</p>
-<nav class="toc" aria-label="Table of contents"><strong>On this page</strong><ol><li><a href="#calculator-heading">Weighted Grade Calculator</a></li><li><a href="#how-it-works">How does a weighted grade calculator work?</a></li>
+<nav class="toc toc-source" hidden aria-hidden="true" aria-label="Table of contents"><strong>On this page</strong><ol><li><a href="#calculator-heading">Weighted Grade Calculator</a></li><li><a href="#how-it-works">How does a weighted grade calculator work?</a></li>
 <li><a href="#final-grade-calculator-weighted">Final grade calculator weighted</a></li>
 <li><a href="#how-to-calculate">How to calculate a weighted grade</a></li>
 <li><a href="#weights-not-100">What if your weights do not add up to 100%?</a></li>
@@ -57,7 +57,7 @@
 <li><a href="#faqs">Frequently asked questions</a></li>
 <li><a href="#related">Related calculators</a></li>
 </ol></nav>
-<div class="ad-slot" aria-hidden="true">Advertisement</div>
+
 
 <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0,38 C180,72 360,4 540,30 C720,56 900,70 1080,44 C1220,24 1340,18 1440,36 L1440,70 L0,70 Z" fill="#3b1478"/></svg></section>
 <section class="band band-purple page-content"><h2 id="final-grade-calculator-weighted">Final Grade Calculator Weighted</h2>
@@ -79,7 +79,7 @@
 <tr><td><strong>Course grade</strong></td><td></td><td><strong>100%</strong></td><td><strong>85.10%</strong></td></tr>
 </tbody></table></div>
 <p class="note">Source: worked example, arithmetic verified 12 December 2026. Your syllabus sets the real weights.</p>
-<figure class="chart"><svg viewBox="0 0 560 230" role="img" aria-label="Bar chart of points banked per category against each category maximum: homework 18.40 of 20, quizzes 13.20 of 15, midterm 19.50 of 25, final exam 34.00 of 40" width="100%">
+<figure class="chart chart-right"><svg viewBox="0 0 560 230" role="img" aria-label="Bar chart of points banked per category against each category maximum: homework 18.40 of 20, quizzes 13.20 of 15, midterm 19.50 of 25, final exam 34.00 of 40" width="100%">
 <line x1="45" y1="180" x2="545" y2="180" stroke="#6B7280"/>
 <rect x="70" y="105" width="34" height="75" fill="#cbd5e1"/><rect x="108" y="111" width="34" height="69" fill="#0E6655"/>
 <rect x="195" y="124" width="34" height="56" fill="#cbd5e1"/><rect x="233" y="130" width="34" height="50" fill="#B85C00"/>
@@ -121,7 +121,7 @@
 <tr><td>100%</td><td>91.10%</td></tr>
 </tbody></table></div>
 <p class="note">Source: worked example, verified 12 December 2026. Each final-exam point moves the course grade 0.40 points at 40% weight.</p>
-<figure class="chart"><svg viewBox="0 0 560 225" role="img" aria-label="Line chart showing course grade rising 0.4 points per final-exam point: 71.1 percent at a final score of 50, 79.1 at 70, 83.1 at 80, 87.1 at 90 and 91.1 at 100, crossing 85 percent at a final score of 84.75" width="100%">
+<figure class="chart chart-left"><svg viewBox="0 0 560 225" role="img" aria-label="Line chart showing course grade rising 0.4 points per final-exam point: 71.1 percent at a final score of 50, 79.1 at 70, 83.1 at 80, 87.1 at 90 and 91.1 at 100, crossing 85 percent at a final score of 84.75" width="100%">
 <line x1="60" y1="180" x2="530" y2="180" stroke="#6B7280"/><line x1="60" y1="25" x2="60" y2="180" stroke="#6B7280"/>
 <text x="60" y="16" font-size="12" fill="#4F5B6D">Course grade (%)</text>
 <polyline points="60,146 248,107 342,88 436,68 530,49" fill="none" stroke="#0E6655" stroke-width="3"/>
@@ -149,7 +149,7 @@
 <li>Add the products and divide by the total weight of the categories that have grades.</li>
 <li>Compare with your letter scale, and check the contribution of each category before deciding where to study next.</li>
 </ol>
-<figure class="chart"><svg viewBox="0 0 460 215" role="img" aria-label="Pie chart of category weights: final exam 40 percent, midterm 25 percent, homework 20 percent, quizzes 15 percent" width="100%">
+<figure class="chart chart-right"><svg viewBox="0 0 460 215" role="img" aria-label="Pie chart of category weights: final exam 40 percent, midterm 25 percent, homework 20 percent, quizzes 15 percent" width="100%">
 <path d="M110 105 L110.0 20.0 A85 85 0 0 1 190.8 78.7 Z" fill="#0E6655"/>
 <path d="M110 105 L190.8 78.7 A85 85 0 0 1 178.8 155.0 Z" fill="#B85C00"/>
 <path d="M110 105 L178.8 155.0 A85 85 0 0 1 60.0 173.8 Z" fill="#16233B"/>
@@ -178,7 +178,7 @@
 <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0,38 C180,72 360,4 540,30 C720,56 900,70 1080,44 C1220,24 1340,18 1440,36 L1440,70 L0,70 Z" fill="#3b1478"/></svg></section>
 <section class="band band-purple page-content"><h2 id="weights-not-100">What If Your Weights Don't Add Up to 100%?</h2>
 <p>Under 100 usually means a category is missing from your list, participation is the classic, or work is not graded yet. The calculator divides by the weight you entered and shows that total with a warning, so you see a so-far grade, never a fake final and never a refusal. Over 100 usually means a duplicated category, a category weight added on top of its own assignments, or a grade typed into the weight box. Decimal weights are fine: four labs at 12.5% each plus a 20% midterm and a 30% final total 100%, and grades of 92, 100, 78, 85, 81 and 88 give 86.975%. If your syllabus itself totals 98%, do not quietly rescale it; ask the teacher which weight is the typo. Relative weights also work, since 1, 1 and 2 behave as 25%, 25% and 50% when the formula divides by total weight.</p>
-<figure class="chart"><svg viewBox="0 0 560 90" role="img" aria-label="Bar showing 60 percent of the example course graded and 40 percent still remaining" width="100%">
+<figure class="chart chart-left"><svg viewBox="0 0 560 90" role="img" aria-label="Bar showing 60 percent of the example course graded and 40 percent still remaining" width="100%">
 <rect x="30" y="25" width="300" height="34" fill="#0E6655"/><rect x="330" y="25" width="200" height="34" fill="#cbd5e1"/>
 <text x="180" y="47" text-anchor="middle" font-size="13" fill="#ffffff" font-weight="bold">Graded 60%</text>
 <text x="430" y="47" text-anchor="middle" font-size="13" font-weight="bold">Remaining 40%</text>
@@ -202,7 +202,7 @@
 
 <h5 id="letter-scale">Letter Grade Scale</h5>
 <p>This calculator letters your result on the plus/minus scale: A+ from 97, A from 93, A- from 90, B+ from 87, B from 83, B- from 80, C+ from 77, C from 73, C- from 70, D+ from 67, D from 63, D- from 60, and F below 60, so the example 85.10% is a B. The whole-letter scale many schools use is A 90 to 100, B 80 to 89, C 70 to 79, D 60 to 69 and F below 60. Scales vary by school and country and this calculator does not let you edit the cut-offs, so read the percentage as the exact answer and the letter as this scale's label; the <a href="../letter-grade-calculator/">letter grade calculator</a> and <a href="../grade-scale/">grade scale</a> pages show the bands in full.</p>
-<figure class="chart"><svg viewBox="0 0 560 110" role="img" aria-label="Horizontal band chart of plus and minus letter grades from F below 60 percent to A plus at 97 to 100 percent, with the example 85.10 percent inside the B band" width="100%">
+<figure class="chart chart-right"><svg viewBox="0 0 560 110" role="img" aria-label="Horizontal band chart of plus and minus letter grades from F below 60 percent to A plus at 97 to 100 percent, with the example 85.10 percent inside the B band" width="100%">
 <rect x="30" y="30" width="298" height="36" fill="#6B7280"/><text x="179" y="53" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="bold">F</text>
 <rect x="330" y="30" width="13" height="36" fill="#B85C00"/><rect x="345" y="30" width="18" height="36" fill="#B85C00"/>
 <rect x="365" y="30" width="13" height="36" fill="#B85C00"/><rect x="380" y="30" width="13" height="36" fill="#1F5A96"/>
