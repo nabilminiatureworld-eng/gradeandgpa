@@ -256,6 +256,7 @@ function gradeScaleLookup(percent, type) {
 function apScoreEstimate(mcqCorrect, mcqTotal, frqPoints, frqTotal, mcqWeight) {
   if (![mcqCorrect, mcqTotal, frqPoints, frqTotal, mcqWeight].every(isFinite)) return null;
   if (mcqTotal <= 0 || frqTotal <= 0 || mcqWeight < 0 || mcqWeight > 100) return null;
+  if (mcqCorrect < 0 || mcqCorrect > mcqTotal || frqPoints < 0 || frqPoints > frqTotal) return null;
   var mcqPct = mcqCorrect / mcqTotal * 100, frqPct = frqPoints / frqTotal * 100;
   var composite = mcqPct * mcqWeight / 100 + frqPct * (100 - mcqWeight) / 100;
   var score = composite >= 70 ? 5 : composite >= 55 ? 4 : composite >= 40 ? 3 : composite >= 25 ? 2 : 1;
@@ -766,10 +767,16 @@ if (typeof document !== 'undefined') {
       apScore: function () {
         var r = apScoreEstimate(v('mcq'), v('mcqTotal'), v('frq'), v('frqTotal'), v('mcqWeight'));
         if (!r) return resultBox(out, 'Enter your MCQ and free-response scores', []);
+        var cuts = [70, 55, 40, 25], nextCut = null;
+        for (var i = 0; i < cuts.length; i++) if (r.composite < cuts[i]) nextCut = cuts[i];
+        var gap = nextCut == null ? 'Top estimated band. Keep a margin, official cutoffs move.'
+          : fmt(nextCut - r.composite, 1) + ' composite points below the next estimated band (' + nextCut + '%).' +
+            (nextCut - r.composite <= 3 ? ' Borderline: read it as between scores.' : '');
         resultBox(out, 'Estimated AP score: ' + r.score, [
           'Multiple choice: ' + fmt(r.mcqPct, 1) + '% · Free response: ' + fmt(r.frqPct, 1) + '%',
           'Weighted composite: ' + fmt(r.composite, 1) + '%',
-          'This is a rough estimate only. Official score boundaries vary by subject and year.']);
+          gap,
+          'Rough estimate only. Official boundaries vary by subject and year.']);
       },
       pctDecrease: function () {
         var r = percentageDecrease(v('start'), v('end'));
@@ -782,8 +789,8 @@ if (typeof document !== 'undefined') {
         var r = gradeForAge(v('age'));
         if (!r) return resultBox(out, 'Enter the child\u2019s age', []);
         resultBox(out, 'Typically ' + r.grade, [
-          'Based on being ' + r.age + ' years old around the school cutoff date (often September 1).',
-          'Cutoff dates and placement rules vary by state and district, so confirm with your local school.']);
+          'Based on being ' + r.age + ' years old around the school cutoff date (often September 1)' + (r.age > 5 && r.age < 18 ? ': ' + r.age + ' - 5 = ' + r.grade : '') + '.',
+          'Turning ' + r.age + ' after the cutoff often means one grade lower. Cutoffs vary by state and district, so confirm with your local school.']);
         var body = '';
         for (var a = 5; a <= 18; a++) body += '<tr' + (a === r.age ? ' class="hl"' : '') + '><td>' + a + '</td><td>' + gradeForAge(a).grade + '</td></tr>';
         extra.innerHTML = '<h3>Age by grade chart</h3><div class="table-wrap"><table class="calc-table chart">' +
@@ -898,7 +905,7 @@ if (typeof document !== 'undefined') {
           var verdict=need<=0?'Secured: already certain even with 0 on the rest.':(need>100?'Out of Reach: needs over 100% on what is left. Aim for the next letter down.':'Reachable with steady work.');
           lines.push('Average needed on remaining '+fmt(v('remainingWeight'),0)+'% for '+fmt(v('target'),1)+'%: <strong>'+fmt(need,2)+'%</strong>');
           lines.push(verdict);}
-        resultBox(out,fmt(r.average,1)+'% ('+letterFor(r.average)+')',lines);
+        resultBox(out,fmt(r.average,1)+'%',lines);
       },
       gradebook: function () {
         var cats=[['Homework',v('homeworkEarned'),v('homeworkPossible'),v('homeworkWeight')],['Quizzes',v('quizzesEarned'),v('quizzesPossible'),v('quizzesWeight')],['Tests',v('testsEarned'),v('testsPossible'),v('testsWeight')]];

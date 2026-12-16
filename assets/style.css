@@ -1986,3 +1986,22 @@ header.site #searchBtn{padding:7px 15px;min-height:38px;font-size:13.5px}
 .gpa-calculator-hero .final-hero-books{bottom:0}
 .gpa-calculator-hero .final-hero-bar .banked{width:91%}
 .gpa-calculator-hero .final-hero-bar .needed-fill{width:9%}
+/* Age by grade sample audit 16 Dec */
+.what-grade-is-a-10-year-old-in-hero .final-report-wrap{padding-bottom:104px}
+.what-grade-is-a-10-year-old-in-hero .final-hero-books{bottom:0}
+.what-grade-is-a-10-year-old-in-hero .final-hero-bar .banked{width:50%}
+.what-grade-is-a-10-year-old-in-hero .final-hero-bar .needed-fill{width:50%}
+
+/* AP Score sample audit 16 Dec */
+.ap-score-calculator-hero .final-report-wrap{padding-bottom:104px}
+.ap-score-calculator-hero .final-hero-books{bottom:0}
+.ap-score-calculator-hero .final-hero-bar .banked{width:69.7%}
+.ap-score-calculator-hero .final-hero-bar .needed-fill{width:30.3%}
+.calc-layout-apscore .field-grid{grid-template-columns:1fr 1fr;gap:18px 20px}
+.calc-layout-apscore .field-grid .field:last-child{grid-column:1/-1}
+.calc-layout-apscore .calc-side{gap:10px}
+.calc-layout-apscore .side-links{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.calc-layout-apscore .side-links a{padding:10px 12px}
+.calc-layout-apscore .side-links a strong{font-size:14px}
+.calc-layout-apscore .side-links a span{font-size:12px}
+@media(max-width:640px){.calc-layout-apscore .field-grid{grid-template-columns:1fr}.calc-layout-apscore .side-links{grid-template-columns:1fr}}
