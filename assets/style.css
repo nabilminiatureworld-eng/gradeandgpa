@@ -1282,3 +1282,22 @@ figure.chart.chart-right,figure.chart.chart-left{clear:both}
  justify-content:center;padding:38px 30px}
 .hero-visual-card .hero-chips span{font-size:17px;padding:10px 14px}
 @media(max-width:900px){.hero-visual-card{min-height:0;padding:26px 20px}}
+
+/* Alignment rule: text runs to END of table/content width,
+   same left/right edges, purple AND gold bands (16 Dec) */
+.band p,.band-yellow p,.band-purple p,
+.band li,.band h2,.band h3,.band h4,.band h5{max-width:none}
+.band ul:not(.related):not(.trust-strip):not(.side-links),
+.band ol:not(.related){max-width:none}
+.band .table-wrap,.band table{width:100%}
+
+/* Consistent spacing rhythm between boxes/sections */
+.band{padding-top:56px;padding-bottom:120px}
+.band h2{margin-top:0}
+.band h2:not(:first-child){margin-top:44px}
+.band h3{margin-top:36px}
+.band figure.chart,.band .table-wrap,.band details,
+.band .signup,.band .kit-box,.band .email-box{margin-top:24px;margin-bottom:24px}
+.band details+details{margin-top:12px}
+@media(max-width:759px){.band{padding-top:40px;padding-bottom:96px}
+ .band h2:not(:first-child){margin-top:32px}}
