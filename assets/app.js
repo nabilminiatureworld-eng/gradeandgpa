@@ -727,7 +727,7 @@ if (typeof document !== 'undefined') {
       },
       letter: function () {
         var p = v('percent');
-        if (!isFinite(p)) return resultBox(out, 'Enter a percentage', []);
+        if (!isFinite(p) || p < 0) return resultBox(out, 'Enter a percentage from 0 up', []);
         resultBox(out, letterFor(p), ['GPA points: ' + fmt(pointsForPercent(p), 1) + ' on a 4.0 scale']);
       },
       gpaPercent: function () {
@@ -748,6 +748,7 @@ if (typeof document !== 'undefined') {
         var total = v('total'), passing = v('passing');
         var rows = gradingScaleRows(total);
         if (!rows) return resultBox(out, 'Enter the total points or questions', []);
+        if (isFinite(passing) && (passing < 0 || passing > 100)) return resultBox(out, 'Passing grade must be 0 to 100%', []);
         var passScore = isFinite(passing) ? Math.ceil(total * passing / 100) : null;
         var lines = ['A grade (93%+) starts at ' + Math.ceil(total * 0.93) + ' points'];
         if (passScore != null) lines.push('Minimum passing score at ' + fmt(passing, 0) + '%: <strong>' + passScore + '</strong> points');
@@ -763,7 +764,8 @@ if (typeof document !== 'undefined') {
         var type = s('scale'), pct = v('percent');
         var r = gradeScaleLookup(pct, type);
         if (!r) return resultBox(out, 'Enter a percentage', []);
-        resultBox(out, fmt(pct, 1) + '% = ' + r.letter, ['GPA points: ' + fmt(r.points, 1) + ' on a 4.0 scale']);
+        var plainL = pct >= 90 ? 'A' : pct >= 80 ? 'B' : pct >= 70 ? 'C' : pct >= 60 ? 'D' : 'F';
+        resultBox(out, fmt(pct, 1) + '% = ' + r.letter, ['GPA points: ' + fmt(r.points, 1) + ' on a 4.0 scale · Plain 10-point letter: ' + plainL + (pct > 100 ? ' · Above 100% is extra credit.' : '')]);
         var body = gradeScaleRows(type).map(function (row) {
           return '<tr' + (row[2] === r.letter ? ' class="hl"' : '') + '><td>' + row[0] + '–' + row[1] + '%</td><td>' +
             row[2] + '</td><td>' + fmt(row[3], 1) + '</td></tr>';
@@ -844,14 +846,15 @@ if (typeof document !== 'undefined') {
         extra.innerHTML='<h3>What every grade takes</h3><div class="table-wrap"><table class="data-table"><thead><tr><th>Course grade</th><th>Final score needed</th></tr></thead><tbody>'+rows+'</tbody></table></div><h3>Scenarios</h3><div class="table-wrap"><table class="data-table"><thead><tr><th>Final score</th><th>Course grade</th><th>Letter</th></tr></thead><tbody>'+scen+'</tbody></table></div>';
       },
       letterScale: function () {
-        var p=v('percent'); if(!isFinite(p)) return resultBox(out,'Enter a percentage',[]);
+        var p=v('percent'); if(!isFinite(p)||p<0) return resultBox(out,'Enter a percentage from 0 up',[]);
         var used=s('rounding')==='wholeFirst'?Math.round(p):p;
         var bands=s('scale')==='plain'?[[90,'A',4],[80,'B',3],[70,'C',2],[60,'D',1],[0,'F',0]]:
           [[97,'A+',4],[93,'A',4],[90,'A-',s('scale')==='thirds'?3.67:3.7],[87,'B+',s('scale')==='thirds'?3.33:3.3],[83,'B',3],[80,'B-',s('scale')==='thirds'?2.67:2.7],[77,'C+',s('scale')==='thirds'?2.33:2.3],[73,'C',2],[70,'C-',s('scale')==='thirds'?1.67:1.7],[67,'D+',s('scale')==='thirds'?1.33:1.3],[63,'D',1],[60,'D-',s('scale')==='thirds'?0.67:0.7],[0,'F',0]];
         var hit=bands.filter(function(b){return used>=b[0];})[0];
         var plain=used>=90?'A':used>=80?'B':used>=70?'C':used>=60?'D':'F';
         var idx=bands.indexOf(hit), next=idx>0?bands[idx-1]:null;
-        resultBox(out, fmt(p,1)+'% = '+hit[1], ['GPA points: '+fmt(hit[2],2)+' · Plain scale: '+plain+(next?(' · '+fmt(next[0]-used,1)+' points below the '+next[1]+' band'):'')+(p>100?' · Above 100% is extra credit.':'')]);
+        var bandTxt = hit[1]==='F' ? 'below '+bands[idx-1][0]+'%' : (next ? hit[0]+' to below '+next[0]+'%' : hit[0]+'% and above');
+        resultBox(out, fmt(p,1)+'% = '+hit[1], ['GPA points: '+fmt(hit[2],2)+' · Band: '+bandTxt+' · Plain scale: '+plain+(next?(' · '+fmt(next[0]-used,1)+' points below the '+next[1]+' band'):'')+(s('rounding')==='wholeFirst'&&used!==p?(' · Rounded to '+fmt(used,0)+'% first'):'')+(p>100?' · Above 100% is extra credit.':'')]);
       },
       gradeWeight: function () {
         var mode=s('mode'), cur=v('current'), score=v('score'), wt=v('weight'), target=v('target');
@@ -929,16 +932,27 @@ if (typeof document !== 'undefined') {
       },
       gradeConversion: function () {
         var mode=s('mode');
-        if(mode==='letter'){var pts=GRADE_POINTS[s('letter')];if(pts==null)return resultBox(out,'Choose a letter grade',[]);
-          return resultBox(out,s('letter')+' = '+fmt(pts,1)+' GPA points',['On the common 4.0 scale. Percentage band varies by school.']);}
+        var show={percent:['value'],letter:['letter'],scale:['value','sourceMax','targetMax'],ects:['ects']}[mode]||['value'];
+        ['value','letter','sourceMax','targetMax','ects'].forEach(function(id){
+          var el=document.getElementById('f-'+id); if(el&&el.closest('label')) el.closest('label').style.display=show.indexOf(id)>-1?'':'none';});
+        if(mode==='letter'){var L=s('letter'),pts=GRADE_POINTS[L];if(pts==null)return resultBox(out,'Choose a letter grade',[]);
+          var bands={'A+':'97-100','A':'93-96','A-':'90-92','B+':'87-89','B':'83-86','B-':'80-82','C+':'77-79','C':'73-76','C-':'70-72','D+':'67-69','D':'63-66','D-':'60-62','F':'below 60'};
+          var bonus=L==='F'?0:1, hon=L==='F'?0:0.5;
+          return resultBox(out,L+' = '+fmt(pts,1)+' GPA points',
+            ['Percentage band: '+bands[L]+'% on the common plus/minus scale.',
+             'AP weighted: '+fmt(pts+bonus,1)+' · Honors weighted: '+fmt(pts+hon,1)+(L==='A+'?' · 4.3-scale value: 4.3':'')+(L==='F'?' · An F never receives a bonus.':'')]);}
         if(mode==='scale'){var val=v('value'),sm=v('sourceMax'),tm=v('targetMax');
-          if(!isFinite(val)||!isFinite(sm)||!isFinite(tm)||sm<=0)return resultBox(out,'Enter value and both scale maximums',[]);
-          return resultBox(out,fmt(val/sm*tm,2)+' on a '+fmt(tm,1)+' scale',['Proportional estimate only. Official conversion tables differ by institution.']);}
-        if(mode==='ects'){var map={A:'A (excellent)',B:'B (very good)',C:'C (good)',D:'D (satisfactory)',E:'E (sufficient)',FX:'FX (fail, some work required)',F:'F (fail)'};
-          return resultBox(out,'ECTS '+s('ects'),[map[s('ects')]||'','There is no universal ECTS to GPA or percentage conversion. Institutions publish their own tables.']);}
-        var p=v('value');if(!isFinite(p))return resultBox(out,'Enter a percentage',[]);
+          if(!isFinite(val)||!isFinite(sm)||!isFinite(tm)||sm<=0||tm<=0)return resultBox(out,'Enter value and both scale maximums above 0',[]);
+          if(val<0||val>sm)return resultBox(out,'Value must be 0 to '+fmt(sm,1)+' on that scale',[]);
+          var lines=['Proportional estimate only. Official conversion tables differ by institution.'];
+          if(sm===5&&tm===4)lines.push('Weighted range: '+fmt(Math.max(0,val-1),1)+' to '+fmt(Math.min(4,val),1)+' unweighted, depending on course mix. Re-average course by course without bonuses for the exact figure.');
+          return resultBox(out,fmt(val/sm*tm,2)+' on a '+fmt(tm,1)+' scale',lines);}
+        if(mode==='ects'){var map={A:'A (excellent), orientation about 4.0',B:'B (very good), orientation about 3.3-3.7',C:'C (good), orientation about 2.7-3.0',D:'D (satisfactory), orientation about 2.3',E:'E (sufficient), orientation about 2.0',FX:'FX (fail, some work required)',F:'F (fail)'};
+          return resultBox(out,'ECTS '+s('ects'),[map[s('ects')]||'','Orientation only: there is no universal ECTS to GPA or percentage conversion. Institutions publish their own tables.']);}
+        var p=v('value');if(!isFinite(p)||p<0)return resultBox(out,'Enter a percentage from 0 up',[]);
         resultBox(out,fmt(p,1)+'% = '+letterFor(p)+' = '+fmt(pointsForPercent(p),1)+' GPA points',
-          ['Exact band value on the common plus/minus scale.','Proportional estimate: '+fmt(p/25,2)+' (labelled estimate, not the band value).']);
+          ['Exact band value on the common plus/minus scale.'+(p>100?' Above 100% is extra credit.':''),
+           'Proportional estimate: '+fmt(p/25,2)+' (labelled estimate, not the band value).']);
       },
       cgpaPercent: function () {
         var cg=v('cgpa'),rule=s('rule');
@@ -1029,13 +1043,22 @@ if (typeof document !== 'undefined') {
            'Unofficial estimate. The digital PSAT is adaptive, so raw correct does not map to one official score.']);
       },
       gradeChart: function () {
-        var p=v('percent');if(!isFinite(p))return resultBox(out,'Enter a percentage',[]);
+        var p=v('percent');if(!isFinite(p)||p<0)return resultBox(out,'Enter a percentage from 0 up',[]);
         var used=s('rounding')==='round'?Math.round(p):p;
         var letter=s('scale')==='plain'?(used>=90?'A':used>=80?'B':used>=70?'C':used>=60?'D':'F'):letterFor(used);
         var rev=s('letter');
         var ranges={'A+':'97-100','A':'93-96','A-':'90-92','B+':'87-89','B':'83-86','B-':'80-82','C+':'77-79','C':'73-76','C-':'70-72','D+':'67-69','D':'63-66','D-':'60-62','F':'below 60'};
-        resultBox(out,fmt(p,1)+'% = '+letter,
-          ['GPA points: '+fmt(pointsForPercent(used),1),'Reverse lookup: '+rev+' is the '+ranges[rev]+'% range on the plus/minus chart.']);
+        var floors=[[97,'A+'],[93,'A'],[90,'A-'],[87,'B+'],[83,'B'],[80,'B-'],[77,'C+'],[73,'C'],[70,'C-'],[67,'D+'],[63,'D'],[60,'D-'],[0,'F']];
+        var pm=letterFor(used), fi=floors.findIndex(function(r){return r[1]===pm;});
+        var plainC=used>=90?'A':used>=80?'B':used>=70?'C':used>=60?'D':'F';
+        var mids={'A+':98.5,'A':94.5,'A-':91,'B+':88,'B':84.5,'B-':81,'C+':78,'C':74.5,'C-':71,'D+':68,'D':64.5,'D-':61};
+        var clines=['GPA points: '+fmt(pointsForPercent(used),1)+' · Plain letter: '+plainC+' · Band: '+ranges[pm]+'%'
+          +(fi>0?' · '+fmt(floors[fi-1][0]-used,1)+' points below the '+floors[fi-1][1]+' band':'')
+          +(p>100?' · Above 100% is extra credit.':''),
+          'Reverse lookup: '+rev+' is the '+ranges[rev]+'% range on the plus/minus chart'
+          +(mids[rev]?' (midpoint '+mids[rev]+'% for illustration, not an official conversion)':'')+'.'];
+        if(s('rounding')==='round'&&used!==p)clines.push('Exact '+fmt(p,1)+'% is '+letterFor(p)+'; rounded to '+fmt(used,0)+'% first it reads '+pm+'.');
+        resultBox(out,fmt(p,1)+'% = '+letter,clines);
         var body=[[97,'A+'],[93,'A'],[90,'A-'],[87,'B+'],[83,'B'],[80,'B-'],[77,'C+'],[73,'C'],[70,'C-'],[67,'D+'],[63,'D'],[60,'D-'],[0,'F']]
           .map(function(r){return '<tr'+(r[1]===letter?' class="hl"':'')+'><td>'+ranges[r[1]]+'%</td><td>'+r[1]+'</td><td>'+fmt(GRADE_POINTS[r[1]],1)+'</td></tr>';}).join('');
         extra.innerHTML='<h3>Grade percentage chart</h3><div class="table-wrap"><table class="data-table"><thead><tr><th>Percentage</th><th>Letter</th><th>GPA points</th></tr></thead><tbody>'+body+'</tbody></table></div>';
@@ -1075,11 +1098,15 @@ if (typeof document !== 'undefined') {
           'Linear estimate: '+fmt(linear,2)+' (labelled estimate, not an official conversion).']);
       },
       percentGrade: function () {
-        var p=v('percent');if(!isFinite(p))return resultBox(out,'Enter a percentage',[]);
+        var p=v('percent');if(!isFinite(p)||p<0)return resultBox(out,'Enter a percentage from 0 up',[]);
         var pm=letterFor(p), plain=p>=90?'A':p>=80?'B':p>=70?'C':p>=60?'D':'F';
         var head=s('scale')==='plain'?plain:pm;
-        resultBox(out,fmt(p,1)+'% = '+head,
-          ['Plus/minus: '+pm+' · Plain scale: '+plain+' · GPA points: '+fmt(pointsForPercent(p),1)+(p>100?' · Above 100% is extra credit.':'')]);
+        var floors=[[97,'A+'],[93,'A'],[90,'A-'],[87,'B+'],[83,'B'],[80,'B-'],[77,'C+'],[73,'C'],[70,'C-'],[67,'D+'],[63,'D'],[60,'D-'],[0,'F']];
+        var fi=floors.findIndex(function(r){return r[1]===pm;});
+        var lines=['Plus/minus: '+pm+' · Plain scale: '+plain+' · GPA points: '+fmt(pointsForPercent(p),1)+(p>100?' · Above 100% is extra credit.':'')];
+        if(fi>0)lines.push(fmt(floors[fi-1][0]-p,1)+' points to the next grade up ('+floors[fi-1][1]+' at '+floors[fi-1][0]+'%).');
+        if(pm!=='F')lines.push(fmt(p-floors[fi][0],1)+' points above the '+pm+' floor ('+floors[fi][0]+'%).');
+        resultBox(out,fmt(p,1)+'% = '+head,lines);
       },
       attendance: function () {
         var a = attendance(v('attended'), v('total'), v('target'));

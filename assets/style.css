@@ -2062,3 +2062,17 @@ details{padding:16px 20px}
 .da-tile{display:flex;align-items:center;gap:18px}
 figure.chart svg{min-height:150px}
 @media(max-width:900px){.calc-side{position:static}}
+
+/* Grade C rollout: chart labels readable on mobile (scroll, never shrink) */
+@media(max-width:759px){
+ figure.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ figure.chart svg{min-width:430px}
+ figure.chart figcaption{min-width:0}
+}
+
+/* Grade C rollout: long calculator chart tables scroll in place */
+.calc-card .table-wrap{max-height:540px;overflow-y:auto}
+.calc-card .table-wrap thead th{position:sticky;top:0;background:#2a0a5e;z-index:1}
+
+/* Grade C rollout: dark label on light chart segments */
+.band-yellow figure.chart svg text.band-dark,.band-purple figure.chart svg text.band-dark{fill:#2a0a5e;font-weight:700}
