@@ -1241,7 +1241,11 @@ if (typeof document !== 'undefined') {
   btn.className = 'toc-bar-btn';
   btn.setAttribute('aria-expanded', 'false');
   btn.setAttribute('aria-controls', 'tocPopup');
-  btn.innerHTML = 'Table of Contents <span class="toc-chev" aria-hidden="true">&#9662;</span>';
+  btn.setAttribute('aria-label', 'Table of Contents');
+  btn.innerHTML = '<span class="toc-word">TABLE</span>' +
+    '<span class="toc-word">OF</span>' +
+    '<span class="toc-word">CONTENTS</span>' +
+    '<span class="toc-chev" aria-hidden="true">&#8250;</span>';
   bar.appendChild(btn);
 
   var popup = document.createElement('nav');

@@ -1128,3 +1128,25 @@ mark,.mark{background:transparent;color:inherit;padding:0;font-weight:700}
  .home-hero .report-card{transform:rotate(-2deg)}
  .hero-visual-card,.carousel-art{transform:none}
 }
+
+/* ===== TOC slim thick vertical edge tab (16 Dec, nabil): TABLE / OF /
+   CONTENTS stacked, hugging left edge, never disturbing content ===== */
+.toc-bar{left:0;right:auto;top:120px;padding:0;justify-content:flex-start}
+.toc-bar-btn{flex-direction:column;gap:2px;width:64px;min-height:0;box-sizing:border-box;
+ padding:14px 4px 12px;border:3px solid #f6d77a;border-left:none;
+ border-radius:0 14px 14px 0;background:#3b1478;color:#f6d77a;
+ font-size:9.5px;font-weight:900;letter-spacing:0;line-height:1.25;
+ text-align:center;box-shadow:5px 6px 0 rgba(8,0,36,.45)}
+.toc-bar-btn .toc-word{display:block}
+.toc-bar-btn .toc-chev{font-size:18px;line-height:1;transition:transform .2s ease}
+.toc-bar-btn[aria-expanded="true"] .toc-chev{transform:rotate(180deg)}
+.toc-bar-btn:hover{background:#4c1d95}
+.toc-popup{left:72px;top:120px;width:min(460px,calc(100vw - 88px))}
+@media(max-width:759px){
+ .toc-bar{left:0;top:104px}
+ .toc-bar-btn{width:48px;padding:10px 1px 9px;font-size:7.5px;
+  border-width:2px;border-left:none;border-radius:0 11px 11px 0;
+  box-shadow:4px 5px 0 rgba(8,0,36,.45)}
+ .toc-bar-btn .toc-chev{font-size:15px}
+ .toc-popup{left:54px;top:104px;width:min(320px,calc(100vw - 66px))}
+}
