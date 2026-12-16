@@ -2,10 +2,10 @@
 /* GPAandGrade calculator engines. Pure maths first, DOM wiring second. */
 
 function num(v) { var n = parseFloat(v); return isFinite(n) ? n : NaN; }
-function fmt(n, d) { if (!isFinite(n)) return '—'; var t=n.toFixed(d == null ? 2 : d); return t.indexOf('.')>-1 ? t.replace(/0+$/,'').replace(/\.$/,'') : t; }
+function fmt(n, d) { if (!isFinite(n)) return '–'; var t=n.toFixed(d == null ? 2 : d); return t.indexOf('.')>-1 ? t.replace(/0+$/,'').replace(/\.$/,'') : t; }
 
 function letterFor(p) {
-  if (!isFinite(p)) return '—';
+  if (!isFinite(p)) return '–';
   var scale = [[97,'A+'],[93,'A'],[90,'A-'],[87,'B+'],[83,'B'],[80,'B-'],[77,'C+'],[73,'C'],[70,'C-'],[67,'D+'],[63,'D'],[60,'D-'],[0,'F']];
   for (var i = 0; i < scale.length; i++) if (p >= scale[i][0]) return scale[i][1];
   return 'F';
@@ -111,7 +111,7 @@ function pointsFinalNeeded(earned, finalPoints, totalPoints, target) {
 
 /* Easy grader: wrong/correct count, plain/plus-minus/7-point/custom scales. */
 function letterForScale(pct, scale, custom) {
-  if (!isFinite(pct)) return '—';
+  if (!isFinite(pct)) return '–';
   if (scale === 'plusminus') return letterFor(pct);
   var rows = scale === 'seven' ? [[93,'A'],[85,'B'],[77,'C'],[70,'D']]
     : scale === 'custom' && custom ? [[custom.A,'A'],[custom.B,'B'],[custom.C,'C'],[custom.D,'D']]
@@ -418,7 +418,7 @@ if (typeof document !== 'undefined') {
           hl.push('Total weight entered: ' + fmt(hr.totalWeight,1) + '%');
           hr.contributions.forEach(function(c){ if(c.name) hl.push(c.name + ' adds ' + fmt(c.points,2) + ' points to your grade'); });
           if (Math.abs(hr.totalWeight-100)>0.01) hl.push('Weights do not add to 100% yet, so this is your grade on entered work; remaining weight: ' + fmt(hr.remainingWeight,1) + '%');
-          if (hr.needed != null) hl.push(hr.needed>100 ? 'Target needs ' + fmt(hr.needed,1) + '% on remaining work — above 100%, not reachable without extra credit.' : hr.needed<=0 ? 'Target already secured even with 0% on remaining work.' : 'Average needed on remaining work for your target: <strong>' + fmt(hr.needed,1) + '%</strong>');
+          if (hr.needed != null) hl.push(hr.needed>100 ? 'Target needs ' + fmt(hr.needed,1) + '% on remaining work, above 100%, not reachable without extra credit.' : hr.needed<=0 ? 'Target already secured even with 0% on remaining work.' : 'Average needed on remaining work for your target: <strong>' + fmt(hr.needed,1) + '%</strong>');
           if (hr.projected != null) hl.push('What-if projected final grade: <strong>' + fmt(hr.projected,1) + '% (' + letterFor(hr.projected) + ')</strong>');
           if (mode==='letter') hl.push('Letter grades use the midpoint of each band as an estimate.');
         }
@@ -513,7 +513,7 @@ if (typeof document !== 'undefined') {
         if (need != null) {
           if (need > 4) {
             var needDouble = neededGpa(baseGpa, baseCredits, tg, nc * 2);
-            gl.push('Target needs a ' + fmt(need) + ' average over the next ' + fmt(nc, 0) + ' credits — above 4.0, so not possible on a plain 4.0 scale in that time' +
+            gl.push('Target needs a ' + fmt(need) + ' average over the next ' + fmt(nc, 0) + ' credits, above 4.0, so not possible on a plain 4.0 scale in that time' +
               (needDouble != null ? '; over ' + fmt(nc * 2, 0) + ' credits it needs ' + fmt(needDouble) + '.' : '.'));
           } else gl.push('Average needed over the next ' + fmt(nc, 0) + ' credits for your target: <strong>' + fmt(Math.max(need, 0)) + '</strong>');
         }
@@ -597,10 +597,10 @@ if (typeof document !== 'undefined') {
           return resultBox(out, fmt(Math.max(0, need0)) + '% needed', lines0);
         }
         if (!isFinite(wt) || wt <= 0 || wt > 100)
-          return resultBox(out, 'Final weight must be above 0 and at most 100', ['Check the syllabus grading breakdown — never guess the weight.']);
+          return resultBox(out, 'Final weight must be above 0 and at most 100', ['Check the syllabus grading breakdown, never guess the weight.']);
         var r = finalGradeCalc(cur, des, wt, { expected: v('expected'), passGrade: v('passGrade'), mustPass: v('mustPass') });
         if (!r) return resultBox(out, 'Enter your current grade, target and final weight', []);
-        var lines = ['<strong>' + r.verdict + '</strong> — banked so far: ' + fmt(r.banked, 1) + ' points (' +
+        var lines = ['<strong>' + r.verdict + '</strong>, banked so far: ' + fmt(r.banked, 1) + ' points (' +
           fmt(cur, 1) + ' × ' + fmt(1 - wt / 100, 2) + '). Formula: (' + fmt(des, 1) + ' − ' + fmt(r.banked, 1) + ') ÷ ' + fmt(wt / 100, 2) + ' = ' + fmt(r.neededRaw, 1) + '%, shown rounded up.'];
         lines.push('Floor with 0 on the final: ' + fmt(r.floor, 1) + '% (' + letterFor(r.floor) + ') · Ceiling with 100: ' + fmt(r.ceiling, 1) + '% (' + letterFor(r.ceiling) + ')');
         lines.push(r.passNeeded <= 0 ? 'Pass line (' + fmt(r.passGrade, 0) + '%): already secured.' :
@@ -610,7 +610,7 @@ if (typeof document !== 'undefined') {
         if (r.mustPass != null) lines.push('Must-pass minimum ' + fmt(r.mustPass, 1) + '% applies: you need at least <strong>' + fmt(ceil1(Math.max(0, r.effectiveNeeded)), 1) + '%</strong> (the higher of the two thresholds).');
         if (r.verdict === 'Out of reach' && r.nextDown)
           lines.push('Best grade still possible: ' + fmt(r.ceiling, 1) + '%. Protect ' + r.nextDown.letter + ' (' + r.nextDown.floor + '%) with ' + fmt(ceil1(Math.max(0, r.nextDown.needed)), 1) + '% on the final.');
-        if (r.verdict === 'Already secured') lines.push('Even a 0 keeps your target — still check must-sit and must-pass rules before skipping revision.');
+        if (r.verdict === 'Already secured') lines.push('Even a 0 keeps your target, still check must-sit and must-pass rules before skipping revision.');
         var adv = [];
         var cat = countsAsTestNeeded(cur, des, v('adv-testsAverage'), v('adv-testsWeight'), v('adv-testsTaken'), v('adv-countsAs'));
         if (cat != null) adv.push('Counts-as-test rule: you need <strong>' + fmt(ceil1(Math.max(0, cat)), 1) + '%</strong> on the final.');
@@ -959,7 +959,7 @@ if (typeof document !== 'undefined') {
           lines.push('Average: '+avg+' ('+fmt(v('totalPins'),0)+' pins over '+fmt(v('games'),0)+' games)');
           if(isFinite(v('basis'))&&isFinite(v('handicapPercent'))){var hcp=Math.max(0,Math.floor(v('handicapPercent')/100*(v('basis')-avg)));
             lines.push('Handicap: '+hcp+' pins · Handicap total: '+(total+hcp));}}
-        resultBox(out,total+(total===300?' — perfect game':''),lines);
+        resultBox(out,total+(total===300?', perfect game':''),lines);
       },
       averagePercentage: function () {
         var rows=[[v('percent1'),v('weight1')],[v('percent2'),v('weight2')],[v('percent3'),v('weight3')]]
@@ -1093,7 +1093,7 @@ if (typeof document !== 'undefined') {
           '% · highest ' + fmt(st.high, 1) + '% · lowest ' + fmt(st.low, 1) + '%</p>' +
           '<p>Letter counts (plain scale): A ' + d.A + ' · B ' + d.B + ' · C ' + d.C + ' · D ' + d.D + ' · F ' + d.F + '</p>' +
           '<ol class="steps">' + stack.map(function (x) {
-            return '<li>' + fmt(x.wrong, 1) + ' wrong — ' + fmt(x.pct, 1) + '% (' + x.letter + ')</li>';
+            return '<li>' + fmt(x.wrong, 1) + ' wrong, ' + fmt(x.pct, 1) + '% (' + x.letter + ')</li>';
           }).join('') + '</ol>';
       }
       function stackSave() {
