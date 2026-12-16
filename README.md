@@ -1,4 +1,4 @@
-# GradeAndGPA.com
+# GPAandGrade.com
 
 Free grade, GPA and exam score calculators for US students, teachers and parents.
 

@@ -1,5 +1,5 @@
 'use strict';
-/* GradeAndGPA calculator engines. Pure maths first, DOM wiring second. */
+/* GPAandGrade calculator engines. Pure maths first, DOM wiring second. */
 
 function num(v) { var n = parseFloat(v); return isFinite(n) ? n : NaN; }
 function fmt(n, d) { if (!isFinite(n)) return '—'; var t=n.toFixed(d == null ? 2 : d); return t.indexOf('.')>-1 ? t.replace(/0+$/,'').replace(/\.$/,'') : t; }
