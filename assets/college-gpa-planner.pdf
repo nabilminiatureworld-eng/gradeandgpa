@@ -3,63 +3,416 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R] /Count 4 >>
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R] /Count 5 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 1396 >>
+<< /Length 4509 >>
 stream
-BT /F1 18 Tf 56 760 Td (College GPA Planner - GPAandGrade) Tj /F1 11 Tf 0 -20 Td (Free printable chart and semester worksheet. Checked 12 December 2026.) Tj 0 -20 Td () Tj 0 -20 Td (THE FORMULA) Tj 0 -20 Td (College GPA = Total quality points / Total GPA credits) Tj 0 -20 Td (Quality points = Grade points x Credit hours) Tj 0 -20 Td (Cumulative = [Previous GPA x GPA hours + New quality points]) Tj 0 -20 Td (             / All GPA credits) Tj 0 -20 Td (Needed average = [Target x All credits - Quality points earned]) Tj 0 -20 Td (                 / Credits still to take) Tj 0 -20 Td () Tj 0 -20 Td (STANDARD 4.0 SCALE [A+ counts as 4.0 in this calculator]) Tj 0 -20 Td (A+ / A  4.0    A-  3.7    B+  3.3    B  3.0    B-  2.7) Tj 0 -20 Td (C+  2.3    C  2.0    C-  1.7    D+  1.3    D  1.0) Tj 0 -20 Td (D-  0.7    F  0.0) Tj 0 -20 Td (Some colleges use thirds [A- = 3.67] or A+ = 4.3. Check your catalog.) Tj 0 -20 Td () Tj 0 -20 Td (WORKED EXAMPLE) Tj 0 -20 Td (English Composition A, 3 credits = 12.0 quality points) Tj 0 -20 Td (Calculus B+, 4 credits = 13.2) Tj 0 -20 Td (Psychology A-, 3 credits = 11.1) Tj 0 -20 Td (Chemistry Lab B, 1 credit = 3.0) Tj 0 -20 Td (History B-, 3 credits = 8.1) Tj 0 -20 Td (Total 47.4 quality points / 14 credits = 3.39 semester GPA) Tj 0 -20 Td (Blended with a previous 3.20 over 45 GPA hours:) Tj 0 -20 Td ([144 + 47.4] / 59 = 3.24 cumulative GPA) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (College GPA Planner - GPAandGrade) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (Free printable chart and semester worksheet. Checked 12 December 2026.) Tj ET
+0.965 0.843 0.478 rg 44 545 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 550 Td (THE FORMULA) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (College GPA = Total quality points / Total GPA credits) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Quality points = Grade points x Credit hours) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (Cumulative = [Previous GPA x GPA hours + New quality points]) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (             / All GPA credits) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (Needed average = [Target x All credits - Quality points earned]) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (                 / Credits still to take) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (STANDARD 4.0 SCALE [A+ counts as 4.0 in this calculator]) Tj ET
+0.965 0.843 0.478 rg 44 347 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 352 Td (A+ / A  4.0    A-  3.7    B+  3.3    B  3.0    B-  2.7) Tj ET
+0.965 0.843 0.478 rg 44 325 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 330 Td (C+  2.3    C  2.0    C-  1.7    D+  1.3    D  1.0) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (D-  0.7    F  0.0) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (Some colleges use thirds [A- = 3.67] or A+ = 4.3. Check your catalog.) Tj ET
+0.965 0.843 0.478 rg 44 237 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 242 Td (WORKED EXAMPLE) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (English Composition A, 3 credits = 12.0 quality points) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (Calculus B+, 4 credits = 13.2) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 176 Td (Psychology A-, 3 credits = 11.1) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td (Chemistry Lab B, 1 credit = 3.0) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 132 Td (History B-, 3 credits = 8.1) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 110 Td (Total 47.4 quality points / 14 credits = 3.39 semester GPA) Tj ET
+0.965 0.843 0.478 rg 44 83 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 88 Td (Blended with a previous 3.20 over 45 GPA hours:) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 5 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 1042 >>
+<< /Length 1524 >>
 stream
-BT /F1 18 Tf 56 760 Td (SEMESTER WORKSHEET) Tj /F1 11 Tf 0 -20 Td (Course                 Grade   Credits   Points   Quality points) Tj 0 -20 Td (_____________________  ______  _______   ______   ______________) Tj 0 -20 Td (_____________________  ______  _______   ______   ______________) Tj 0 -20 Td (_____________________  ______  _______   ______   ______________) Tj 0 -20 Td (_____________________  ______  _______   ______   ______________) Tj 0 -20 Td (_____________________  ______  _______   ______   ______________) Tj 0 -20 Td (_____________________  ______  _______   ______   ______________) Tj 0 -20 Td (Totals: GPA credits ______   Quality points ______) Tj 0 -20 Td (Semester GPA = Quality points / GPA credits = ______) Tj 0 -20 Td () Tj 0 -20 Td (Leave pass/fail, withdrawn [W] and audit courses out of both totals.) Tj 0 -20 Td (An F counts as 0.0 points and its credits stay in the denominator.) Tj 0 -20 Td (Use GPA hours from your transcript for previous GPA, not total) Tj 0 -20 Td (earned or transfer credits.) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (College GPA Planner - GPAandGrade [continued]) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 660 Td ([144 + 47.4] / 59 = 3.24 cumulative GPA) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 7 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 8 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 8 0 R /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> >>
 endobj
 8 0 obj
-<< /Length 1157 >>
+<< /Length 3731 >>
 stream
-BT /F1 18 Tf 56 760 Td (TARGET AND SCHOLARSHIP-FLOOR PLANNER) Tj /F1 11 Tf 0 -20 Td (Current cumulative GPA ______  over ______ GPA hours) Tj 0 -20 Td (Quality points earned = GPA x GPA hours = ______) Tj 0 -20 Td (Target [or scholarship floor] ______) Tj 0 -20 Td (Credits still to take ______) Tj 0 -20 Td (Needed average = [Target x All credits - Points earned]) Tj 0 -20 Td (                 / Credits still to take = ______) Tj 0 -20 Td (Above 4.0 means the target cannot be reached in those credits:) Tj 0 -20 Td (extend the timeframe, lower the target, or retake a low grade) Tj 0 -20 Td (if your college replaces it.) Tj 0 -20 Td () Tj 0 -20 Td (Example: holding a 3.50 cumulative after a 3.60 over 45 credits,) Tj 0 -20 Td (a 15-credit term must average at least 3.20.) Tj 0 -20 Td (Example: 2.85 over 75 credits to 3.10 needs 3.73 over 30 credits;) Tj 0 -20 Td (over only 15 credits it needs 4.35, which is impossible.) Tj 0 -20 Td () Tj 0 -20 Td (CREDIT INERTIA - perfect 15-credit term from a 3.00 GPA) Tj 0 -20 Td (After 15 credits: 3.50   After 45 credits: 3.25) Tj 0 -20 Td (After 90 credits: 3.14   Early recovery is easier than late.) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (SEMESTER WORKSHEET) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (Course                 Grade   Credits   Points   Quality points) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (_____________________  ______  _______   ______   ______________) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (_____________________  ______  _______   ______   ______________) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (_____________________  ______  _______   ______   ______________) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (_____________________  ______  _______   ______   ______________) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (_____________________  ______  _______   ______   ______________) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (_____________________  ______  _______   ______   ______________) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (Totals: GPA credits ______   Quality points ______) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (Semester GPA = Quality points / GPA credits = ______) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (Leave pass/fail, withdrawn [W] and audit courses out of both totals.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (An F counts as 0.0 points and its credits stay in the denominator.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (Use GPA hours from your transcript for previous GPA, not total) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (earned or transfer credits.) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 9 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> >>
 endobj
 10 0 obj
-<< /Length 1055 >>
+<< /Length 3951 >>
 stream
-BT /F1 18 Tf 56 760 Td (BENCHMARKS [source and date]) Tj /F1 11 Tf 0 -20 Td (College graduates: average cumulative GPA 3.26, median 3.30.) Tj 0 -20 Td (Percentiles: 25th 2.97, 75th 3.62, 90th 3.85.) Tj 0 -20 Td (Source: NCES Baccalaureate and Beyond 2016/2020, bachelor's) Tj 0 -20 Td (graduates of 2015-16, checked 12 December 2026.) Tj 0 -20 Td (By major in the same data: education 3.44, general studies 3.05.) Tj 0 -20 Td (Employers screening by GPA: 42% in NACE Job Outlook 2026,) Tj 0 -20 Td (down from 73% in 2019; 3.0 the most common cutoff.) Tj 0 -20 Td (Dean's List commonly 3.5 semester GPA + 12 graded credits.) Tj 0 -20 Td (Latin honors commonly cum laude 3.5, magna 3.7, summa 3.9,) Tj 0 -20 Td (but cutoffs vary - NC State example: cum laude 3.25-3.499.) Tj 0 -20 Td (Probation commonly below a 2.0 cumulative GPA.) Tj 0 -20 Td (Your catalog, scholarship terms and registrar decide the) Tj 0 -20 Td (official numbers. This planner is an estimate, not a transcript.) Tj 0 -20 Td () Tj 0 -20 Td (gpaandgrade.com/college-gpa-calculator/) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (TARGET AND SCHOLARSHIP-FLOOR PLANNER) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (Current cumulative GPA ______  over ______ GPA hours) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Quality points earned = GPA x GPA hours = ______) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (Target [or scholarship floor] ______) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Credits still to take ______) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Needed average = [Target x All credits - Points earned]) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (                 / Credits still to take = ______) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (Above 4.0 means the target cannot be reached in those credits:) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (extend the timeframe, lower the target, or retake a low grade) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (if your college replaces it.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (Example: holding a 3.50 cumulative after a 3.60 over 45 credits,) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (a 15-credit term must average at least 3.20.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (Example: 2.85 over 75 credits to 3.10 needs 3.73 over 30 credits;) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (over only 15 credits it needs 4.35, which is impossible.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (CREDIT INERTIA - perfect 15-credit term from a 3.00 GPA) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (After 15 credits: 3.50   After 45 credits: 3.25) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (After 90 credits: 3.14   Early recovery is easier than late.) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 12 0 R /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> >>
+endobj
+12 0 obj
+<< /Length 3784 >>
+stream
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (BENCHMARKS [source and date]) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (College graduates: average cumulative GPA 3.26, median 3.30.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Percentiles: 25th 2.97, 75th 3.62, 90th 3.85.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (Source: NCES Baccalaureate and Beyond 2016/2020, bachelor's) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (graduates of 2015-16, checked 12 December 2026.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (By major in the same data: education 3.44, general studies 3.05.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (Employers screening by GPA: 42% in NACE Job Outlook 2026,) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (down from 73% in 2019; 3.0 the most common cutoff.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (Dean's List commonly 3.5 semester GPA + 12 graded credits.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (Latin honors commonly cum laude 3.5, magna 3.7, summa 3.9,) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (but cutoffs vary - NC State example: cum laude 3.25-3.499.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (Probation commonly below a 2.0 cumulative GPA.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (Your catalog, scholarship terms and registrar decide the) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (official numbers. This planner is an estimate, not a transcript.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (gpaandgrade.com/college-gpa-calculator/) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
+endstream
+endobj
+13 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+15 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
 xref
-0 12
+0 16
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000133 00000 n 
-0000000260 00000 n 
-0000001708 00000 n 
-0000001835 00000 n 
-0000002929 00000 n 
-0000003056 00000 n 
-0000004265 00000 n 
-0000004393 00000 n 
-0000005501 00000 n 
+0000000140 00000 n 
+0000000289 00000 n 
+0000004850 00000 n 
+0000004999 00000 n 
+0000006575 00000 n 
+0000006724 00000 n 
+0000010507 00000 n 
+0000010657 00000 n 
+0000014661 00000 n 
+0000014812 00000 n 
+0000018649 00000 n 
+0000018720 00000 n 
+0000018796 00000 n 
 trailer
-<< /Size 12 /Root 1 0 R >>
+<< /Size 16 /Root 1 0 R >>
 startxref
-5572
+18865
 %%EOF

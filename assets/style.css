@@ -1025,3 +1025,21 @@ mark,.mark{background:transparent;color:inherit;padding:0;font-weight:700}
  .band-yellow h2{font-size:24px;line-height:28px}
  .band-yellow .calc-heading{font-size:26px;line-height:28px}
 }
+
+/* ===== Feedback box (16 Dec, nabil: feedback reaches a human) ===== */
+.feedback-box{display:grid;grid-template-columns:1fr;gap:16px;margin-top:28px;
+ background:linear-gradient(170deg,#3b1478,#2a0a5e);border:2px solid #2a0a5e;
+ border-radius:20px;padding:22px;color:#f3efff;box-shadow:6px 6px 0 rgba(90,60,0,.35);text-align:left}
+.feedback-box h3{color:#f6d77a;font-family:"Source Sans 3","Segoe UI",Arial,sans-serif;
+ font-size:21px;font-weight:800;margin:0 0 8px;line-height:1.25}
+.feedback-box p{margin:0;line-height:1.55;font-size:15.5px}
+.feedback-form{display:grid;gap:10px}
+.feedback-form textarea{border-radius:14px;resize:vertical}
+.feedback-form .btn{justify-self:start;border:2px solid #2a0a5e;
+ box-shadow:4px 4px 0 rgba(8,0,36,.55);border-radius:999px;padding:10px 26px}
+.feedback-note{font-size:13.5px;color:#d8ccff}
+@media(min-width:980px){.feedback-box{grid-template-columns:1fr 1fr;align-items:center}}
+@media print{.feedback-box{display:none!important}}
+.band-yellow .feedback-form .btn{background:linear-gradient(180deg,#f8dc8f,#f6d77a);
+ border-color:#2a0a5e;color:#2a0a5e}
+.band-yellow .feedback-form .btn:hover{background:#f3cd63;color:#2a0a5e}

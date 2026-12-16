@@ -3,195 +3,1953 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R] /Count 16 >>
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R 37 0 R 39 0 R 41 0 R 43 0 R 45 0 R 47 0 R 49 0 R 51 0 R 53 0 R] /Count 26 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 35 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 750 >>
+<< /Length 3464 >>
 stream
-BT /F1 18 Tf 56 760 Td (Easy Grader Chart - 10 Questions) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Wrong   Correct   Grade   Letter) Tj 0 -20 Td (0       10        100.0%    A) Tj 0 -20 Td (1       9         90.0%    A) Tj 0 -20 Td (2       8         80.0%    B) Tj 0 -20 Td (3       7         70.0%    C) Tj 0 -20 Td (4       6         60.0%    D) Tj 0 -20 Td (5       5         50.0%    F) Tj 0 -20 Td (6       4         40.0%    F) Tj 0 -20 Td (7       3         30.0%    F) Tj 0 -20 Td (8       2         20.0%    F) Tj 0 -20 Td (9       1         10.0%    F) Tj 0 -20 Td (10      0         0.0%    F) Tj 0 -20 Td () Tj 0 -20 Td (Plain scale A90 B80 C70 D60. Checked 12 Dec 2026.) Tj 0 -20 Td (Calculator: https://gpaandgrade.com/easy-grader/) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 10 Questions) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Wrong   Correct   Grade   Letter) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (0       10        100.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (1       9         90.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (2       8         80.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (3       7         70.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (4       6         60.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (5       5         50.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (6       4         40.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (7       3         30.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (8       2         20.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (9       1         10.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (10      0         0.0%    F) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (Plain scale A90 B80 C70 D60. Checked 12 Dec 2026.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (Calculator: https://gpaandgrade.com/easy-grader/) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 5 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 35 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 964 >>
+<< /Length 3878 >>
 stream
-BT /F1 18 Tf 56 760 Td (Easy Grader Chart - 15 Questions) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Wrong   Correct   Grade   Letter) Tj 0 -20 Td (0       15        100.0%    A) Tj 0 -20 Td (1       14        93.3%    A) Tj 0 -20 Td (2       13        86.7%    B) Tj 0 -20 Td (3       12        80.0%    B) Tj 0 -20 Td (4       11        73.3%    C) Tj 0 -20 Td (5       10        66.7%    D) Tj 0 -20 Td (6       9         60.0%    D) Tj 0 -20 Td (7       8         53.3%    F) Tj 0 -20 Td (8       7         46.7%    F) Tj 0 -20 Td (9       6         40.0%    F) Tj 0 -20 Td (10      5         33.3%    F) Tj 0 -20 Td (11      4         26.7%    F) Tj 0 -20 Td (12      3         20.0%    F) Tj 0 -20 Td (13      2         13.3%    F) Tj 0 -20 Td (14      1         6.7%    F) Tj 0 -20 Td (15      0         0.0%    F) Tj 0 -20 Td () Tj 0 -20 Td (Plain scale A90 B80 C70 D60. Checked 12 Dec 2026.) Tj 0 -20 Td (Calculator: https://gpaandgrade.com/easy-grader/) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 15 Questions) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Wrong   Correct   Grade   Letter) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (0       15        100.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (1       14        93.3%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (2       13        86.7%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (3       12        80.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (4       11        73.3%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (5       10        66.7%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (6       9         60.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (7       8         53.3%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (8       7         46.7%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (9       6         40.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (10      5         33.3%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (11      4         26.7%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (12      3         20.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (13      2         13.3%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (14      1         6.7%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (15      0         0.0%    F) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 176 Td (Plain scale A90 B80 C70 D60. Checked 12 Dec 2026.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td (Calculator: https://gpaandgrade.com/easy-grader/) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 7 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 8 0 R /Resources << /Font << /F1 35 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 8 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
 endobj
 8 0 obj
-<< /Length 1179 >>
+<< /Length 4086 >>
 stream
-BT /F1 18 Tf 56 760 Td (Easy Grader Chart - 20 Questions) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Wrong   Correct   Grade   Letter) Tj 0 -20 Td (0       20        100.0%    A) Tj 0 -20 Td (1       19        95.0%    A) Tj 0 -20 Td (2       18        90.0%    A) Tj 0 -20 Td (3       17        85.0%    B) Tj 0 -20 Td (4       16        80.0%    B) Tj 0 -20 Td (5       15        75.0%    C) Tj 0 -20 Td (6       14        70.0%    C) Tj 0 -20 Td (7       13        65.0%    D) Tj 0 -20 Td (8       12        60.0%    D) Tj 0 -20 Td (9       11        55.0%    F) Tj 0 -20 Td (10      10        50.0%    F) Tj 0 -20 Td (11      9         45.0%    F) Tj 0 -20 Td (12      8         40.0%    F) Tj 0 -20 Td (13      7         35.0%    F) Tj 0 -20 Td (14      6         30.0%    F) Tj 0 -20 Td (15      5         25.0%    F) Tj 0 -20 Td (16      4         20.0%    F) Tj 0 -20 Td (17      3         15.0%    F) Tj 0 -20 Td (18      2         10.0%    F) Tj 0 -20 Td (19      1         5.0%    F) Tj 0 -20 Td (20      0         0.0%    F) Tj 0 -20 Td () Tj 0 -20 Td (Plain scale A90 B80 C70 D60. Checked 12 Dec 2026.) Tj 0 -20 Td (Calculator: https://gpaandgrade.com/easy-grader/) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 20 Questions) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Wrong   Correct   Grade   Letter) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (0       20        100.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (1       19        95.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (2       18        90.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (3       17        85.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (4       16        80.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (5       15        75.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (6       14        70.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (7       13        65.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (8       12        60.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (9       11        55.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (10      10        50.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (11      9         45.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (12      8         40.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (13      7         35.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (14      6         30.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (15      5         25.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (16      4         20.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 176 Td (17      3         15.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td (18      2         10.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 132 Td (19      1         5.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 110 Td (20      0         0.0%    F) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 9 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 35 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
 endobj
 10 0 obj
-<< /Length 1266 >>
+<< /Length 1636 >>
 stream
-BT /F1 18 Tf 56 760 Td (Easy Grader Chart - 25 Questions) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Wrong   Correct   Grade   Letter) Tj 0 -20 Td (0       25        100.0%    A) Tj 0 -20 Td (1       24        96.0%    A) Tj 0 -20 Td (2       23        92.0%    A) Tj 0 -20 Td (3       22        88.0%    B) Tj 0 -20 Td (4       21        84.0%    B) Tj 0 -20 Td (5       20        80.0%    B) Tj 0 -20 Td (6       19        76.0%    C) Tj 0 -20 Td (7       18        72.0%    C) Tj 0 -20 Td (8       17        68.0%    D) Tj 0 -20 Td (9       16        64.0%    D) Tj 0 -20 Td (10      15        60.0%    D) Tj 0 -20 Td (11      14        56.0%    F) Tj 0 -20 Td (12      13        52.0%    F) Tj 0 -20 Td (13      12        48.0%    F) Tj 0 -20 Td (14      11        44.0%    F) Tj 0 -20 Td (15      10        40.0%    F) Tj 0 -20 Td (16      9         36.0%    F) Tj 0 -20 Td (17      8         32.0%    F) Tj 0 -20 Td (18      7         28.0%    F) Tj 0 -20 Td (19      6         24.0%    F) Tj 0 -20 Td (20      5         20.0%    F) Tj 0 -20 Td (21      4         16.0%    F) Tj 0 -20 Td (22      3         12.0%    F) Tj 0 -20 Td (23      2         8.0%    F) Tj 0 -20 Td (24      1         4.0%    F) Tj 0 -20 Td (25      0         0.0%    F) Tj 0 -20 Td () Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 20 Questions [continued]) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 660 Td (Plain scale A90 B80 C70 D60. Checked 12 Dec 2026.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 638 Td (Calculator: https://gpaandgrade.com/easy-grader/) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 11 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 12 0 R /Resources << /Font << /F1 35 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 12 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
 endobj
 12 0 obj
-<< /Length 227 >>
+<< /Length 4170 >>
 stream
-BT /F1 18 Tf 56 760 Td (Easy Grader Chart - 25 Questions [continued]) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Plain scale A90 B80 C70 D60. Checked 12 Dec 2026.) Tj 0 -20 Td (Calculator: https://gpaandgrade.com/easy-grader/) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 25 Questions) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Wrong   Correct   Grade   Letter) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (0       25        100.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (1       24        96.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (2       23        92.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (3       22        88.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (4       21        84.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (5       20        80.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (6       19        76.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (7       18        72.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (8       17        68.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (9       16        64.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (10      15        60.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (11      14        56.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (12      13        52.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (13      12        48.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (14      11        44.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (15      10        40.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (16      9         36.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 176 Td (17      8         32.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td (18      7         28.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 132 Td (19      6         24.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 110 Td (20      5         20.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 88 Td (21      4         16.0%    F) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 13 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 14 0 R /Resources << /Font << /F1 35 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 14 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
 endobj
 14 0 obj
-<< /Length 1297 >>
+<< /Length 1758 >>
 stream
-BT /F1 18 Tf 56 760 Td (Easy Grader Chart - 30 Questions) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Wrong   Correct   Grade   Letter) Tj 0 -20 Td (0       30        100.0%    A) Tj 0 -20 Td (1       29        96.7%    A) Tj 0 -20 Td (2       28        93.3%    A) Tj 0 -20 Td (3       27        90.0%    A) Tj 0 -20 Td (4       26        86.7%    B) Tj 0 -20 Td (5       25        83.3%    B) Tj 0 -20 Td (6       24        80.0%    B) Tj 0 -20 Td (7       23        76.7%    C) Tj 0 -20 Td (8       22        73.3%    C) Tj 0 -20 Td (9       21        70.0%    C) Tj 0 -20 Td (10      20        66.7%    D) Tj 0 -20 Td (11      19        63.3%    D) Tj 0 -20 Td (12      18        60.0%    D) Tj 0 -20 Td (13      17        56.7%    F) Tj 0 -20 Td (14      16        53.3%    F) Tj 0 -20 Td (15      15        50.0%    F) Tj 0 -20 Td (16      14        46.7%    F) Tj 0 -20 Td (17      13        43.3%    F) Tj 0 -20 Td (18      12        40.0%    F) Tj 0 -20 Td (19      11        36.7%    F) Tj 0 -20 Td (20      10        33.3%    F) Tj 0 -20 Td (21      9         30.0%    F) Tj 0 -20 Td (22      8         26.7%    F) Tj 0 -20 Td (23      7         23.3%    F) Tj 0 -20 Td (24      6         20.0%    F) Tj 0 -20 Td (25      5         16.7%    F) Tj 0 -20 Td (26      4         13.3%    F) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 25 Questions [continued]) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 660 Td (22      3         12.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 638 Td (23      2         8.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 616 Td (24      1         4.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (25      0         0.0%    F) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 15 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 16 0 R /Resources << /Font << /F1 35 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 16 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
 endobj
 16 0 obj
-<< /Length 411 >>
+<< /Length 2476 >>
 stream
-BT /F1 18 Tf 56 760 Td (Easy Grader Chart - 30 Questions [continued]) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (27      3         10.0%    F) Tj 0 -20 Td (28      2         6.7%    F) Tj 0 -20 Td (29      1         3.3%    F) Tj 0 -20 Td (30      0         0.0%    F) Tj 0 -20 Td () Tj 0 -20 Td (Plain scale A90 B80 C70 D60. Checked 12 Dec 2026.) Tj 0 -20 Td (Calculator: https://gpaandgrade.com/easy-grader/) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 25 Questions [continued]) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Plain scale A90 B80 C70 D60. Checked 12 Dec 2026.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (Calculator: https://gpaandgrade.com/easy-grader/) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 17 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 18 0 R /Resources << /Font << /F1 35 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 18 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
 endobj
 18 0 obj
-<< /Length 1297 >>
+<< /Length 4170 >>
 stream
-BT /F1 18 Tf 56 760 Td (Easy Grader Chart - 40 Questions) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Wrong   Correct   Grade   Letter) Tj 0 -20 Td (0       40        100.0%    A) Tj 0 -20 Td (1       39        97.5%    A) Tj 0 -20 Td (2       38        95.0%    A) Tj 0 -20 Td (3       37        92.5%    A) Tj 0 -20 Td (4       36        90.0%    A) Tj 0 -20 Td (5       35        87.5%    B) Tj 0 -20 Td (6       34        85.0%    B) Tj 0 -20 Td (7       33        82.5%    B) Tj 0 -20 Td (8       32        80.0%    B) Tj 0 -20 Td (9       31        77.5%    C) Tj 0 -20 Td (10      30        75.0%    C) Tj 0 -20 Td (11      29        72.5%    C) Tj 0 -20 Td (12      28        70.0%    C) Tj 0 -20 Td (13      27        67.5%    D) Tj 0 -20 Td (14      26        65.0%    D) Tj 0 -20 Td (15      25        62.5%    D) Tj 0 -20 Td (16      24        60.0%    D) Tj 0 -20 Td (17      23        57.5%    F) Tj 0 -20 Td (18      22        55.0%    F) Tj 0 -20 Td (19      21        52.5%    F) Tj 0 -20 Td (20      20        50.0%    F) Tj 0 -20 Td (21      19        47.5%    F) Tj 0 -20 Td (22      18        45.0%    F) Tj 0 -20 Td (23      17        42.5%    F) Tj 0 -20 Td (24      16        40.0%    F) Tj 0 -20 Td (25      15        37.5%    F) Tj 0 -20 Td (26      14        35.0%    F) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 30 Questions) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Wrong   Correct   Grade   Letter) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (0       30        100.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (1       29        96.7%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (2       28        93.3%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (3       27        90.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (4       26        86.7%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (5       25        83.3%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (6       24        80.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (7       23        76.7%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (8       22        73.3%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (9       21        70.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (10      20        66.7%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (11      19        63.3%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (12      18        60.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (13      17        56.7%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (14      16        53.3%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (15      15        50.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (16      14        46.7%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 176 Td (17      13        43.3%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td (18      12        40.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 132 Td (19      11        36.7%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 110 Td (20      10        33.3%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 88 Td (21      9         30.0%    F) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 19 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 20 0 R /Resources << /Font << /F1 35 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 20 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
 endobj
 20 0 obj
-<< /Length 840 >>
+<< /Length 1844 >>
 stream
-BT /F1 18 Tf 56 760 Td (Easy Grader Chart - 40 Questions [continued]) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (27      13        32.5%    F) Tj 0 -20 Td (28      12        30.0%    F) Tj 0 -20 Td (29      11        27.5%    F) Tj 0 -20 Td (30      10        25.0%    F) Tj 0 -20 Td (31      9         22.5%    F) Tj 0 -20 Td (32      8         20.0%    F) Tj 0 -20 Td (33      7         17.5%    F) Tj 0 -20 Td (34      6         15.0%    F) Tj 0 -20 Td (35      5         12.5%    F) Tj 0 -20 Td (36      4         10.0%    F) Tj 0 -20 Td (37      3         7.5%    F) Tj 0 -20 Td (38      2         5.0%    F) Tj 0 -20 Td (39      1         2.5%    F) Tj 0 -20 Td (40      0         0.0%    F) Tj 0 -20 Td () Tj 0 -20 Td (Plain scale A90 B80 C70 D60. Checked 12 Dec 2026.) Tj 0 -20 Td (Calculator: https://gpaandgrade.com/easy-grader/) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 30 Questions [continued]) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 660 Td (22      8         26.7%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 638 Td (23      7         23.3%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 616 Td (24      6         20.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (25      5         16.7%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (26      4         13.3%    F) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 21 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 22 0 R /Resources << /Font << /F1 35 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 22 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
 endobj
 22 0 obj
-<< /Length 1297 >>
+<< /Length 2805 >>
 stream
-BT /F1 18 Tf 56 760 Td (Easy Grader Chart - 50 Questions) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Wrong   Correct   Grade   Letter) Tj 0 -20 Td (0       50        100.0%    A) Tj 0 -20 Td (1       49        98.0%    A) Tj 0 -20 Td (2       48        96.0%    A) Tj 0 -20 Td (3       47        94.0%    A) Tj 0 -20 Td (4       46        92.0%    A) Tj 0 -20 Td (5       45        90.0%    A) Tj 0 -20 Td (6       44        88.0%    B) Tj 0 -20 Td (7       43        86.0%    B) Tj 0 -20 Td (8       42        84.0%    B) Tj 0 -20 Td (9       41        82.0%    B) Tj 0 -20 Td (10      40        80.0%    B) Tj 0 -20 Td (11      39        78.0%    C) Tj 0 -20 Td (12      38        76.0%    C) Tj 0 -20 Td (13      37        74.0%    C) Tj 0 -20 Td (14      36        72.0%    C) Tj 0 -20 Td (15      35        70.0%    C) Tj 0 -20 Td (16      34        68.0%    D) Tj 0 -20 Td (17      33        66.0%    D) Tj 0 -20 Td (18      32        64.0%    D) Tj 0 -20 Td (19      31        62.0%    D) Tj 0 -20 Td (20      30        60.0%    D) Tj 0 -20 Td (21      29        58.0%    F) Tj 0 -20 Td (22      28        56.0%    F) Tj 0 -20 Td (23      27        54.0%    F) Tj 0 -20 Td (24      26        52.0%    F) Tj 0 -20 Td (25      25        50.0%    F) Tj 0 -20 Td (26      24        48.0%    F) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 30 Questions [continued]) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (27      3         10.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (28      2         6.7%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (29      1         3.3%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (30      0         0.0%    F) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (Plain scale A90 B80 C70 D60. Checked 12 Dec 2026.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (Calculator: https://gpaandgrade.com/easy-grader/) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 23 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 24 0 R /Resources << /Font << /F1 35 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 24 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
 endobj
 24 0 obj
-<< /Length 1269 >>
+<< /Length 4170 >>
 stream
-BT /F1 18 Tf 56 760 Td (Easy Grader Chart - 50 Questions [continued]) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (27      23        46.0%    F) Tj 0 -20 Td (28      22        44.0%    F) Tj 0 -20 Td (29      21        42.0%    F) Tj 0 -20 Td (30      20        40.0%    F) Tj 0 -20 Td (31      19        38.0%    F) Tj 0 -20 Td (32      18        36.0%    F) Tj 0 -20 Td (33      17        34.0%    F) Tj 0 -20 Td (34      16        32.0%    F) Tj 0 -20 Td (35      15        30.0%    F) Tj 0 -20 Td (36      14        28.0%    F) Tj 0 -20 Td (37      13        26.0%    F) Tj 0 -20 Td (38      12        24.0%    F) Tj 0 -20 Td (39      11        22.0%    F) Tj 0 -20 Td (40      10        20.0%    F) Tj 0 -20 Td (41      9         18.0%    F) Tj 0 -20 Td (42      8         16.0%    F) Tj 0 -20 Td (43      7         14.0%    F) Tj 0 -20 Td (44      6         12.0%    F) Tj 0 -20 Td (45      5         10.0%    F) Tj 0 -20 Td (46      4         8.0%    F) Tj 0 -20 Td (47      3         6.0%    F) Tj 0 -20 Td (48      2         4.0%    F) Tj 0 -20 Td (49      1         2.0%    F) Tj 0 -20 Td (50      0         0.0%    F) Tj 0 -20 Td () Tj 0 -20 Td (Plain scale A90 B80 C70 D60. Checked 12 Dec 2026.) Tj 0 -20 Td (Calculator: https://gpaandgrade.com/easy-grader/) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 40 Questions) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Wrong   Correct   Grade   Letter) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (0       40        100.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (1       39        97.5%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (2       38        95.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (3       37        92.5%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (4       36        90.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (5       35        87.5%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (6       34        85.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (7       33        82.5%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (8       32        80.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (9       31        77.5%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (10      30        75.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (11      29        72.5%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (12      28        70.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (13      27        67.5%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (14      26        65.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (15      25        62.5%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (16      24        60.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 176 Td (17      23        57.5%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td (18      22        55.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 132 Td (19      21        52.5%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 110 Td (20      20        50.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 88 Td (21      19        47.5%    F) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 25 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 26 0 R /Resources << /Font << /F1 35 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 26 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
 endobj
 26 0 obj
-<< /Length 1298 >>
+<< /Length 1844 >>
 stream
-BT /F1 18 Tf 56 760 Td (Easy Grader Chart - 100 Questions) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Wrong   Correct   Grade   Letter) Tj 0 -20 Td (0       100       100.0%    A) Tj 0 -20 Td (1       99        99.0%    A) Tj 0 -20 Td (2       98        98.0%    A) Tj 0 -20 Td (3       97        97.0%    A) Tj 0 -20 Td (4       96        96.0%    A) Tj 0 -20 Td (5       95        95.0%    A) Tj 0 -20 Td (6       94        94.0%    A) Tj 0 -20 Td (7       93        93.0%    A) Tj 0 -20 Td (8       92        92.0%    A) Tj 0 -20 Td (9       91        91.0%    A) Tj 0 -20 Td (10      90        90.0%    A) Tj 0 -20 Td (11      89        89.0%    B) Tj 0 -20 Td (12      88        88.0%    B) Tj 0 -20 Td (13      87        87.0%    B) Tj 0 -20 Td (14      86        86.0%    B) Tj 0 -20 Td (15      85        85.0%    B) Tj 0 -20 Td (16      84        84.0%    B) Tj 0 -20 Td (17      83        83.0%    B) Tj 0 -20 Td (18      82        82.0%    B) Tj 0 -20 Td (19      81        81.0%    B) Tj 0 -20 Td (20      80        80.0%    B) Tj 0 -20 Td (21      79        79.0%    C) Tj 0 -20 Td (22      78        78.0%    C) Tj 0 -20 Td (23      77        77.0%    C) Tj 0 -20 Td (24      76        76.0%    C) Tj 0 -20 Td (25      75        75.0%    C) Tj 0 -20 Td (26      74        74.0%    C) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 40 Questions [continued]) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 660 Td (22      18        45.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 638 Td (23      17        42.5%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 616 Td (24      16        40.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (25      15        37.5%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (26      14        35.0%    F) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 27 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 28 0 R /Resources << /Font << /F1 35 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 28 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
 endobj
 28 0 obj
-<< /Length 1305 >>
+<< /Length 3634 >>
 stream
-BT /F1 18 Tf 56 760 Td (Easy Grader Chart - 100 Questions [continued]) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (27      73        73.0%    C) Tj 0 -20 Td (28      72        72.0%    C) Tj 0 -20 Td (29      71        71.0%    C) Tj 0 -20 Td (30      70        70.0%    C) Tj 0 -20 Td (31      69        69.0%    D) Tj 0 -20 Td (32      68        68.0%    D) Tj 0 -20 Td (33      67        67.0%    D) Tj 0 -20 Td (34      66        66.0%    D) Tj 0 -20 Td (35      65        65.0%    D) Tj 0 -20 Td (36      64        64.0%    D) Tj 0 -20 Td (37      63        63.0%    D) Tj 0 -20 Td (38      62        62.0%    D) Tj 0 -20 Td (39      61        61.0%    D) Tj 0 -20 Td (40      60        60.0%    D) Tj 0 -20 Td (41      59        59.0%    F) Tj 0 -20 Td (42      58        58.0%    F) Tj 0 -20 Td (43      57        57.0%    F) Tj 0 -20 Td (44      56        56.0%    F) Tj 0 -20 Td (45      55        55.0%    F) Tj 0 -20 Td (46      54        54.0%    F) Tj 0 -20 Td (47      53        53.0%    F) Tj 0 -20 Td (48      52        52.0%    F) Tj 0 -20 Td (49      51        51.0%    F) Tj 0 -20 Td (50      50        50.0%    F) Tj 0 -20 Td (51      49        49.0%    F) Tj 0 -20 Td (52      48        48.0%    F) Tj 0 -20 Td (53      47        47.0%    F) Tj 0 -20 Td (54      46        46.0%    F) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 40 Questions [continued]) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (27      13        32.5%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (28      12        30.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (29      11        27.5%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (30      10        25.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (31      9         22.5%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (32      8         20.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (33      7         17.5%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (34      6         15.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (35      5         12.5%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (36      4         10.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (37      3         7.5%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (38      2         5.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (39      1         2.5%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (40      0         0.0%    F) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (Plain scale A90 B80 C70 D60. Checked 12 Dec 2026.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (Calculator: https://gpaandgrade.com/easy-grader/) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 29 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 30 0 R /Resources << /Font << /F1 35 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 30 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
 endobj
 30 0 obj
-<< /Length 1305 >>
+<< /Length 4170 >>
 stream
-BT /F1 18 Tf 56 760 Td (Easy Grader Chart - 100 Questions [continued]) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (57      43        43.0%    F) Tj 0 -20 Td (58      42        42.0%    F) Tj 0 -20 Td (59      41        41.0%    F) Tj 0 -20 Td (60      40        40.0%    F) Tj 0 -20 Td (61      39        39.0%    F) Tj 0 -20 Td (62      38        38.0%    F) Tj 0 -20 Td (63      37        37.0%    F) Tj 0 -20 Td (64      36        36.0%    F) Tj 0 -20 Td (65      35        35.0%    F) Tj 0 -20 Td (66      34        34.0%    F) Tj 0 -20 Td (67      33        33.0%    F) Tj 0 -20 Td (68      32        32.0%    F) Tj 0 -20 Td (69      31        31.0%    F) Tj 0 -20 Td (70      30        30.0%    F) Tj 0 -20 Td (71      29        29.0%    F) Tj 0 -20 Td (72      28        28.0%    F) Tj 0 -20 Td (73      27        27.0%    F) Tj 0 -20 Td (74      26        26.0%    F) Tj 0 -20 Td (75      25        25.0%    F) Tj 0 -20 Td (76      24        24.0%    F) Tj 0 -20 Td (77      23        23.0%    F) Tj 0 -20 Td (78      22        22.0%    F) Tj 0 -20 Td (79      21        21.0%    F) Tj 0 -20 Td (80      20        20.0%    F) Tj 0 -20 Td (81      19        19.0%    F) Tj 0 -20 Td (82      18        18.0%    F) Tj 0 -20 Td (83      17        17.0%    F) Tj 0 -20 Td (84      16        16.0%    F) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 50 Questions) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Wrong   Correct   Grade   Letter) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (0       50        100.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (1       49        98.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (2       48        96.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (3       47        94.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (4       46        92.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (5       45        90.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (6       44        88.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (7       43        86.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (8       42        84.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (9       41        82.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (10      40        80.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (11      39        78.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (12      38        76.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (13      37        74.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (14      36        72.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (15      35        70.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (16      34        68.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 176 Td (17      33        66.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td (18      32        64.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 132 Td (19      31        62.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 110 Td (20      30        60.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 88 Td (21      29        58.0%    F) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 31 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 32 0 R /Resources << /Font << /F1 35 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 32 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
 endobj
 32 0 obj
-<< /Length 835 >>
+<< /Length 1844 >>
 stream
-BT /F1 18 Tf 56 760 Td (Easy Grader Chart - 100 Questions [continued]) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (87      13        13.0%    F) Tj 0 -20 Td (88      12        12.0%    F) Tj 0 -20 Td (89      11        11.0%    F) Tj 0 -20 Td (90      10        10.0%    F) Tj 0 -20 Td (91      9         9.0%    F) Tj 0 -20 Td (92      8         8.0%    F) Tj 0 -20 Td (93      7         7.0%    F) Tj 0 -20 Td (94      6         6.0%    F) Tj 0 -20 Td (95      5         5.0%    F) Tj 0 -20 Td (96      4         4.0%    F) Tj 0 -20 Td (97      3         3.0%    F) Tj 0 -20 Td (98      2         2.0%    F) Tj 0 -20 Td (99      1         1.0%    F) Tj 0 -20 Td (100     0         0.0%    F) Tj 0 -20 Td () Tj 0 -20 Td (Plain scale A90 B80 C70 D60. Checked 12 Dec 2026.) Tj 0 -20 Td (Calculator: https://gpaandgrade.com/easy-grader/) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 50 Questions [continued]) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 660 Td (22      28        56.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 638 Td (23      27        54.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 616 Td (24      26        52.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (25      25        50.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (26      24        48.0%    F) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 33 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 34 0 R /Resources << /Font << /F1 35 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 34 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
 endobj
 34 0 obj
-<< /Length 1503 >>
+<< /Length 4173 >>
 stream
-BT /F1 18 Tf 56 760 Td (Easy Grader - Stack Record Sheet) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Test: __________________  Questions: _______  Date: _______) Tj 0 -20 Td () Tj 0 -20 Td (Paper   Wrong   Correct   Grade %   Letter) Tj 0 -20 Td (1       _______  ________  ________  _______) Tj 0 -20 Td (2       _______  ________  ________  _______) Tj 0 -20 Td (3       _______  ________  ________  _______) Tj 0 -20 Td (4       _______  ________  ________  _______) Tj 0 -20 Td (5       _______  ________  ________  _______) Tj 0 -20 Td (6       _______  ________  ________  _______) Tj 0 -20 Td (7       _______  ________  ________  _______) Tj 0 -20 Td (8       _______  ________  ________  _______) Tj 0 -20 Td (9       _______  ________  ________  _______) Tj 0 -20 Td (10      _______  ________  ________  _______) Tj 0 -20 Td (11      _______  ________  ________  _______) Tj 0 -20 Td (12      _______  ________  ________  _______) Tj 0 -20 Td (13      _______  ________  ________  _______) Tj 0 -20 Td (14      _______  ________  ________  _______) Tj 0 -20 Td (15      _______  ________  ________  _______) Tj 0 -20 Td (16      _______  ________  ________  _______) Tj 0 -20 Td (17      _______  ________  ________  _______) Tj 0 -20 Td (18      _______  ________  ________  _______) Tj 0 -20 Td (19      _______  ________  ________  _______) Tj 0 -20 Td (20      _______  ________  ________  _______) Tj 0 -20 Td () Tj 0 -20 Td (Class average: _______%   A ___  B ___  C ___  D ___  F ___) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 50 Questions [continued]) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (27      23        46.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (28      22        44.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (29      21        42.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (30      20        40.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (31      19        38.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (32      18        36.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (33      17        34.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (34      16        32.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (35      15        30.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (36      14        28.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (37      13        26.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (38      12        24.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (39      11        22.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (40      10        20.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (41      9         18.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (42      8         16.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (43      7         14.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (44      6         12.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 176 Td (45      5         10.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td (46      4         8.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 132 Td (47      3         6.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 110 Td (48      2         4.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 88 Td (49      1         2.0%    F) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 35 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 36 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
+endobj
+36 0 obj
+<< /Length 1770 >>
+stream
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 752 Td (Easy Grader Chart - 50 Questions [continued]) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 732 Td ([continued]) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 660 Td (50      0         0.0%    F) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 616 Td (Plain scale A90 B80 C70 D60. Checked 12 Dec 2026.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (Calculator: https://gpaandgrade.com/easy-grader/) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
+endstream
+endobj
+37 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 38 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
+endobj
+38 0 obj
+<< /Length 4171 >>
+stream
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 100 Questions) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Wrong   Correct   Grade   Letter) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (0       100       100.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (1       99        99.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (2       98        98.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (3       97        97.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (4       96        96.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (5       95        95.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (6       94        94.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (7       93        93.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (8       92        92.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (9       91        91.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (10      90        90.0%    A) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (11      89        89.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (12      88        88.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (13      87        87.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (14      86        86.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (15      85        85.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (16      84        84.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 176 Td (17      83        83.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td (18      82        82.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 132 Td (19      81        81.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 110 Td (20      80        80.0%    B) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 88 Td (21      79        79.0%    C) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
+endstream
+endobj
+39 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 40 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
+endobj
+40 0 obj
+<< /Length 1845 >>
+stream
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 100 Questions [continued]) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 660 Td (22      78        78.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 638 Td (23      77        77.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 616 Td (24      76        76.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (25      75        75.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (26      74        74.0%    C) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
+endstream
+endobj
+41 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 42 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
+endobj
+42 0 obj
+<< /Length 4178 >>
+stream
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 100 Questions [continued]) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (27      73        73.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (28      72        72.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (29      71        71.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (30      70        70.0%    C) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (31      69        69.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (32      68        68.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (33      67        67.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (34      66        66.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (35      65        65.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (36      64        64.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (37      63        63.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (38      62        62.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (39      61        61.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (40      60        60.0%    D) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (41      59        59.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (42      58        58.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (43      57        57.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (44      56        56.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 176 Td (45      55        55.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td (46      54        54.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 132 Td (47      53        53.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 110 Td (48      52        52.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 88 Td (49      51        51.0%    F) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
+endstream
+endobj
+43 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 44 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
+endobj
+44 0 obj
+<< /Length 1897 >>
+stream
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 752 Td (Easy Grader Chart - 100 Questions [continued]) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 732 Td ([continued]) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 660 Td (50      50        50.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 638 Td (51      49        49.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 616 Td (52      48        48.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (53      47        47.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (54      46        46.0%    F) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
+endstream
+endobj
+45 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 46 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
+endobj
+46 0 obj
+<< /Length 4178 >>
+stream
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 100 Questions [continued]) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (57      43        43.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (58      42        42.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (59      41        41.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (60      40        40.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (61      39        39.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (62      38        38.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (63      37        37.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (64      36        36.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (65      35        35.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (66      34        34.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (67      33        33.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (68      32        32.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (69      31        31.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (70      30        30.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (71      29        29.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (72      28        28.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (73      27        27.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (74      26        26.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 176 Td (75      25        25.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td (76      24        24.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 132 Td (77      23        23.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 110 Td (78      22        22.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 88 Td (79      21        21.0%    F) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
+endstream
+endobj
+47 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 48 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
+endobj
+48 0 obj
+<< /Length 1897 >>
+stream
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 752 Td (Easy Grader Chart - 100 Questions [continued]) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 732 Td ([continued]) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 660 Td (80      20        20.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 638 Td (81      19        19.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 616 Td (82      18        18.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (83      17        17.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (84      16        16.0%    F) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
+endstream
+endobj
+49 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 50 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
+endobj
+50 0 obj
+<< /Length 3629 >>
+stream
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader Chart - 100 Questions [continued]) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (87      13        13.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (88      12        12.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (89      11        11.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (90      10        10.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (91      9         9.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (92      8         8.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (93      7         7.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (94      6         6.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (95      5         5.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (96      4         4.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (97      3         3.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (98      2         2.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (99      1         1.0%    F) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (100     0         0.0%    F) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (Plain scale A90 B80 C70 D60. Checked 12 Dec 2026.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (Calculator: https://gpaandgrade.com/easy-grader/) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
+endstream
+endobj
+51 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 52 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
+endobj
+52 0 obj
+<< /Length 4447 >>
+stream
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader - Stack Record Sheet) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Test: __________________  Questions: _______  Date: _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Paper   Wrong   Correct   Grade %   Letter) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (1       _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (2       _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (3       _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (4       _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (5       _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (6       _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (7       _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (8       _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (9       _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (10      _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (11      _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (12      _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (13      _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (14      _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (15      _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 176 Td (16      _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td (17      _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 132 Td (18      _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 110 Td (19      _______  ________  ________  _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 88 Td (20      _______  ________  ________  _______) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
+endstream
+endobj
+53 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 54 0 R /Resources << /Font << /F1 55 0 R /F2 56 0 R /F3 57 0 R >> >> >>
+endobj
+54 0 obj
+<< /Length 1543 >>
+stream
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Easy Grader - Stack Record Sheet [continued]) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 638 Td (Class average: _______%   A ___  B ___  C ___  D ___  F ___) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
+endstream
+endobj
+55 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
+56 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+57 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
 xref
-0 36
+0 58
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000218 00000 n 
-0000000345 00000 n 
-0000001146 00000 n 
-0000001273 00000 n 
-0000002288 00000 n 
-0000002415 00000 n 
-0000003646 00000 n 
-0000003774 00000 n 
-0000005093 00000 n 
-0000005222 00000 n 
-0000005501 00000 n 
-0000005630 00000 n 
-0000006980 00000 n 
-0000007109 00000 n 
-0000007572 00000 n 
-0000007701 00000 n 
-0000009051 00000 n 
-0000009180 00000 n 
-0000010072 00000 n 
-0000010201 00000 n 
-0000011551 00000 n 
-0000011680 00000 n 
-0000013002 00000 n 
-0000013131 00000 n 
-0000014482 00000 n 
-0000014611 00000 n 
-0000015969 00000 n 
-0000016098 00000 n 
-0000017456 00000 n 
-0000017585 00000 n 
-0000018472 00000 n 
-0000018601 00000 n 
-0000020157 00000 n 
+0000000288 00000 n 
+0000000437 00000 n 
+0000003953 00000 n 
+0000004102 00000 n 
+0000008032 00000 n 
+0000008181 00000 n 
+0000012319 00000 n 
+0000012469 00000 n 
+0000014158 00000 n 
+0000014309 00000 n 
+0000018532 00000 n 
+0000018683 00000 n 
+0000020494 00000 n 
+0000020645 00000 n 
+0000023174 00000 n 
+0000023325 00000 n 
+0000027548 00000 n 
+0000027699 00000 n 
+0000029596 00000 n 
+0000029747 00000 n 
+0000032605 00000 n 
+0000032756 00000 n 
+0000036979 00000 n 
+0000037130 00000 n 
+0000039027 00000 n 
+0000039178 00000 n 
+0000042865 00000 n 
+0000043016 00000 n 
+0000047239 00000 n 
+0000047390 00000 n 
+0000049287 00000 n 
+0000049438 00000 n 
+0000053664 00000 n 
+0000053815 00000 n 
+0000055638 00000 n 
+0000055789 00000 n 
+0000060013 00000 n 
+0000060164 00000 n 
+0000062062 00000 n 
+0000062213 00000 n 
+0000066444 00000 n 
+0000066595 00000 n 
+0000068545 00000 n 
+0000068696 00000 n 
+0000072927 00000 n 
+0000073078 00000 n 
+0000075028 00000 n 
+0000075179 00000 n 
+0000078861 00000 n 
+0000079012 00000 n 
+0000083512 00000 n 
+0000083663 00000 n 
+0000085259 00000 n 
+0000085330 00000 n 
+0000085406 00000 n 
 trailer
-<< /Size 36 /Root 1 0 R >>
+<< /Size 58 /Root 1 0 R >>
 startxref
-20228
+85475
 %%EOF

@@ -3,30 +3,167 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 1437 >>
+<< /Length 4235 >>
 stream
-BT /F1 20 Tf 56 760 Td (GPAandGrade.com - Free GPA Chart) Tj /F1 12 Tf 0 -22 Td () Tj 0 -22 Td (Letter   Points   Typical %   Honors   AP/IB) Tj 0 -22 Td (A / A+    4.0      93-100      4.5      5.0) Tj 0 -22 Td (A-        3.7      90-92       4.2      4.7) Tj 0 -22 Td (B+        3.3      87-89       3.8      4.3) Tj 0 -22 Td (B         3.0      83-86       3.5      4.0) Tj 0 -22 Td (B-        2.7      80-82       3.2      3.7) Tj 0 -22 Td (C+        2.3      77-79       2.8      3.3) Tj 0 -22 Td (C         2.0      73-76       2.5      3.0) Tj 0 -22 Td (C-        1.7      70-72       2.2      2.7) Tj 0 -22 Td (D+        1.3      67-69       1.8      2.3) Tj 0 -22 Td (D         1.0      63-66       1.5      2.0) Tj 0 -22 Td (D-        0.7      60-62       1.2      1.7) Tj 0 -22 Td (F         0.0      below 60    0.0      0.0) Tj 0 -22 Td () Tj 0 -22 Td (GPA = total quality points / total credits) Tj 0 -22 Td (Quality points = grade points x credits) Tj 0 -22 Td () Tj 0 -22 Td (Standard US 4.0 scale, checked 12 December 2026.) Tj 0 -22 Td (Bonus points (+0.5 Honors, +1.0 AP/IB) vary by school.) Tj 0 -22 Td (Calculator: https://gpaandgrade.com/gpa-calculator/) Tj 0 -22 Td () Tj 0 -22 Td (Planner: previous GPA ____ x credits ____ = ____) Tj 0 -22 Td (Target GPA ____  Credits planned ____) Tj 0 -22 Td (Needed average = [target x all credits - quality points]) Tj 0 -22 Td (divided by credits still to take = ____) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (GPAandGrade.com - Free GPA Chart) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Letter   Points   Typical %   Honors   AP/IB) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (A / A+    4.0      93-100      4.5      5.0) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (A-        3.7      90-92       4.2      4.7) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (B+        3.3      87-89       3.8      4.3) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (B         3.0      83-86       3.5      4.0) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (B-        2.7      80-82       3.2      3.7) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (C+        2.3      77-79       2.8      3.3) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (C         2.0      73-76       2.5      3.0) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (C-        1.7      70-72       2.2      2.7) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (D+        1.3      67-69       1.8      2.3) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (D         1.0      63-66       1.5      2.0) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (D-        0.7      60-62       1.2      1.7) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (F         0.0      below 60    0.0      0.0) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (GPA = total quality points / total credits) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (Quality points = grade points x credits) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (Standard US 4.0 scale, checked 12 December 2026.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 176 Td (Bonus points [+0.5 Honors, +1.0 AP/IB] vary by school.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td (Calculator: https://gpaandgrade.com/gpa-calculator/) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 110 Td (Planner: previous GPA ____ x credits ____ = ____) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 88 Td (Target GPA ____  Credits planned ____) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 1634 >>
+stream
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (GPAandGrade.com - Free GPA Chart [continued]) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 660 Td (Needed average = [target x all credits - quality points]) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 638 Td (divided by credits still to take = ____) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
+endstream
+endobj
+7 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+9 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
 xref
-0 6
+0 10
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000115 00000 n 
-0000000241 00000 n 
-0000001730 00000 n 
+0000000121 00000 n 
+0000000267 00000 n 
+0000004554 00000 n 
+0000004700 00000 n 
+0000006386 00000 n 
+0000006456 00000 n 
+0000006531 00000 n 
 trailer
-<< /Size 6 /Root 1 0 R >>
+<< /Size 10 /Root 1 0 R >>
 startxref
-1800
+6599
 %%EOF

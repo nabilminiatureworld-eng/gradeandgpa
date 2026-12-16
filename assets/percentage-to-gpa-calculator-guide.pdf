@@ -6,38 +6,193 @@ endobj
 << /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 1020 >>
+<< /Length 3917 >>
 stream
-BT /F1 18 Tf 56 760 Td (Percentage to GPA Chart - GPAandGrade) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Common unweighted 4.0 plus/minus convention, checked 12 Dec 2026.) Tj 0 -20 Td (No universal official conversion exists; your school table wins.) Tj 0 -20 Td () Tj 0 -20 Td (PERCENT BAND   LETTER   GPA POINTS) Tj 0 -20 Td (97-100         A+       4.0) Tj 0 -20 Td (93-96          A        4.0) Tj 0 -20 Td (90-92          A-       3.7) Tj 0 -20 Td (87-89          B+       3.3) Tj 0 -20 Td (83-86          B        3.0) Tj 0 -20 Td (80-82          B-       2.7) Tj 0 -20 Td (77-79          C+       2.3) Tj 0 -20 Td (73-76          C        2.0) Tj 0 -20 Td (70-72          C-       1.7) Tj 0 -20 Td (67-69          D+       1.3) Tj 0 -20 Td (63-66          D        1.0) Tj 0 -20 Td (60-62          D-       0.7) Tj 0 -20 Td (Below 60       F        0.0) Tj 0 -20 Td () Tj 0 -20 Td (Examples: 93% = A 4.0. 85% = B 3.0, 2 points below B+.) Tj 0 -20 Td (72% = C- 1.7, 1 point below C. 89.5% = B+ 3.3, no rounding.) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Percentage to GPA Chart - GPAandGrade) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Common unweighted 4.0 plus/minus convention, checked 12 Dec 2026.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (No universal official conversion exists; your school table wins.) Tj ET
+0.965 0.843 0.478 rg 44 501 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 506 Td (PERCENT BAND   LETTER   GPA POINTS) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (97-100         A+       4.0) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (93-96          A        4.0) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (90-92          A-       3.7) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (87-89          B+       3.3) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (83-86          B        3.0) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (80-82          B-       2.7) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (77-79          C+       2.3) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (73-76          C        2.0) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (70-72          C-       1.7) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (67-69          D+       1.3) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (63-66          D        1.0) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (60-62          D-       0.7) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (Below 60       F        0.0) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 176 Td (Examples: 93% = A 4.0. 85% = B 3.0, 2 points below B+.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td (72% = C- 1.7, 1 point below C. 89.5% = B+ 3.3, no rounding.) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 5 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 1050 >>
+<< /Length 3812 >>
 stream
-BT /F1 18 Tf 56 760 Td (METHODS COMPARED - READ THE LABEL) Tj /F1 11 Tf 0 -20 Td () Tj 0 -20 Td (Percent   Letter mapping   Linear estimate [percent / 25]) Tj 0 -20 Td (93%       A  4.0           3.72) Tj 0 -20 Td (85%       B  3.0           3.40) Tj 0 -20 Td (72%       C- 1.7           2.88) Tj 0 -20 Td (59%       F  0.0           2.36  [linear misleads at the low end]) Tj 0 -20 Td () Tj 0 -20 Td (Letter mapping is the transcript-style answer. Linear is a rough) Tj 0 -20 Td (estimate some portals use; never quote it as your GPA.) Tj 0 -20 Td (Percent / 9.5 is a 10-point CGPA [CBSE], not a 4.0 GPA.) Tj 0 -20 Td (Weighted GPA cannot come from one percentage.) Tj 0 -20 Td () Tj 0 -20 Td (APPLICATIONS) Tj 0 -20 Td (Report the GPA and scale your school reports. Colleges commonly) Tj 0 -20 Td (recalculate from the transcript. Do not invent a conversion.) Tj 0 -20 Td (Bands compress ranges, so converting back does not return the) Tj 0 -20 Td (original percent.) Tj 0 -20 Td () Tj 0 -20 Td (gpaandgrade.com/percentage-to-gpa-calculator/) Tj ET
+1 0.976 0.886 rg 0 0 612 792 re f
+0.855 0.729 0.427 RG 0.7 w
+40 66 m 572 66 l S
+40 88 m 572 88 l S
+40 110 m 572 110 l S
+40 132 m 572 132 l S
+40 154 m 572 154 l S
+40 176 m 572 176 l S
+40 198 m 572 198 l S
+40 220 m 572 220 l S
+40 242 m 572 242 l S
+40 264 m 572 264 l S
+40 286 m 572 286 l S
+40 308 m 572 308 l S
+40 330 m 572 330 l S
+40 352 m 572 352 l S
+40 374 m 572 374 l S
+40 396 m 572 396 l S
+40 418 m 572 418 l S
+40 440 m 572 440 l S
+40 462 m 572 462 l S
+40 484 m 572 484 l S
+40 506 m 572 506 l S
+40 528 m 572 528 l S
+40 550 m 572 550 l S
+40 572 m 572 572 l S
+40 594 m 572 594 l S
+40 616 m 572 616 l S
+40 638 m 572 638 l S
+40 660 m 572 660 l S
+40 682 m 572 682 l S
+0.145 0.039 0.369 rg 0 700 612 92 re f
+0.965 0.843 0.478 rg 0 694 612 6 re f
+0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
+BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
+BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (METHODS COMPARED - READ THE LABEL) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+0.624 0.890 0.733 rg 44 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+0.663 0.784 0.961 rg 150 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+0.965 0.843 0.478 rg 256 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+0.961 0.725 0.478 rg 362 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+0.949 0.643 0.620 rg 468 628 100 38 re f
+BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Percent   Letter mapping   Linear estimate [percent / 25]) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (93%       A  4.0           3.72) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (85%       B  3.0           3.40) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (72%       C- 1.7           2.88) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (59%       F  0.0           2.36  [linear misleads at the low end]) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (Letter mapping is the transcript-style answer. Linear is a rough) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (estimate some portals use; never quote it as your GPA.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (Percent / 9.5 is a 10-point CGPA [CBSE], not a 4.0 GPA.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (Weighted GPA cannot come from one percentage.) Tj ET
+0.965 0.843 0.478 rg 44 325 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 330 Td (APPLICATIONS) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (Report the GPA and scale your school reports. Colleges commonly) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (recalculate from the transcript. Do not invent a conversion.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (Bands compress ranges, so converting back does not return the) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (original percent.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (gpaandgrade.com/percentage-to-gpa-calculator/) Tj ET
+0.145 0.039 0.369 rg 0 0 612 54 re f
+0.965 0.843 0.478 rg 0 54 612 4 re f
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 7 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+9 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
 xref
-0 8
+0 10
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
 0000000121 00000 n 
-0000000247 00000 n 
-0000001319 00000 n 
-0000001445 00000 n 
-0000002547 00000 n 
+0000000267 00000 n 
+0000004236 00000 n 
+0000004382 00000 n 
+0000008246 00000 n 
+0000008316 00000 n 
+0000008391 00000 n 
 trailer
-<< /Size 8 /Root 1 0 R >>
+<< /Size 10 /Root 1 0 R >>
 startxref
-2617
+8459
 %%EOF
