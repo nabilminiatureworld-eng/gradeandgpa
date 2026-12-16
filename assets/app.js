@@ -521,7 +521,7 @@ if (typeof document !== 'undefined') {
       return resultBox(out, fmt(g.gpa) + ' GPA', gl);
     }
     $('.add-row', root).addEventListener('click', function () { addRow(); calc(); });
-    $('.reset-rows', root).addEventListener('click', function () { tbody.innerHTML = ''; addRow(); calc(); var ex = document.querySelector('.example-label'); if (ex) ex.remove(); });
+    $('.reset-rows', root).addEventListener('click', function () { tbody.innerHTML = ''; addRow(); calc(); var ex = document.querySelector('.example-pill'); if (ex) ex.remove(); });
     if (kind === 'powerschool') $('#ps-mode', root).addEventListener('input', calc);
     if (kind === 'homeGrade') ['home-mode','homeTarget','homeRemaining','homeWhatIf'].forEach(function(id){ $('#'+id, root).addEventListener('input', calc); });
     if (cfg.prev) ['prevGpa', 'prevCredits'].forEach(function (id) { $('#' + id, root).addEventListener('input', calc); });
@@ -1049,7 +1049,7 @@ if (typeof document !== 'undefined') {
     var run = engines[cfg.engine] || function(){ resultBox(out,'Enter your numbers',[]); };
     $$('input,select', root).forEach(function (i) { i.addEventListener('input', run); });
     var resetBtn = $('.reset-fields', root);
-    if (resetBtn) resetBtn.addEventListener('click', function(){ $$('input',root).forEach(function(i){i.value='';}); run(); });
+    if (resetBtn) resetBtn.addEventListener('click', function(){ $$('input',root).forEach(function(i){i.value='';}); var ex=document.querySelector('.example-pill'); if(ex)ex.remove(); run(); });
     if (cfg.engine === 'needed' && cfg.finalPack) {
       $$('.goal-chip', root).forEach(function (b) { b.addEventListener('click', function () {
         $('#f-desired', root).value = b.getAttribute('data-target'); run(); }); });

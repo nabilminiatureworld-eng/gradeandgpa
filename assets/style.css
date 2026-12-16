@@ -1043,3 +1043,21 @@ mark,.mark{background:transparent;color:inherit;padding:0;font-weight:700}
 .band-yellow .feedback-form .btn{background:linear-gradient(180deg,#f8dc8f,#f6d77a);
  border-color:#2a0a5e;color:#2a0a5e}
 .band-yellow .feedback-form .btn:hover{background:#f3cd63;color:#2a0a5e}
+
+/* ===== Example pill inside calculator + hero balance (16 Dec) ===== */
+.example-pill{display:inline-block;background:#f6d77a;color:#2a0a5e;border:1.5px solid #2a0a5e;
+ border-radius:999px;padding:4px 13px;font-size:13px;font-weight:800;margin:0 0 14px;
+ box-shadow:3px 3px 0 rgba(8,0,36,.5)}
+/* Hero fills first screen nicely: next section just peeking */
+.home-hero{min-height:calc(100svh - 64px);display:flex;align-items:center;
+ padding-top:44px;padding-bottom:118px}
+.home-hero h1{font-size:clamp(44px,5.6vw,72px)}
+.hero-visual{max-width:460px}
+.band.page-hero{min-height:74svh;display:flex;align-items:center}
+@media(max-width:759px){
+ .home-hero{min-height:calc(100svh - 60px);padding-top:30px;padding-bottom:104px}
+ .home-hero h1{font-size:40px}
+ .hero-visual{max-width:320px}
+ .band.page-hero{min-height:0}
+}
+@media(max-width:759px){.hero-visual{max-width:292px}}
