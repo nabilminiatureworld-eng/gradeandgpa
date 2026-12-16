@@ -1078,3 +1078,53 @@ mark,.mark{background:transparent;color:inherit;padding:0;font-weight:700}
  font-size:26px;transform:rotate(9deg)}
 @media(max-width:1100px){.fc-a,.fc-pct{display:none}}
 @media(max-width:759px){.hero-floats{display:none}}
+
+/* ===== Hero books restored with readable labels (16 Dec, nabil) ===== */
+.hero-visual.report-wrap{padding-bottom:66px}
+.hero-visual .hero-books{width:252px;left:-36px;bottom:-54px;z-index:4}
+@media(max-width:759px){
+ .hero-visual.report-wrap{padding-bottom:54px}
+ .hero-visual .hero-books{width:172px;left:-16px;bottom:-42px}
+}
+
+/* ===== 3D wow layer (16 Dec, nabil: make the student say wow) ===== */
+.hero-visual-col{perspective:1100px}
+.hero-visual.report-wrap{animation:heroFloat 6s ease-in-out infinite;will-change:transform}
+@keyframes heroFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.home-hero .report-card{transform:perspective(950px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) rotate(-2deg);
+ transition:transform .35s ease;transform-style:preserve-3d;will-change:transform}
+.home-hero .report-card.tilting{transition:transform .08s linear}
+.hero-visual-card{transform:perspective(950px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));
+ transition:transform .35s ease;will-change:transform}
+.hero-visual-card.tilting{transition:transform .08s linear}
+.hero-books{animation:bookBob 5s ease-in-out infinite}
+@keyframes bookBob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-6px) rotate(1deg)}}
+.hero-sticky{animation:stickyBob 4.6s ease-in-out infinite}
+@keyframes stickyBob{0%,100%{transform:rotate(4deg) translateY(0)}50%{transform:rotate(6deg) translateY(-7px)}}
+.float-chip{animation:chipBob 4.2s ease-in-out infinite}
+.fc-b{animation-delay:.7s}.fc-c{animation-delay:1.3s}.fc-gpa{animation-delay:.4s}.fc-pct{animation-delay:1s}
+@keyframes chipBob{0%,100%{margin-top:0}50%{margin-top:-10px}}
+.hero-stickers .sticker{animation:stickerBob 3.8s ease-in-out infinite}
+.hero-stickers .sticker:nth-child(2){animation-delay:.5s}
+.hero-stickers .sticker:nth-child(3){animation-delay:1s}
+.hero-stickers .sticker:nth-child(4){animation-delay:1.5s}
+@keyframes stickerBob{0%,100%{translate:0 0}50%{translate:0 -6px}}
+.carousel{perspective:1200px}
+.carousel-art{transform:perspective(1100px) rotateY(-4deg) rotateX(1.5deg);
+ transition:transform .5s ease}
+.carousel-slide:hover .carousel-art,.carousel-slide:focus-within .carousel-art{
+ transform:perspective(1100px) rotateY(0deg) rotateX(0deg) translateY(-4px)}
+.btn,.hero-cta a,.carousel-btn,.search-btn{transition:transform .12s ease,box-shadow .12s ease}
+.btn:active,.hero-cta a:active,.carousel-btn:active,.search-btn:active{
+ transform:translate(3px,3px);box-shadow:1px 1px 0 rgba(8,0,36,.55)!important}
+@media(max-width:759px){
+ .hero-visual.report-wrap{animation-duration:7s}
+ @keyframes heroFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+ .carousel-art{transform:perspective(900px) rotateY(-2deg)}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero-visual.report-wrap,.hero-books,.hero-sticky,.float-chip,
+ .hero-stickers .sticker{animation:none!important}
+ .home-hero .report-card{transform:rotate(-2deg)}
+ .hero-visual-card,.carousel-art{transform:none}
+}

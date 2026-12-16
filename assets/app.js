@@ -1328,3 +1328,31 @@ if (typeof document !== 'undefined') {
   sync();
   setTimeout(sync, 300);
 })();
+
+/* 3D hero tilt: report card / tool visual follows the mouse gently.
+   Desktop fine-pointer only; off for reduced motion; mobile floats. */
+(function () {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!window.matchMedia('(pointer: fine)').matches) return;
+  var targets = document.querySelectorAll('.home-hero .report-card, .hero-visual-card');
+  targets.forEach(function (card) {
+    var zone = card.closest('.hero-visual-col, .page-hero-visual') || card;
+    var raf = null;
+    zone.addEventListener('pointermove', function (e) {
+      var r = zone.getBoundingClientRect();
+      var x = (e.clientX - r.left) / r.width - 0.5;
+      var y = (e.clientY - r.top) / r.height - 0.5;
+      if (raf) cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(function () {
+        card.classList.add('tilting');
+        card.style.setProperty('--ry', (x * 14).toFixed(2) + 'deg');
+        card.style.setProperty('--rx', (-y * 11).toFixed(2) + 'deg');
+      });
+    });
+    zone.addEventListener('pointerleave', function () {
+      card.classList.remove('tilting');
+      card.style.setProperty('--ry', '0deg');
+      card.style.setProperty('--rx', '0deg');
+    });
+  });
+})();
