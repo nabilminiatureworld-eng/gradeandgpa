@@ -2031,3 +2031,5 @@ main [id]{scroll-margin-top:150px}
 .calc-side .side-links a{position:relative;padding-right:28px}
 .calc-side .side-links a em{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-style:normal}
 .chart-split{align-items:start}
+
+.chart-split{align-items:center}.chart-split-heading{margin:0 0 14px!important;font-size:23px;line-height:1.3}
