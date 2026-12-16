@@ -1301,3 +1301,16 @@ figure.chart.chart-right,figure.chart.chart-left{clear:both}
 .band details+details{margin-top:12px}
 @media(max-width:759px){.band{padding-top:40px;padding-bottom:96px}
  .band h2:not(:first-child){margin-top:32px}}
+
+/* Heading contrast inside contrast panels (audit 16 Dec) */
+.band-purple .signup h2,.band-purple .signup h3,
+.band-purple .kit-box h2,.band-purple .kit-box h3,
+.band-purple .email-box h2,.band-purple .email-box h3,
+.band-purple .direct-answer h2,.band-purple .direct-answer h3,
+.band-purple details summary,.band-purple .table-wrap th{color:#2a0a5e}
+.band-yellow .signup h2,.band-yellow .signup h3,
+.band-yellow .kit-box h2,.band-yellow .kit-box h3,
+.band-yellow .email-box h2,.band-yellow .email-box h3,
+.band-yellow .direct-answer h2,.band-yellow .direct-answer h3,
+.band-yellow details summary,.band-yellow .table-wrap th{color:#f6d77a}
+.signup h2,.kit-box h2,.email-box h2{margin-top:0}
