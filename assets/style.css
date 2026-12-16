@@ -2053,3 +2053,12 @@ details{padding:16px 20px}
 @media(max-width:640px){figure.chart{padding:14px}figure.chart svg text{font-size:13px}.band.page-content{padding-bottom:92px}}
 .chart-split figure.chart{align-self:center;height:fit-content}
 .chart-split{align-items:center}
+/* Child audit fixes: hero books never cover verdict, sidebar sticky fill, formula/example balance */
+.final-report-wrap{padding-bottom:118px}
+.final-hero-books{bottom:0}
+.calc-side{position:sticky;top:96px;align-self:start}
+.da-grid{align-items:stretch}
+.da-formula-card{height:100%;display:flex;flex-direction:column;justify-content:center}
+.da-tile{display:flex;align-items:center;gap:18px}
+figure.chart svg{min-height:150px}
+@media(max-width:900px){.calc-side{position:static}}
