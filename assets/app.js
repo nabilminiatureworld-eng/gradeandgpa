@@ -1184,3 +1184,118 @@ if (typeof document !== 'undefined') {
     setTimeout(sync, 60);
   });
 }
+
+/* Homepage illustrated carousel: buttons, dots, gentle auto-advance.
+   Pauses on hover/focus and for prefers-reduced-motion. */
+(function () {
+  var root = document.getElementById('homeCarousel');
+  if (!root) return;
+  var track = root.querySelector('.carousel-track');
+  var slides = root.querySelectorAll('.carousel-slide');
+  var dots = root.querySelectorAll('.carousel-dot');
+  var index = 0, timer = null;
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function show(i) {
+    index = (i + slides.length) % slides.length;
+    track.style.transform = 'translateX(-' + (index * 100) + '%)';
+    slides.forEach(function (s, j) {
+      if (j === index) s.removeAttribute('aria-hidden'); else s.setAttribute('aria-hidden', 'true');
+    });
+    dots.forEach(function (d, j) {
+      d.classList.toggle('active', j === index);
+      if (j === index) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
+    });
+  }
+  function stop() { if (timer) { clearInterval(timer); timer = null; } }
+  function start() {
+    stop();
+    if (reduced || slides.length < 2) return;
+    timer = setInterval(function () { show(index + 1); }, 6000);
+  }
+  root.querySelector('.carousel-btn.prev').addEventListener('click', function () { show(index - 1); start(); });
+  root.querySelector('.carousel-btn.next').addEventListener('click', function () { show(index + 1); start(); });
+  dots.forEach(function (d, j) { d.addEventListener('click', function () { show(j); start(); }); });
+  root.addEventListener('mouseenter', stop);
+  root.addEventListener('mouseleave', start);
+  root.addEventListener('focusin', stop);
+  root.addEventListener('focusout', start);
+  show(0); start();
+})();
+
+/* Sticky Table of Contents: the full TOC shows once in its normal
+   place. Once the visitor scrolls past it, only a slim
+   "Table of Contents" bar stays at the top; clicking it pops the
+   same links up in a panel. Closes on link click, outside click,
+   or Esc. */
+(function () {
+  var toc = document.querySelector('.toc');
+  if (!toc) return;
+  var list = toc.querySelector('ol, ul');
+  if (!list) return;
+
+  var bar = document.createElement('div');
+  bar.className = 'toc-bar';
+  bar.hidden = true;
+  var btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'toc-bar-btn';
+  btn.setAttribute('aria-expanded', 'false');
+  btn.setAttribute('aria-controls', 'tocPopup');
+  btn.innerHTML = 'Table of Contents <span class="toc-chev" aria-hidden="true">&#9662;</span>';
+  bar.appendChild(btn);
+
+  var popup = document.createElement('nav');
+  popup.className = 'toc-popup';
+  popup.id = 'tocPopup';
+  popup.hidden = true;
+  popup.setAttribute('aria-label', 'Table of contents');
+  var heading = document.createElement('strong');
+  heading.textContent = 'Table of Contents';
+  popup.appendChild(heading);
+  popup.appendChild(list.cloneNode(true));
+
+  document.body.appendChild(bar);
+  document.body.appendChild(popup);
+
+  function close(refocus) {
+    if (popup.hidden) return;
+    popup.hidden = true;
+    btn.setAttribute('aria-expanded', 'false');
+    if (refocus) btn.focus();
+  }
+  function open() {
+    popup.hidden = false;
+    btn.setAttribute('aria-expanded', 'true');
+    var first = popup.querySelector('a');
+    if (first) first.focus();
+  }
+  btn.addEventListener('click', function () {
+    if (popup.hidden) open(); else close(false);
+  });
+  popup.addEventListener('click', function (e) {
+    if (e.target.closest('a')) close(false);
+  });
+  document.addEventListener('click', function (e) {
+    if (!popup.hidden && !popup.contains(e.target) && !bar.contains(e.target)) close(false);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') close(true);
+  });
+
+  function update() {
+    var past = toc.getBoundingClientRect().bottom < 0;
+    bar.hidden = !past;
+    if (!past) close(false);
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(update, { threshold: 0 }).observe(toc);
+  }
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function () { update(); ticking = false; });
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();

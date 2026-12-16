@@ -269,3 +269,466 @@ body:has(.home-hero) main{padding-top:0;overflow-x:clip}
 .hero-calc .calc-table th{white-space:normal;font-size:13px;line-height:1.3}
 .report-wrap{padding-top:58px}
 .hero-cap{top:-2px;left:-4px;width:150px}
+
+/* ===== Homepage wavy purple / light-yellow bands + carousel (16 Dec 2026, not final) ===== */
+.home-hero,.home-landing{padding-bottom:104px}
+.wave{position:absolute;left:0;bottom:-1px;width:100%;height:58px;display:block;pointer-events:none}
+.band,.home-carousel{width:100vw;margin-left:calc(50% - 50vw);padding:48px max(16px,calc(50vw - 580px)) 104px;position:relative}
+.band-yellow{background:linear-gradient(180deg,#fff9e3,#fff3c4);color:var(--ink)}
+.band-yellow h2,.band-yellow h3,.band-yellow h4,.band-yellow h5{color:#2a0a5e}
+.band-purple{background:linear-gradient(170deg,#3b1478,#2a0a5e);color:#f3efff}
+.band-purple h2,.band-purple h3,.band-purple h4,.band-purple h5{color:#fff}
+.band-purple a{color:#f6d77a}
+.band-purple .note,.band-purple .small,.band-purple .source-line,.band-purple .lede{color:#d8ccff}
+.band-purple details,.band-purple .table-wrap,.band-purple figure.chart,.band-purple .toc,
+.band-purple .formula,.band-purple .direct-answer,.band-purple .ad-slot,.band-purple .signup,
+.band-purple .kit-box,.band-purple .email-box,.band-purple .tool-card,.band-purple .related a,
+.band-purple .stat-tile,.band-purple .calc-card{color:var(--ink)}
+.band-purple details a,.band-purple .table-wrap a,.band-purple figure.chart a,.band-purple .toc a,
+.band-purple .direct-answer a,.band-purple .signup a,.band-purple .tool-card,.band-purple .related a{color:#5b21b6}
+.band-purple .tool-card span{color:var(--muted)}
+.home-content .toc{float:none;position:static;width:auto}
+/* Landing becomes the light-yellow section */
+.home-landing{background:linear-gradient(180deg,#fff6d8,#ffefb8);color:var(--ink)}
+.landing-kicker{color:#6d28d9}
+.landing-title{color:#2a0a5e}
+.landing-title span{color:#92400e}
+.landing-sub{color:#4c4370}
+.example-label.dark{background:#fff;border-color:#e5d48a;color:#5b4a00}
+.landing-panel{background:#fff;border:1px solid #eadf9f;box-shadow:0 18px 44px rgba(90,60,0,.14)}
+.donut-box h3{color:#2a0a5e}
+.landing-donut>div{background:#fff}
+.landing-donut strong{color:#2a0a5e}
+.l-tile{background:#fffaf0;border:1px solid #f0e2a8}
+.l-tile span{color:#6d6396}
+.l-tile strong{color:#3b1478}
+.l-tile.gold strong{color:#b45309}
+.landing-note{color:#5b5280}
+.landing-note a{color:#6d28d9}
+.landing-tools a{color:#2a0a5e}
+.landing-tools small{color:#5b5280}
+.landing-scale-title,.landing-h2{color:#2a0a5e}
+.landing-scale{background:#fff;border:1px solid #eadf9f}
+.landing-cards .tool-card{background:#fff;border-color:#eadf9f;color:var(--ink)}
+.landing-cards .tool-card span{color:var(--muted)}
+.landing-cards .tool-card:hover{border-color:#7c3aed}
+/* Carousel */
+.home-carousel{text-align:center}
+.carousel-kicker{color:#f6d77a;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:15px;margin:0 auto 18px;max-width:none}
+.carousel{position:relative;max-width:780px;margin:0 auto;overflow:hidden}
+.carousel-track{display:flex;transition:transform .55s ease}
+.carousel-slide{min-width:100%;margin:0;padding:6px 58px}
+.carousel-art svg{width:100%;height:auto;display:block;border-radius:16px;box-shadow:0 18px 44px rgba(8,0,36,.35)}
+.carousel-slide figcaption{margin-top:18px}
+.carousel-slide figcaption strong{display:block;color:#fff;font-size:22px;line-height:1.3}
+.carousel-slide figcaption span{display:block;color:#e9e2ff;margin-top:6px;line-height:1.55}
+.carousel-btn{position:absolute;top:38%;width:48px;height:48px;border-radius:50%;border:none;background:#fff;color:#3b1478;font-size:30px;line-height:1;cursor:pointer;box-shadow:0 8px 22px rgba(8,0,36,.35)}
+.carousel-btn.prev{left:2px}.carousel-btn.next{right:2px}
+.carousel-btn:focus-visible,.carousel-dot:focus-visible{outline:3px solid #f6d77a;outline-offset:2px}
+.carousel-dots{display:flex;justify-content:center;gap:10px;margin-top:20px}
+.carousel-dot{width:16px;height:16px;min-width:16px;border-radius:50%;border:2px solid #fff;background:transparent;cursor:pointer;padding:0}
+.carousel-dot.active{background:#f6d77a;border-color:#f6d77a}
+/* Calm, spacious infographics: room to breathe, clear takeaway caption */
+figure.chart{padding:24px;border-radius:16px;box-shadow:0 10px 28px rgba(42,10,94,.08);margin:24px 0}
+figure.chart svg{display:block;max-width:720px;width:100%;height:auto;margin:0 auto}
+figure.chart figcaption{font-size:15px;line-height:1.6;max-width:65ch;margin:14px auto 0;text-align:center}
+.direct-answer{padding:22px;border-radius:16px}
+.table-wrap{border-radius:14px}
+@media(max-width:759px){
+ .band,.home-carousel{padding-top:36px;padding-bottom:88px}
+ .home-hero,.home-landing{padding-bottom:88px}
+ .wave{height:42px}
+ .carousel-slide{padding:4px 46px}
+ .carousel-btn{width:40px;height:40px;font-size:24px}
+ figure.chart{padding:16px}
+}
+@media print{.wave,.home-carousel{display:none}.band{background:#fff;color:#000;width:auto;margin:0;padding:0}}
+
+/* School copy backgrounds: maths-copy grid on purple, English-copy ruled lines on light yellow */
+.home-hero,.band-purple,.home-carousel{
+ background-image:
+  linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px),
+  linear-gradient(170deg,#3b1478,#2a0a5e);
+ background-size:24px 24px,24px 24px,auto}
+.home-hero{
+ background-image:
+  linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px),
+  radial-gradient(900px 520px at 78% 8%,#7c3aed 0%,transparent 55%),
+  radial-gradient(700px 500px at 8% 90%,#5b21b6 0%,transparent 55%),
+  linear-gradient(160deg,#2a0a5e 0%,#3b0f8f 48%,#24065c 100%);
+ background-size:24px 24px,24px 24px,auto,auto,auto}
+.home-landing,.band-yellow{
+ background-image:
+  repeating-linear-gradient(180deg,transparent 0 27px,rgba(109,40,217,.10) 27px 28px),
+  linear-gradient(180deg,#fff9e3,#fff3c4);
+ background-size:auto,auto}
+.home-landing{
+ background-image:
+  repeating-linear-gradient(180deg,transparent 0 27px,rgba(109,40,217,.10) 27px 28px),
+  linear-gradient(180deg,#fff6d8,#ffefb8)}
+@media print{.home-hero,.band-purple,.home-carousel,.home-landing,.band-yellow{background:#fff}}
+
+/* ===== All-pages design system (16 Dec 2026, not final) ===== */
+header.site{background:#1b0640;border-bottom:1px solid #3b1478}
+header.site .logo{color:#fff}
+header.site nav.main a{color:#d8ccff}
+main{padding-top:0;overflow-x:clip}
+footer.site{margin-top:0}
+.hero-cta{margin:22px auto 6px;max-width:none;text-align:center}
+.hero-cta a{display:inline-flex;align-items:center;gap:10px;background:#f6d77a;color:#2a0a5e;font-weight:800;font-size:19px;padding:15px 34px;border-radius:999px;box-shadow:0 14px 34px rgba(8,0,36,.4)}
+.hero-cta a:hover{text-decoration:none;filter:brightness(1.05)}
+.hero-visual{max-width:640px;margin:26px auto 0;text-align:left}
+.home-calc .hero-calc{max-width:860px;margin:14px auto 0}
+.home-calc{text-align:center}
+.home-calc .hero-calc{text-align:left}
+/* Landing back to purple (grid) in the new alternation */
+.home-landing{background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px),radial-gradient(800px 460px at 90% 0%,rgba(124,58,237,.35),transparent 55%),linear-gradient(170deg,#2a0a5e,#3b1478 55%,#24065c);background-size:24px 24px,24px 24px,auto,auto;color:#eef2ff}
+.landing-kicker{color:#f6d77a}
+.landing-title{color:#fff}.landing-title span{color:#f6d77a}
+.landing-sub{color:#d8ccff}
+.example-label.dark{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35);color:#fff}
+.landing-panel{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22);box-shadow:0 24px 60px rgba(8,0,36,.45)}
+.donut-box h3{color:#fff}
+.landing-donut>div{background:#2a0a5e}
+.landing-donut strong{color:#fff}
+.l-tile{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2)}
+.l-tile span{color:#cbbcff}.l-tile strong{color:#fff}.l-tile.gold strong{color:#f6d77a}
+.landing-note{color:#cbbcff}.landing-note a{color:#f6d77a}
+.landing-tools a{color:#fff}.landing-tools small{color:#cbbcff}
+.landing-scale-title,.landing-h2{color:#fff}
+.landing-scale{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22)}
+.landing-cards .tool-card{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.22);color:#fff}
+.landing-cards .tool-card span{color:#cbbcff}
+.landing-cards .tool-card:hover{border-color:#f6d77a}
+/* Carousel on light yellow (ruled) */
+.home-carousel .carousel-kicker{color:#6d28d9}
+.home-carousel .carousel-slide figcaption strong{color:#2a0a5e}
+.home-carousel .carousel-slide figcaption span{color:#4c4370}
+.home-carousel .carousel-btn{background:#3b1478;color:#fff}
+.home-carousel .carousel-dot{border-color:#3b1478}
+.home-carousel .carousel-dot.active{background:#6d28d9;border-color:#6d28d9}
+.home-carousel .carousel-art svg{box-shadow:0 18px 44px rgba(90,60,0,.18)}
+/* Tool/cluster/authority page hero + bands */
+.page-hero{text-align:center}
+.page-hero h1{color:#fff;font-family:"Source Sans 3","Segoe UI",Arial,sans-serif;font-size:clamp(34px,5.4vw,58px);font-weight:800;line-height:1.08;letter-spacing:-.01em;margin:10px auto 12px;max-width:22ch}
+.page-hero .lede{color:#e9e2ff;margin:0 auto 14px;max-width:65ch}
+.page-hero .crumbs{color:#b7a6f5;text-align:left}
+.page-hero .crumbs a{color:#d8ccff}
+.page-hero .byline{color:#cbbcff}
+.page-hero .note{color:#e9e2ff;text-align:left;margin-left:auto;margin-right:auto}
+.page-hero .direct-answer{text-align:left;max-width:820px;margin:20px auto;color:var(--ink)}
+.page-hero .direct-answer a{color:#5b21b6}
+.page-hero .site-search{max-width:560px;margin:18px auto 0}
+.hero-chips{display:flex;justify-content:center;gap:12px;margin:24px auto 4px}
+.hero-chips span{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:22px;box-shadow:0 10px 24px rgba(8,0,36,.4)}
+.chip-a{background:#065f46}.chip-b{background:#1d4ed8}.chip-c{background:#b45309}.chip-d{background:#9a3412}.chip-f{background:#be123c}
+.page-calc .calc-card{background:#fff;border:none;border-radius:20px;padding:22px;box-shadow:0 20px 48px rgba(90,60,0,.16);max-width:920px;margin:0 auto}
+.page-calc .result{background:#efe9ff;border-color:#d9ccff}
+.page-calc .btn{background:#7c3aed;border-color:#7c3aed}
+.page-calc .btn:hover{background:#6d28d9}
+.page-calc .btn-ghost{background:#fff;color:#6d28d9;border-color:#c4b5fd}
+.page-content .toc,.page-calc .toc{float:none;position:static;width:auto}
+.band .tool-grid,.band .featured-grid,.band .cluster-grid{text-align:left}
+@media(max-width:759px){
+ .page-hero h1{font-size:34px}
+ .hero-chips span{width:44px;height:44px;font-size:19px}
+ .page-calc .calc-card{padding:16px}
+}
+@media print{.page-hero{background:#fff}.page-hero h1{color:#000}.hero-chips,.hero-cta{display:none}}
+
+/* Sticky Table of Contents bar: full TOC shows once in place; after
+   scrolling past it only this slim bar remains, click pops TOC up. */
+.toc-bar{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;justify-content:center;padding:8px 12px;pointer-events:none}
+.toc-bar[hidden]{display:none}
+.toc-bar-btn{pointer-events:auto;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 20px;border:1px solid #2a0a5e;border-radius:999px;background:#3b1478;color:#fff;font:inherit;font-weight:700;font-size:15px;cursor:pointer;box-shadow:0 6px 20px rgba(27,6,64,.35)}
+.toc-bar-btn:hover{background:#4c1d95}
+.toc-bar-btn:focus-visible{outline:3px solid #f6d77a;outline-offset:2px}
+.toc-bar-btn .toc-chev{transition:transform .2s ease}
+.toc-bar-btn[aria-expanded="true"] .toc-chev{transform:rotate(180deg)}
+.toc-popup{position:fixed;top:60px;left:50%;transform:translateX(-50%);z-index:61;width:min(560px,calc(100vw - 24px));max-height:min(70vh,560px);overflow:auto;background:#fff;color:var(--ink);border:1px solid #d9ccff;border-radius:14px;box-shadow:0 16px 44px rgba(27,6,64,.30);padding:16px 20px;text-align:left}
+.toc-popup[hidden]{display:none}
+.toc-popup strong{display:block;margin-bottom:8px;color:#3b1478}
+.toc-popup ol{margin:0;padding-left:24px}
+.toc-popup li{margin-bottom:6px}
+.toc-popup a{color:#5b21b6}
+.toc-popup a:focus-visible{outline:3px solid #f6d77a;outline-offset:2px}
+main [id]{scroll-margin-top:72px}
+@media print{.toc-bar,.toc-popup{display:none!important}}
+
+/* Compact hero (16 Dec): hero-sized, not full-page height, so the
+   calculator comes into view sooner, especially on mobile. */
+.home-hero{padding-top:22px;padding-bottom:58px}
+.home-hero h1{font-size:clamp(40px,5.6vw,64px);margin:4px 0 2px}
+.hero-sub{font-size:clamp(18px,2.2vw,24px);margin-bottom:6px}
+.hero-lede{margin-bottom:4px}
+.hero-cta{margin:16px auto 4px}
+.hero-cta a{font-size:17px;padding:12px 28px}
+.hero-visual{max-width:460px;margin:16px auto 0}
+.band.page-hero{padding-top:26px;padding-bottom:62px}
+.page-hero h1{font-size:clamp(32px,4.4vw,46px);margin:6px auto 8px}
+.page-hero .lede{margin-bottom:10px}
+.page-hero .direct-answer{padding:14px 18px;margin:12px auto}
+.hero-chips{margin:14px auto 2px}
+.hero-chips span{width:44px;height:44px;font-size:18px}
+@media(max-width:759px){
+ .home-hero{padding-top:16px;padding-bottom:48px}
+ .home-hero h1{font-size:38px}
+ .hero-visual{max-width:250px;margin-top:10px}
+ .band.page-hero{padding-top:18px;padding-bottom:50px}
+ .page-hero h1{font-size:30px}
+ .hero-chips span{width:38px;height:38px;font-size:16px}
+}
+
+/* Band colour correction (16 Dec): alternating bands use the hero CTA
+   yellow/gold (#f6d77a) instead of pale light yellow. Dark text,
+   ruled notebook lines stay subtle. Purple bands unchanged. */
+.band-yellow,.home-carousel{
+ background-image:
+  repeating-linear-gradient(180deg,transparent 0 27px,rgba(90,60,0,.16) 27px 28px),
+  linear-gradient(180deg,#f6d77a,#f3cd63);
+ background-size:auto,auto;color:#2a0a5e}
+.band-yellow h2,.band-yellow h3,.band-yellow h4,.band-yellow h5{color:#2a0a5e}
+.band-yellow a{color:#4c1d95}
+.band-yellow .note,.band-yellow .small,.band-yellow .source-line,.band-yellow .lede{color:#4a3a10}
+.home-carousel .carousel-kicker{color:#4c1d95}
+.home-carousel .carousel-slide figcaption strong{color:#2a0a5e}
+.home-carousel .carousel-slide figcaption span{color:#4a3a10}
+.home-carousel .carousel-dot{border-color:#2a0a5e}
+.home-carousel .carousel-dot.active{background:#3b1478;border-color:#3b1478}
+@media print{.band-yellow,.home-carousel{background:#fff}}
+
+/* Compact hero report card so hero stays hero-sized */
+.hero-visual{max-width:420px}
+.hero-visual.report-wrap{padding:20px 6px 26px}
+.hero-visual .report-card{padding:18px}
+.hero-visual .rc-head strong{font-size:24px}
+.hero-visual .rc-body{grid-template-columns:150px 1fr;gap:16px;margin-top:12px}
+.hero-visual .rc-pie{width:150px;height:150px}
+.hero-visual .rc-track{padding:10px 14px;margin-top:12px}
+@media(max-width:759px){
+ .hero-visual{max-width:340px}
+ .hero-visual.report-wrap{padding:16px 4px 20px}
+ .hero-visual .rc-body{grid-template-columns:120px 1fr;gap:12px}
+ .hero-visual .rc-pie{width:120px;height:120px}
+ .hero-visual .rc-head strong{font-size:20px}
+}
+
+/* Hero height pass 2: smaller report visual, tighter tool hero text */
+.hero-visual{max-width:350px}
+.hero-visual .rc-body{grid-template-columns:118px 1fr;gap:12px}
+.hero-visual .rc-pie{width:118px;height:118px}
+.hero-visual .rc-legend{font-size:14px}
+.hero-visual .rc-track strong{font-size:16px}
+.hero-visual .rc-track span{font-size:13px}
+.page-hero .direct-answer{padding:12px 16px;font-size:15.5px;line-height:1.5}
+.page-hero .direct-answer p{margin:6px 0}
+.page-hero .lede{font-size:16px;line-height:1.55}
+@media(max-width:759px){
+ .hero-visual{max-width:300px}
+ .hero-visual .rc-body{grid-template-columns:100px 1fr}
+ .hero-visual .rc-pie{width:100px;height:100px}
+ .page-hero .direct-answer{font-size:15px}
+}
+
+/* Hero height pass 3 */
+.hero-visual.report-wrap{padding:14px 6px 18px}
+.hero-visual .report-card{padding:14px}
+.hero-visual .rc-head strong{font-size:20px}
+.hero-visual .rc-final{padding:6px 12px;min-width:120px}
+.hero-visual .rc-final strong{font-size:28px}
+.hero-visual .rc-legend li{padding:3px 0}
+.hero-visual .rc-track{padding:8px 12px;margin-top:10px}
+.hero-visual .pie-label{font-size:12px}
+.hero-visual .pl-1{right:16px;top:40px}
+.hero-visual .pl-2{left:38px;bottom:16px}
+.hero-visual .pl-3{left:10px;top:40px}
+.hero-visual .pl-4{left:36px;top:10px;font-size:11px}
+.home-hero{padding-bottom:50px}
+.hero-lede{font-size:16px;line-height:1.5}
+@media(max-width:759px){
+ .home-hero{padding-bottom:44px}
+ .hero-visual .pl-1{right:12px;top:34px}
+ .hero-visual .pl-2{left:30px;bottom:12px}
+ .hero-visual .pl-3{left:8px;top:34px}
+ .hero-visual .pl-4{left:28px;top:8px}
+}
+@media(max-width:759px){
+ .band.page-hero{padding-top:14px;padding-bottom:44px}
+ .page-hero h1{font-size:28px;margin:4px auto 6px}
+ .page-hero .byline{font-size:13px}
+ .page-hero .direct-answer{padding:10px 14px;font-size:14.5px;line-height:1.45;margin:10px auto}
+ .page-hero .lede{font-size:15px;line-height:1.5}
+ .hero-chips{margin:10px auto 0}
+ .hero-chips span{width:34px;height:34px;font-size:15px}
+ .page-hero .hero-cta{margin:12px auto 2px}
+}
+.hero-visual .hero-cap{width:110px;top:-8px;left:-6px}
+.hero-visual .hero-books{width:130px}
+@media(max-width:759px){
+ .hero-visual .hero-cap{width:84px}
+ .hero-visual .hero-books{width:96px}
+ .hero-visual .hero-sticky{display:none}
+}
+
+/* ===== Infographic contrast panels (16 Dec, nabil): panels are NEVER
+   white. On a purple band the panel is gold (#f6d77a family) with dark
+   text; on a gold band the panel is purple with light text. ===== */
+/* --- Gold panels on purple bands --- */
+.band-purple figure.chart,.band-purple .stat-tile,.band-purple .table-wrap,
+.band-purple .tool-card,.band-purple .related a,.band-purple details,
+.band-purple .toc,.band-purple .formula,.band-purple .direct-answer,
+.band-purple .signup,.band-purple .kit-box,.band-purple .email-box,
+.band-purple .ad-slot,.band-purple .calc-card,.band-purple .tool-row a,
+.band-purple .hero-illustration,.home-hero .report-card{
+ background:linear-gradient(180deg,#f8dc8f,#f6d77a);border:1px solid #e3b94e;
+ color:#2a0a5e;box-shadow:0 14px 34px rgba(8,0,36,.35)}
+.band-purple figure.chart figcaption,.band-purple .stat-tile .stat-label,
+.band-purple .tool-card span,.band-purple figure.chart .note,
+.band-purple .table-wrap .note,.band-purple details .note,
+.band-purple .signup .note,.band-purple .kit-box .note,
+.band-purple .email-box .note,.band-purple .calc-card .note{color:#4a3a10}
+.band-purple figure.chart svg text{fill:#2a0a5e}
+.band-purple figure.chart svg text.band-lab{fill:#ffffff}
+.band-purple .table-wrap th,.band-purple .table-wrap td{border-bottom-color:rgba(90,60,0,.25)}
+.band-purple .data-table tbody tr:nth-child(even){background:rgba(90,60,0,.08)}
+.band-purple tr.hl td{background:rgba(59,20,120,.14)}
+.band-purple .tool-card:hover,.band-purple .related a:hover{border-color:#3b1478}
+.band-purple details a,.band-purple .table-wrap a,.band-purple figure.chart a,
+.band-purple .toc a,.band-purple .direct-answer a,.band-purple .signup a,
+.band-purple .kit-box a,.band-purple .email-box a{color:#4c1d95;font-weight:600}
+.band-purple .ad-slot{border-style:dashed;color:#4a3a10}
+.band-purple .direct-answer{border-left:6px solid #3b1478}
+.band-purple .direct-answer .formula{background:#3b1478;border-color:#3b1478;color:#f3efff}
+.band-purple .direct-answer .formula a{color:#f6d77a}
+.band-purple .calc-card .btn,.band-purple .signup .btn,.band-purple .kit-box .btn,
+.band-purple .email-box .btn{background:#3b1478;border-color:#3b1478;color:#fff}
+.band-purple .calc-card .btn:hover,.band-purple .signup .btn:hover{background:#4c1d95}
+.band-purple .calc-card .btn-ghost{background:transparent;color:#3b1478;border-color:#3b1478}
+.band-purple .tool-actions .btn-ghost{background:transparent;color:#f6d77a;border-color:#f6d77a}
+.band-purple .tool-actions .btn-ghost:hover{background:rgba(246,215,122,.15);color:#f6d77a}
+.band-purple .field span,.band-purple .calc-table th{color:#4a3a10}
+.band-purple .result{background:#3b1478;border-color:#3b1478;color:#f3efff}
+.band-purple .result-main{color:#f6d77a}
+/* --- Purple panels on gold bands --- */
+.band-yellow figure.chart,.band-yellow .stat-tile,.band-yellow .table-wrap,
+.band-yellow .tool-card,.band-yellow .related a,.band-yellow details,
+.band-yellow .toc,.band-yellow .formula,.band-yellow .direct-answer,
+.band-yellow .signup,.band-yellow .kit-box,.band-yellow .email-box,
+.band-yellow .ad-slot,.band-yellow .calc-card,.band-yellow .tool-row a,
+.band-yellow .hero-illustration{
+ background:linear-gradient(170deg,#3b1478,#2a0a5e);border:1px solid #2a0a5e;
+ color:#f3efff;box-shadow:0 14px 34px rgba(90,60,0,.30)}
+.band-yellow figure.chart figcaption,.band-yellow .stat-tile .stat-label,
+.band-yellow .tool-card span{color:#d8ccff}
+.band-yellow figure.chart svg text{fill:#f3efff}
+.band-yellow figure.chart svg text.band-lab{fill:#ffffff}
+.band-yellow .table-wrap th,.band-yellow .table-wrap td{border-bottom-color:rgba(255,255,255,.22)}
+.band-yellow .data-table tbody tr:nth-child(even){background:rgba(255,255,255,.07)}
+.band-yellow tr.hl td{background:rgba(246,215,122,.20)}
+.band-yellow .tool-card:hover,.band-yellow .related a:hover{border-color:#f6d77a}
+.band-yellow details a,.band-yellow .table-wrap a,.band-yellow figure.chart a,
+.band-yellow .toc a,.band-yellow .direct-answer a,.band-yellow .signup a,
+.band-yellow .kit-box a,.band-yellow .email-box a,.band-yellow .related a{color:#f6d77a;font-weight:600}
+.band-yellow .ad-slot{border-style:dashed;color:#d8ccff}
+.band-yellow .direct-answer{border-left:6px solid #f6d77a}
+.band-yellow .direct-answer .formula{background:#f6d77a;border-color:#e3b94e;color:#2a0a5e}
+.band-yellow .direct-answer .formula a{color:#4c1d95}
+.band-yellow .calc-card .btn,.band-yellow .signup .btn,.band-yellow .kit-box .btn,
+.band-yellow .email-box .btn{background:#f6d77a;border-color:#f6d77a;color:#2a0a5e}
+.band-yellow .calc-card .btn:hover,.band-yellow .signup .btn:hover{background:#f3cd63;color:#2a0a5e}
+.band-yellow .calc-card .btn-ghost{background:transparent;color:#f6d77a;border-color:#f6d77a}
+.band-yellow .tool-actions .btn-ghost{background:transparent;color:#3b1478;border-color:#3b1478}
+.band-yellow .tool-actions .btn-ghost:hover{background:rgba(59,20,120,.12);color:#2a0a5e}
+.band-yellow .field span,.band-yellow .calc-table th{color:#d8ccff}
+.band-yellow .result{background:#f6d77a;border-color:#e3b94e;color:#2a0a5e}
+.band-yellow .result-main{color:#2a0a5e}
+.band-yellow .note,.band-yellow .small,.band-yellow .source-line{color:#4a3a10}
+.band-yellow .signup .note,.band-yellow .kit-box .note,.band-yellow .email-box .note,
+.band-yellow details .note,.band-yellow .calc-card .note{color:#d8ccff}
+.band-yellow .example-label{background:#3b1478;border-color:#3b1478;color:#f6d77a}
+.band-purple .example-label{background:#f6d77a;border-color:#e3b94e;color:#2a0a5e}
+/* --- Homepage landing (purple band): gold panel, purple tiles --- */
+.home-landing .landing-panel{background:linear-gradient(180deg,#f8dc8f,#f6d77a);
+ border:1px solid #e3b94e;box-shadow:0 20px 48px rgba(8,0,36,.45);color:#2a0a5e}
+.home-landing .donut-box h3{color:#2a0a5e}
+.home-landing .landing-donut>div{background:#3b1478}
+.home-landing .landing-donut strong{color:#f6d77a}
+.home-landing .l-tile{background:linear-gradient(170deg,#3b1478,#2a0a5e);
+ border:1px solid #2a0a5e;color:#f3efff}
+.home-landing .l-tile span{color:#d8ccff}
+.home-landing .l-tile strong{color:#fff}
+.home-landing .l-tile.gold strong{color:#f6d77a}
+.home-landing .landing-scale{background:linear-gradient(180deg,#f8dc8f,#f6d77a);
+ border:1px solid #e3b94e}
+.home-landing .landing-cards .tool-card{background:linear-gradient(180deg,#f8dc8f,#f6d77a);
+ border:1px solid #e3b94e;color:#2a0a5e}
+.home-landing .landing-cards .tool-card span{color:#4a3a10}
+.home-landing .landing-cards .tool-card:hover{border-color:#3b1478}
+/* --- Hero report card (purple hero): gold card, purple inner panels --- */
+.home-hero .report-card{color:#2a0a5e}
+.home-hero .rc-head span{color:#4a3a10}
+.home-hero .rc-final,.home-hero .rc-track{background:#3b1478;color:#f3efff}
+.home-hero .rc-final span{color:#d8ccff}
+.home-hero .rc-final strong{color:#f6d77a}
+.home-hero .rc-final em{background:#f6d77a;color:#2a0a5e}
+.home-hero .rc-track span{color:#d8ccff}
+.home-hero .rc-legend{color:#2a0a5e}
+.home-hero .hero-sticky{background:#f6d77a;color:#2a0a5e}
+/* Carousel sits on gold: slides are purple (SVG), buttons gold */
+.home-carousel .carousel-btn{background:#3b1478;color:#f6d77a}
+@media print{
+ .band-purple figure.chart,.band-yellow figure.chart,.band-purple .table-wrap,
+ .band-yellow .table-wrap,.home-landing .landing-panel,.home-hero .report-card{
+  background:#fff;color:#000;box-shadow:none}
+ .band-purple figure.chart svg text,.band-yellow figure.chart svg text{fill:#000}
+}
+/* Calculator inner actions follow the card contrast, not the band */
+.band-yellow .calc-card .tool-actions .btn-ghost{background:transparent;color:#f6d77a;border-color:#f6d77a}
+.band-purple .calc-card .tool-actions .btn-ghost{background:transparent;color:#3b1478;border-color:#3b1478}
+
+/* ===== No white fields/buttons (16 Dec, nabil): white areas are YELLOW.
+   Form fields, selects, textareas and the header Search button use the
+   gold family (#f6d77a, lighter tint for readability) with dark purple
+   text. Remaining white surfaces (TOC popup, footer, mascot panel,
+   mobile result bar) go gold too. ===== */
+body{background:#2a0a5e}
+input,select,textarea{
+ background:linear-gradient(180deg,#fbe9ac,#f8dc8f);
+ border:2px solid #3b1478;color:#2a0a5e;caret-color:#2a0a5e}
+input::placeholder,textarea::placeholder{color:#6b5510;opacity:1}
+input:focus,select:focus,textarea:focus{
+ outline:3px solid #7c3aed;outline-offset:1px;border-color:#2a0a5e;
+ background:linear-gradient(180deg,#f8dc8f,#f6d77a)}
+select option{background:#fbe9ac;color:#2a0a5e}
+input[type="checkbox"],input[type="radio"],input[type="range"]{accent-color:#7c3aed}
+.btn{background:linear-gradient(180deg,#f8dc8f,#f6d77a);border-color:#e3b94e;color:#2a0a5e}
+.btn:hover{background:#f3cd63;color:#2a0a5e}
+.btn-ghost,.btn-secondary,.hero-calc .btn-ghost,.page-calc .btn-ghost{
+ background:linear-gradient(180deg,#f8dc8f,#f6d77a);border-color:#e3b94e;color:#2a0a5e}
+.btn-ghost:hover,.btn-secondary:hover{background:#f3cd63;color:#2a0a5e}
+header.site .btn-ghost{background:linear-gradient(180deg,#f8dc8f,#f6d77a);
+ border-color:#e3b94e;color:#2a0a5e;font-weight:700}
+header.site .btn-ghost:hover{background:#f3cd63;color:#2a0a5e}
+header.site .btn-ghost:focus-visible,.btn:focus-visible{
+ outline:3px solid #f6d77a;outline-offset:2px}
+.toc-popup{background:linear-gradient(180deg,#f8dc8f,#f6d77a);color:#2a0a5e;
+ border:1px solid #e3b94e}
+.toc-popup strong{color:#2a0a5e}
+.toc-popup a{color:#4c1d95;font-weight:600}
+footer.site{background:linear-gradient(180deg,#f6d77a,#f3cd63);color:#2a0a5e;
+ border-top:1px solid #e3b94e}
+footer.site a{color:#3b1478}
+.mascot-panel{background:linear-gradient(180deg,#f8dc8f,#f6d77a);color:#2a0a5e;
+ border:1px solid #e3b94e}
+.mascot-log p{background:#3b1478;color:#f3efff}
+.mobile-result-bar.show{background:#f6d77a;color:#2a0a5e;border-top:1px solid #e3b94e}
+/* Letter chips: deeper grade tints so none read as white */
+.band-a{background:#9fe3bb}.band-b{background:#a9c8f5}.band-c{background:#f6d77a}
+.band-d{background:#f5b97a}.band-f{background:#f2a49e}
+.letter-chip{color:#2a0a5e}
+@media print{
+ input,select,textarea,.btn,.btn-ghost,footer.site{background:#fff;color:#000}
+}
+.mascot-panel .btn-ghost{border-color:#3b1478}
