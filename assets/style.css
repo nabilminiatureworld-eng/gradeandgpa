@@ -2037,3 +2037,19 @@ main [id]{scroll-margin-top:150px}
 .section-intro{font-size:17px;line-height:1.6;margin:0 0 24px;max-width:none}
 
 .source-under{font-size:13px;line-height:1.55;margin-top:10px;text-align:left}.chart-explainer{font-size:16.5px;line-height:1.65}
+
+/* Deep own audit site-wide complete 16 Dec */
+figure.chart{padding:20px}
+figure.chart svg{width:100%;max-width:760px}
+figure.chart svg text{font-size:14px}
+.chart-split{align-items:center}
+.feedback-box{align-items:center}
+.feedback-box textarea{min-height:86px}
+.page-hero-layout{align-items:center}
+.data-table th,.data-table td{padding:12px 16px}
+.related a{min-height:92px}
+details{padding:16px 20px}
+.band.page-content{padding-bottom:104px}
+@media(max-width:640px){figure.chart{padding:14px}figure.chart svg text{font-size:13px}.band.page-content{padding-bottom:92px}}
+.chart-split figure.chart{align-self:center;height:fit-content}
+.chart-split{align-items:center}
