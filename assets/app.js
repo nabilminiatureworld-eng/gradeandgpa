@@ -974,7 +974,9 @@ if (typeof document !== 'undefined') {
           return resultBox(out,'Enter MCQ correct (0 to '+total+') and FRQ points (0 to 9 each)',[]);
         var frqTotal=frq.reduce(function(a,b){return a+b;},0);
         var comp=mcq/total*50+frqTotal/54*50;
-        var lines5=[[64.8,5,'extremely well qualified'],[48.1,4,'very well qualified'],[35.2,3,'qualified'],[25,2,'possibly qualified'],[0,1,'no recommendation']];
+        var bc=s('exam')==='bc';
+        var lines5=bc?[[62.96,5,'extremely well qualified'],[51.85,4,'very well qualified'],[38.89,3,'qualified'],[32.41,2,'possibly qualified'],[0,1,'no recommendation']]
+                     :[[64.8,5,'extremely well qualified'],[48.1,4,'very well qualified'],[35.2,3,'qualified'],[25,2,'possibly qualified'],[0,1,'no recommendation']];
         var hit=lines5.filter(function(l){return comp>=l[0];})[0];
         var idx=lines5.indexOf(hit), next=idx>0?lines5[idx-1]:null;
         var lines=['Composite: '+fmt(comp,2)+' of 100 (MCQ '+fmt(mcq/total*50,2)+' + FRQ '+fmt(frqTotal/54*50,2)+')',
