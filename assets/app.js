@@ -36,7 +36,13 @@ function gradeValue(v) {
   if (typeof v === 'string') { var t=v.trim().toUpperCase(); if (LETTER_MIDPOINT.hasOwnProperty(t)) return LETTER_MIDPOINT[t]; }
   return num(v);
 }
-/* Homepage grade calculator: weighted / points / letter modes + target planner. */
+function letterForFloors(p, floors) {
+  if (!isFinite(p)) return '–';
+  var f = floors || [90,80,70,60], letters=['A','B','C','D'];
+  for (var i=0;i<4;i++) if (p >= f[i]) return letters[i];
+  return 'F';
+}
+/* Homepage grade calculator: weighted (mixed % + letter) / points / letter modes + target planner. */
 function homeGradeCalc(rows, mode, target, remainingWeight, whatIfScore) {
   var earned=0, possible=0, weighted=0, weights=0, contributions=[];
   rows.forEach(function(r){
@@ -303,7 +309,7 @@ function winPercentage(wins, losses, ties, tiesHalf) {
 }
 
 if (typeof module !== 'undefined' && module.exports) {
-  module.exports = { letterFor: letterFor, pointsForPercent: pointsForPercent, weightedAverage: weightedAverage,
+  module.exports = { letterFor: letterFor, letterForFloors: letterForFloors, homeGradeCalc: homeGradeCalc, gradeValue: gradeValue, pointsForPercent: pointsForPercent, weightedAverage: weightedAverage,
     simpleAverage: simpleAverage, gradeNeeded: gradeNeeded, projectedGrade: projectedGrade,
     percentOf: percentOf, gpaCalc: gpaCalc, cumulativeGpa: cumulativeGpa, neededGpa: neededGpa, curveScore: curveScore, attendance: attendance,
     sgpaCalc: sgpaCalc, ibTotal: ibTotal, gradingScaleRows: gradingScaleRows,
@@ -352,7 +358,7 @@ if (typeof document !== 'undefined') {
         '<option value="weighted">Category weighting</option><option value="points">Total points</option></select></label></div>' : '') +
       (kind === 'homeGrade' ? '<div class="field-grid"><label class="field"><span>Grading mode</span><select id="home-mode">' +
         '<option value="weighted">Weighted categories (%)</option><option value="points">Total points</option><option value="letter">Letter grades with weights</option></select></label></div>' +
-        '<div class="field-grid">' + field('Target overall grade % (optional)','homeTarget',(cfg.homeDefaults||{}).target) + field('Remaining weight % (optional)','homeRemaining',(cfg.homeDefaults||{}).remaining) + field('What-if score on remaining work % (optional)','homeWhatIf',(cfg.homeDefaults||{}).whatIf) + '</div>' : '') +
+        '<div class="field-grid">' + field('Target overall grade % (optional)','homeTarget',(cfg.homeDefaults||{}).target) + field('Remaining weight % (optional)','homeRemaining',(cfg.homeDefaults||{}).remaining) + field('What-if score on remaining work % (optional)','homeWhatIf',(cfg.homeDefaults||{}).whatIf) + '</div>' + '<details class="scale-edit"><summary>Your school grade scale (optional)</summary><div class="field-grid">' + field('A starts at %','scaleA',90) + field('B starts at %','scaleB',80) + field('C starts at %','scaleC',70) + field('D starts at %','scaleD',60) + '</div><p class="note">Leave as 90/80/70/60 for the common scale, or enter your syllabus cut-offs. Mixed rows work too: type 92 in one row and B+ in another.</p></details>' : '') +
       (cfg.prev ? '<div class="field-grid">' + field('Previous GPA', 'prevGpa', cfg.prev[0]) + field('Previous credits', 'prevCredits', cfg.prev[1]) + '</div>' : '') +
       (cfg.planner ? '<div class="field-grid">' + field('Previous GPA (optional)', 'planPrevGpa', '') + field('Previous credits (optional)', 'planPrevCredits', '') + field('Target GPA (optional)', 'planTarget', '') + field('Credits next term', 'planNextCredits', 15) + '</div>' : '') +
       '<div class="table-wrap"><table class="calc-table"><thead><tr>' + head.map(function (h) { return '<th>' + h + '</th>'; }).join('') +
@@ -412,7 +418,7 @@ if (typeof document !== 'undefined') {
         var hrows = $$('tr', tbody).map(function (tr) { return { name: $('.r-name', tr).value, grade: $('.r-a', tr).value, weight: num($('.r-b', tr).value) }; });
         var hr = homeGradeCalc(hrows, mode, num($('#homeTarget', root).value), num($('#homeRemaining', root).value), num($('#homeWhatIf', root).value));
         if (!hr) return resultBox(out, 'Enter grades and weights', []);
-        var hl = ['Letter grade: <strong>' + hr.letter + '</strong>'];
+        var floors=[$('#scaleA',root),$('#scaleB',root),$('#scaleC',root),$('#scaleD',root)].map(function(e){return e?num(e.value):NaN;}); var customScale=floors.every(isFinite)&&floors[0]>floors[1]&&floors[1]>floors[2]&&floors[2]>floors[3]; var shownLetter=customScale?letterForFloors(hr.average,floors):hr.letter; var hl = ['Letter grade: <strong>' + shownLetter + '</strong>' + (customScale?' on your scale ('+floors.join('/')+')':'')];
         if (mode === 'points') hl.push(fmt(hr.earned,1) + ' of ' + fmt(hr.possible,1) + ' points');
         else {
           hl.push('Total weight entered: ' + fmt(hr.totalWeight,1) + '%');
@@ -420,7 +426,7 @@ if (typeof document !== 'undefined') {
           if (Math.abs(hr.totalWeight-100)>0.01) hl.push('Weights do not add to 100% yet, so this is your grade on entered work; remaining weight: ' + fmt(hr.remainingWeight,1) + '%');
           if (hr.needed != null) hl.push(hr.needed>100 ? 'Target needs ' + fmt(hr.needed,1) + '% on remaining work, above 100%, not reachable without extra credit.' : hr.needed<=0 ? 'Target already secured even with 0% on remaining work.' : 'Average needed on remaining work for your target: <strong>' + fmt(hr.needed,1) + '%</strong>');
           if (hr.projected != null) hl.push('What-if projected final grade: <strong>' + fmt(hr.projected,1) + '% (' + letterFor(hr.projected) + ')</strong>');
-          if (mode==='letter') hl.push('Letter grades use the midpoint of each band as an estimate.');
+          if (mode!=='points') hl.push('Letter entries use the midpoint of each band as an estimate; percents stay exact.');
         }
         return resultBox(out, fmt(hr.average,1) + '%', hl);
       }

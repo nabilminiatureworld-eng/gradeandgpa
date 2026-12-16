@@ -53,7 +53,7 @@
 - [College Grade Calculator](https://gpaandgrade.com/college-grade-calculator/): Free college grade calculator: enter midterm, final, projects and homework with syllabus weights. 82, 88, 91 and 94 at 25/35/25/15% = 88.15%, a B+.
 - [ACT Score Calculator](https://gpaandgrade.com/act-score-calculator/): ACT score calculator: enter English, Math and Reading section scores (1-36) to get your composite score, with optional Science shown separately.
 - [Win Percentage Calculator](https://gpaandgrade.com/win-percentage-calculator/): Win percentage calculator: enter wins, losses and ties to get your win percentage and .682-style decimal, with NFL, MLB and soccer tie rules explained.
-- [Final Exam Calculator](https://gpaandgrade.com/final-exam-calculator/): Enter your current grade, final exam weight and desired grade to see the exact score you need on your final — plus pass, A/B/C and what-if scenarios.
+- [Final Exam Calculator](https://gpaandgrade.com/final-exam-calculator/): Work out the exam score itself: enter current grade, final weight and desired grade for the exact final exam score needed, pass line and what-if scores.
 - [Letter Grade Scale](https://gpaandgrade.com/letter-grade-scale/): Letter grade scale chart: A 90–100%, B 80–89%, C 70–79%, D 60–69%, F below 60, plus plus/minus bands, GPA points and NCES vs College Board tables.
 - [Grade Weight Calculator](https://gpaandgrade.com/grade-weight-calculator/): Grade weight calculator: see how much an assignment moves your grade, the weight or score you need for a target, and one item's share of a category.
 - [Final Exam Grade Calculator](https://gpaandgrade.com/final-exam-grade-calculator/): Final exam grade calculator: turn final exam points into a percentage and letter grade, see points needed for an A or to pass, and the grade you need.
@@ -82,7 +82,7 @@
 - [Percentage & Math Calculators](https://gpaandgrade.com/percentage-math-calculators/): Percentages, marks, averages and the maths students and teachers use every week.
 - [Teacher & Classroom](https://gpaandgrade.com/teacher-classroom-calculators/): Gradebooks, homework, quizzes, attendance and portal grade checks for teachers and students.
 - [School, Age & Sport](https://gpaandgrade.com/school-age-sport-calculators/): Age by grade, bowling scoring and grade adjusted pace.
-- [About GPAandGrade](https://gpaandgrade.com/about/): Free grade and GPA calculators for US students, teachers and parents, with formulas and worked examples on every page.
+- [About GPA & Grade](https://gpaandgrade.com/about/): Free grade and GPA calculators for US students, teachers and parents, with formulas and worked examples on every page.
 - [Sources and data](https://gpaandgrade.com/sources/): Official sources behind GPAandGrade scales and data, with check dates.
 - [Affiliate disclosure](https://gpaandgrade.com/affiliate-disclosure/): How GPAandGrade makes money: ads, affiliate links, paid kits and sponsorship, always labelled.
 - [Contact](https://gpaandgrade.com/contact/): Contact GPAandGrade about corrections, sponsorship and service leads.

@@ -1600,3 +1600,10 @@ header.site #searchBtn{padding:7px 15px;min-height:38px;font-size:13.5px}
    no 72ch paragraph cap; wraps gracefully only on small screens */
 .footer-bottom p{max-width:none;margin:0;font-size:13px;line-height:1.5}
 @media(min-width:900px){.footer-bottom p{white-space:nowrap;font-size:clamp(11.5px,1.02vw,13.5px)}}
+/* Claude audit: tool-first mobile, editable scale */
+.scale-edit{margin:.6rem 0}.scale-edit summary{cursor:pointer;font-weight:700}
+@media (max-width:700px){
+  .landing-panel,.landing-scale,.float-sticker{display:none!important}
+  .hero-visual .report-card{transform:none}
+  section.hero,section.page-hero{padding-bottom:2.2rem}
+}
