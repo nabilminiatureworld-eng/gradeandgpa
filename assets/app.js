@@ -363,7 +363,7 @@ if (typeof document !== 'undefined') {
       (cfg.planner ? '<div class="field-grid">' + field('Previous GPA (optional)', 'planPrevGpa', '') + field('Previous credits (optional)', 'planPrevCredits', '') + field('Target GPA (optional)', 'planTarget', '') + field('Credits next term', 'planNextCredits', 15) + '</div>' : '') +
       '<div class="table-wrap"><table class="calc-table"><thead><tr>' + head.map(function (h) { return '<th>' + h + '</th>'; }).join('') +
       '<th><span class="sr-only">Remove</span></th></tr></thead><tbody></tbody></table></div>' +
-      '<div class="tool-actions"><button type="button" class="btn btn-ghost add-row">Add category</button><button type="button" class="btn btn-ghost reset-rows">Reset</button></div>' +
+      '<div class="tool-actions"><button type="button" class="btn btn-ghost add-row">' + (kind === 'gpa' || kind === 'gpaPercent' ? 'Add course' : kind === 'sgpa' ? 'Add subject' : 'Add category') + '</button><button type="button" class="btn btn-ghost reset-rows">Reset</button></div>' +
       '<div class="result" aria-live="polite"></div>';
     var tbody = $('tbody', root), out = $('.result', root);
 
@@ -878,15 +878,27 @@ if (typeof document !== 'undefined') {
                fmt(Math.abs(g-sorted[0][1]),2)+' from the '+sorted[0][0]+' band value ('+sorted[0][1]+').']);
       },
       teacherGrade: function () {
-        if(s('mode')==='stack'){var pct=percentOf(v('totalQuestions')-v('wrong'),v('totalQuestions'));
-          if(pct==null)return resultBox(out,'Enter total questions and number wrong',[]);
-          return resultBox(out,fmt(pct,1)+'% ('+letterFor(pct)+')',[fmt(v('wrong'),1)+' wrong of '+fmt(v('totalQuestions'),0)]);}
-        var rows=[{grade:v('homeworkScore'),weight:v('homeworkWeight')},{grade:v('quizzesScore'),weight:v('quizzesWeight')},{grade:v('testsScore'),weight:v('testsWeight')}];
+        if(s('mode')==='stack'){var total=v('totalQuestions'),wrong=v('wrong');
+          var pct=percentOf(total-wrong,total);
+          if(pct==null||wrong<0||wrong>total)return resultBox(out,'Enter total questions and number wrong',[]);
+          var each=100/total;
+          return resultBox(out,fmt(pct,1)+'% ('+letterFor(pct)+')',[
+            fmt(total-wrong,1)+' correct of '+fmt(total,0)+' · '+fmt(wrong,1)+' wrong',
+            'Each question worth <strong>'+fmt(each,2)+' points</strong>',
+            'One more wrong: <strong>'+fmt(Math.max(0,pct-each),1)+'%</strong> · one fewer wrong: <strong>'+fmt(Math.min(100,pct+each),1)+'%</strong>',
+            'Reset only the wrong count for the next paper.']);}
+        var cats=[['Homework',v('homeworkScore'),v('homeworkWeight')],['Quizzes',v('quizzesScore'),v('quizzesWeight')],['Tests',v('testsScore'),v('testsWeight')]];
+        var rows=cats.map(function(c){return {grade:c[1],weight:c[2]};});
         var r=weightedAverage(rows); if(!r)return resultBox(out,'Enter category averages and weights',[]);
-        var lines=['Letter grade: <strong>'+letterFor(r.average)+'</strong>','Total weight entered: '+fmt(r.totalWeight,1)+'%'];
-        if(isFinite(v('remainingWeight'))&&v('remainingWeight')>0&&isFinite(v('target')))
-          lines.push('Average needed on remaining work for '+fmt(v('target'),1)+'%: <strong>'+fmt((v('target')-r.average*r.totalWeight/100)/(v('remainingWeight')/100),1)+'%</strong>');
-        resultBox(out,fmt(r.average,1)+'%',lines);
+        var banked=r.average*r.totalWeight/100;
+        var lines=['Letter grade: <strong>'+letterFor(r.average)+'</strong> · based on <strong>'+fmt(r.totalWeight,1)+'%</strong> of the grade',
+          'Working: '+cats.filter(function(c){return isFinite(c[1])&&isFinite(c[2])&&c[2]>0;}).map(function(c){return c[0]+' '+fmt(c[1],1)+' x '+fmt(c[2],0)+'% = '+fmt(c[1]*c[2]/100,1);}).join(' + ')+' = <strong>'+fmt(banked,1)+' points</strong>'];
+        if(isFinite(v('remainingWeight'))&&v('remainingWeight')>0&&isFinite(v('target'))){
+          var need=(v('target')*(r.totalWeight+v('remainingWeight'))-r.average*r.totalWeight)/v('remainingWeight');
+          var verdict=need<=0?'Secured: already certain even with 0 on the rest.':(need>100?'Out of Reach: needs over 100% on what is left. Aim for the next letter down.':'Reachable with steady work.');
+          lines.push('Average needed on remaining '+fmt(v('remainingWeight'),0)+'% for '+fmt(v('target'),1)+'%: <strong>'+fmt(need,2)+'%</strong>');
+          lines.push(verdict);}
+        resultBox(out,fmt(r.average,1)+'% ('+letterFor(r.average)+')',lines);
       },
       gradebook: function () {
         var cats=[['Homework',v('homeworkEarned'),v('homeworkPossible'),v('homeworkWeight')],['Quizzes',v('quizzesEarned'),v('quizzesPossible'),v('quizzesWeight')],['Tests',v('testsEarned'),v('testsPossible'),v('testsWeight')]];

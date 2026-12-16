@@ -1980,3 +1980,9 @@ header.site #searchBtn{padding:7px 15px;min-height:38px;font-size:13.5px}
 .calc-layout-examgrade .side-links a strong{font-size:14px}
 .calc-layout-examgrade .side-links a span{font-size:12px}
 .calc-layout-examgrade ol.side-steps{display:none!important}
+
+/* GPA Calculator sample audit 16 Dec */
+.gpa-calculator-hero .final-report-wrap{padding-bottom:104px}
+.gpa-calculator-hero .final-hero-books{bottom:0}
+.gpa-calculator-hero .final-hero-bar .banked{width:91%}
+.gpa-calculator-hero .final-hero-bar .needed-fill{width:9%}
