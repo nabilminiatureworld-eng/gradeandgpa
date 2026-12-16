@@ -1061,3 +1061,20 @@ mark,.mark{background:transparent;color:inherit;padding:0;font-weight:700}
  .band.page-hero{min-height:0}
 }
 @media(max-width:759px){.hero-visual{max-width:292px}}
+
+/* Floating grade/GPA sticker chips on purple hero (16 Dec, nabil) */
+.hero-floats{position:absolute;inset:0;pointer-events:none;z-index:1}
+.float-chip{position:absolute;display:inline-flex;align-items:center;justify-content:center;
+ font-weight:800;border:2px solid #2a0a5e;box-shadow:4px 4px 0 rgba(8,0,36,.55)}
+.fc-a{left:45%;top:9%;width:52px;height:52px;border-radius:50%;background:#065f46;color:#fff;
+ font-size:24px;transform:rotate(-8deg)}
+.fc-b{right:3.5%;bottom:16%;width:48px;height:48px;border-radius:50%;background:#1d4ed8;color:#fff;
+ font-size:22px;transform:rotate(7deg)}
+.fc-c{left:2.5%;bottom:13%;width:46px;height:46px;border-radius:50%;background:#b45309;color:#fff;
+ font-size:21px;transform:rotate(-6deg)}
+.fc-gpa{right:36%;top:6.5%;border-radius:999px;background:#f6d77a;color:#2a0a5e;
+ font-size:16px;padding:9px 16px;transform:rotate(4deg)}
+.fc-pct{left:43%;bottom:8%;width:50px;height:50px;border-radius:16px;background:#ec4899;color:#fff;
+ font-size:26px;transform:rotate(9deg)}
+@media(max-width:1100px){.fc-a,.fc-pct{display:none}}
+@media(max-width:759px){.hero-floats{display:none}}
