@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 2869 >>
+<< /Length 2875 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -47,7 +47,7 @@ stream
 0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
 BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
-BT /F2 17 Tf 1 1 1 rg 44 748 Td (Final Exam Guide - Formula and Worked Example) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Final Exam Guide - Your Score Target on the Paper) Tj ET
 BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
 0.624 0.890 0.733 rg 44 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
@@ -65,10 +65,10 @@ BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
 BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
 BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Needed = [desired - current x [1 - final weight]] / final weight.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (Example: 88% now, final worth 25%, desired 90%: banked 88 x 0.75 = 66.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Needed: [90 - 66] / 0.25 = 96% on the final. Check: 66 + 24 = 90.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Floor [score 0] 66% - ceiling [score 100] 91% for the preset.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (To keep your current grade, score that same grade on the final.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (Example: 80% now, final worth 40%, desired 86%: banked 80 x 0.60 = 48.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Needed: [86 - 48] / 0.40 = 95% on the exam. Check: 48 + 38 = 86.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Miss budget: 95% on a 200-point final = 190 points, miss at most 10.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (Aim above the minimum: practise for 97-98% if you need 95%.) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
@@ -79,7 +79,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 2959 >>
+<< /Length 2971 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -117,7 +117,7 @@ stream
 0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
 BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
-BT /F2 17 Tf 1 1 1 rg 44 748 Td (Pass, Letters, Scenarios and Mistakes) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 748 Td (Exam Weight, Scenarios and Exam Day) Tj ET
 BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
 0.624 0.890 0.733 rg 44 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
@@ -134,12 +134,12 @@ BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
 0.949 0.643 0.620 rg 468 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
 BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (At 65% with a 25% final: 45% passes at 60, 85% reaches 70.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (Needed over 100 = out of reach; needed at or below 0 = secured.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Every 10 points on a 25% final moves the course grade 2.5 points.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Enter the grade before the final - never with the final as a zero.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (Read the final weight from the syllabus; never guess it.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (Checked 12 Dec 2026. Syllabus cutoffs and pass mark decide.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Every 10 points on a 40% final moves the course grade 4 points.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (From 80%: score 70 finishes 76%, score 90 finishes 84%, 100 reaches 88%.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Needed over 100 = out of reach unless extra credit is announced.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Real target = higher of needed score and any must-pass minimum.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (Check needed score, miss budget and must-pass line on exam day.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (Checked 16 Dec 2026. Syllabus weight and cutoffs decide.) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
@@ -162,13 +162,13 @@ xref
 0000000058 00000 n 
 0000000121 00000 n 
 0000000267 00000 n 
-0000003188 00000 n 
-0000003334 00000 n 
-0000006345 00000 n 
-0000006415 00000 n 
-0000006490 00000 n 
+0000003194 00000 n 
+0000003340 00000 n 
+0000006363 00000 n 
+0000006433 00000 n 
+0000006508 00000 n 
 trailer
 << /Size 10 /Root 1 0 R >>
 startxref
-6558
+6576
 %%EOF

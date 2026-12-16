@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 4100 >>
+<< /Length 4030 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -64,25 +64,23 @@ BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
 0.949 0.643 0.620 rg 468 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
 BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Class: ______________________  Final date: __________) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Current grade: _______%   Final weight: _______%) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Target grade: _______%   Passing grade: _______%) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (Needed on final = [target - current x [1 - weight]] / weight) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (Banked points = current x [1 - weight] = _______) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (Floor [0 on final]: _______%   Ceiling [100]: _______%) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (Pass-line score: _______%   Keep-my-grade score: _______%) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (Every letter:  A- _____  B+ _____  B _____  B- _____) Tj ET
-0.965 0.843 0.478 rg 44 325 26 4 re f
-BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 330 Td (               C+ _____  C _____   C- _____  D _____) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (What-if:  0 -> ____%   50 -> ____%   70 -> ____%) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (          80 -> ____%  90 -> ____%  100 -> ____%) Tj ET
-0.965 0.843 0.478 rg 44 215 26 4 re f
-BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 220 Td (Syllabus rules checklist:) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td ([ ] Must-pass minimum on final: _______%) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 176 Td ([ ] Final counts as a test / replaces lowest test) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td ([ ] Dropped score / rounding / curve policy checked) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 132 Td ([ ] Other work still due: ______________________) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 88 Td (Revision priority rank among my finals: _______) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Course outcome planner: every letter, pass line, all classes.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Worked example: current 88%, final worth 25%, target 90%.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Banked 66 points. Needed on final: [90 - 66] / 0.25 = 96%.) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (Every letter: A- 96  B+ 84  B 68  B- 56  C 16  Pass secured.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (Floor 66% [score 0] - ceiling 91% [score 100].) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (Class: ______________________  Final date: __________) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (Current grade: _______%   Final weight: _______%) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (Target grade: _______%   Passing grade: _______%) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (Needed on final = [target - current x [1 - weight]] / weight) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (Banked points = current x [1 - weight] = _______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (Floor [0 on final]: _______%   Ceiling [100]: _______%) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (Pass-line score: _______%   Keep-my-grade score: _______%) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (Every letter:  A- _____  B+ _____  B _____  B- _____) Tj ET
+0.965 0.843 0.478 rg 44 171 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 176 Td (               C+ _____  C _____   C- _____  D _____) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 132 Td (What-if:  0 -> ____%   50 -> ____%   70 -> ____%) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 110 Td (          80 -> ____%  90 -> ____%  100 -> ____%) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
@@ -93,7 +91,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 1548 >>
+<< /Length 2176 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -132,7 +130,14 @@ stream
 BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 748 Td (GPAandGrade.com - Final Grade Planner [continued]) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 660 Td (Calculator: https://gpaandgrade.com/final-grade-calculator/) Tj ET
+0.965 0.843 0.478 rg 44 655 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 660 Td (Syllabus rules checklist:) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 638 Td ([ ] Must-pass minimum on final: _______%) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 616 Td ([ ] Final counts as a test / replaces lowest test) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td ([ ] Dropped score / rounding / curve policy checked) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td ([ ] Other work still due: ______________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Revision priority rank among my finals: _______) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Calculator: https://gpaandgrade.com/final-grade-calculator/) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
@@ -155,13 +160,13 @@ xref
 0000000058 00000 n 
 0000000121 00000 n 
 0000000267 00000 n 
-0000004419 00000 n 
-0000004565 00000 n 
-0000006165 00000 n 
-0000006235 00000 n 
-0000006310 00000 n 
+0000004349 00000 n 
+0000004495 00000 n 
+0000006723 00000 n 
+0000006793 00000 n 
+0000006868 00000 n 
 trailer
 << /Size 10 /Root 1 0 R >>
 startxref
-6378
+6936
 %%EOF
