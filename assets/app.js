@@ -1193,6 +1193,7 @@ if (typeof document !== 'undefined') {
   var track = root.querySelector('.carousel-track');
   var slides = root.querySelectorAll('.carousel-slide');
   var dots = root.querySelectorAll('.carousel-dot');
+  var copySlides = document.querySelectorAll('.carousel-copy-slide');
   var index = 0, timer = null;
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function show(i) {
@@ -1201,6 +1202,7 @@ if (typeof document !== 'undefined') {
     slides.forEach(function (s, j) {
       if (j === index) s.removeAttribute('aria-hidden'); else s.setAttribute('aria-hidden', 'true');
     });
+    copySlides.forEach(function (c, j) { c.hidden = j !== index; });
     dots.forEach(function (d, j) {
       d.classList.toggle('active', j === index);
       if (j === index) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
