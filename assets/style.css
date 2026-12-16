@@ -2005,3 +2005,6 @@ header.site #searchBtn{padding:7px 15px;min-height:38px;font-size:13.5px}
 .calc-layout-apscore .side-links a strong{font-size:14px}
 .calc-layout-apscore .side-links a span{font-size:12px}
 @media(max-width:640px){.calc-layout-apscore .field-grid{grid-template-columns:1fr}.calc-layout-apscore .side-links{grid-template-columns:1fr}}
+/* age-grade cap */ .what-grade-is-a-10-year-old-in-hero .hero-cap{top:-38px;left:-22px;z-index:5}
+.calc-layout-apscore ol.side-steps{display:none!important}
+.calc-layout-apscore .calc-side h3:first-of-type{display:none}
