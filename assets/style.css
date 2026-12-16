@@ -1610,3 +1610,72 @@ header.site #searchBtn{padding:7px 15px;min-height:38px;font-size:13.5px}
 
 /* Final Grade approval pass: breadcrumb wraps on mobile, no scrollbar */
 @media (max-width:640px){.crumbs{white-space:normal;overflow-x:visible;line-height:1.5}}
+
+/* Final Grade homepage-level hero (16 Dec, nabil: hero kidhar hai) */
+.page-hero.final-hero{text-align:left}
+.page-hero.final-hero h1{font-size:clamp(40px,5.6vw,64px);line-height:1.02;margin:4px 0 2px;max-width:none}
+.final-hero .hero-sub{color:#e9e2ff}
+.final-hero .hero-lede{color:#e9e2ff;max-width:56ch}
+.final-hero .byline{color:#cbbcff}
+.final-hero .hero-cta{margin:16px 0 2px}
+.final-hero-visual{min-width:0}
+.final-report-wrap{position:relative;width:100%;max-width:430px;padding:34px 10px 64px}
+.final-target-card{background:linear-gradient(180deg,#f8dc8f,#f6d77a);border:1px solid #e3b94e;
+ border-radius:22px;padding:20px 22px;margin:0;transform:rotate(-2deg);
+ box-shadow:0 34px 70px rgba(8,0,36,.55);color:#2a0a5e}
+.final-target-card .rc-head{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+.final-target-card .rc-head strong{display:block;font-size:23px;line-height:1.15}
+.final-target-card .rc-head span{color:#4a3a10;font-size:13.5px}
+.final-target-card .rc-final{background:#3b1478;color:#f3efff;border-radius:14px;
+ padding:8px 14px;min-width:112px;text-align:center}
+.final-target-card .rc-final span{display:block;color:#d8ccff;font-size:12px;font-weight:700}
+.final-target-card .rc-final strong{display:block;color:#f6d77a;font-size:32px;line-height:1.05}
+.final-target-card .rc-final em{background:#f6d77a;color:#2a0a5e;border-radius:999px;
+ padding:1px 9px;font-style:normal;font-weight:800;font-size:12.5px}
+.final-hero-rows{list-style:none;margin:16px 0 0;padding:0}
+.final-hero-rows li{display:flex;justify-content:space-between;align-items:center;gap:16px;
+ padding:9px 2px;border-bottom:1px solid rgba(90,60,0,.25);font-size:16px}
+.final-hero-rows li span{color:#4a3a10;font-weight:600}
+.final-hero-rows li b{font-size:19px}
+.final-hero-rows li b em{font-style:normal;background:#3b1478;color:#f6d77a;
+ border-radius:999px;padding:1px 8px;font-size:12.5px;vertical-align:2px}
+.final-hero-rows li.needed{border-bottom:none}
+.final-hero-rows li.needed b{color:#3b1478;font-size:24px}
+.final-hero-bar{display:flex;height:16px;border-radius:999px;overflow:hidden;
+ border:2px solid #2a0a5e;margin-top:8px;background:#fff7dd}
+.final-hero-bar .banked{width:73.3%;background:#6d28d9}
+.final-hero-bar .needed-fill{width:26.7%;background:#ec4899}
+.final-hero-bar-note{margin:7px 0 0;font-size:13.5px;font-weight:700;color:#4a3a10;text-align:center}
+.final-target-card .rc-track{background:#3b1478;color:#f3efff;border-radius:14px;
+ padding:11px 14px;margin-top:14px}
+.final-target-card .rc-track strong{display:block;font-size:16px}
+.final-target-card .rc-track span{color:#d8ccff;font-size:13.5px}
+.final-hero .hero-cap{position:absolute;width:110px;top:0;left:-4px;z-index:3}
+.final-hero-books{left:-6px;bottom:0;width:190px}
+.final-hero .hero-sticky{background:#f6d77a;color:#2a0a5e;right:0;bottom:8px}
+.final-hero-answer{max-width:980px;margin:26px auto 0;text-align:left}
+.final-hero-answer .da-question{color:#fff}
+.final-hero-answer .direct-answer{margin-left:auto;margin-right:auto}
+@media(max-width:979px){
+ .final-report-wrap{max-width:400px;margin:0 auto}
+ .page-hero.final-hero h1{font-size:clamp(34px,9vw,44px)}
+}
+@media(max-width:759px){
+ .final-report-wrap{max-width:340px;padding:30px 4px 52px}
+ .final-target-card{padding:16px}
+ .final-target-card .rc-head strong{font-size:19px}
+ .final-target-card .rc-final{min-width:96px;padding:6px 10px}
+ .final-target-card .rc-final strong{font-size:26px}
+ .final-hero-rows li{font-size:14.5px;padding:7px 2px}
+ .final-hero-books{width:140px}
+ .final-hero .hero-sticky{display:none}
+ .final-hero .hero-cap{width:84px}
+ .final-hero-answer{margin-top:18px}
+}
+@media print{.final-hero-books,.final-hero .hero-sticky,.final-hero .hero-cap{display:none}}
+.band.page-hero.final-hero{flex-direction:column;align-items:stretch;justify-content:center}
+.final-hero-layout{width:100%}
+.final-hero-rows li{background:none!important;box-shadow:none!important;border-radius:0!important}
+.final-hero-rows li::before{content:none!important;display:none!important}
+.band ul.final-hero-rows{display:block;margin:16px 0 0;padding:0}
+.band ul.final-hero-rows>li{padding:9px 2px!important;line-height:1.35}
