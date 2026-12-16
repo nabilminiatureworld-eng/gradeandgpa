@@ -488,15 +488,15 @@ if (typeof document !== 'undefined') {
         var c = cumulativeGpa(num($('#prevGpa', root).value), num($('#prevCredits', root).value), courses());
         if (!c) return resultBox(out, 'Enter your previous GPA and credits', []);
         var cl = ['Total credits: ' + fmt(c.credits, 1)];
-        if (c.termGpa != null) cl.push('GPA for the new courses: ' + fmt(c.termGpa));
-        return resultBox(out, fmt(c.gpa) + ' GPA', cl);
+        if (c.termGpa != null) cl.push('GPA for the new courses: ' + c.termGpa.toFixed(2));
+        return resultBox(out, c.gpa.toFixed(2) + ' GPA', cl);
       }
       var courseList = courses();
       var g = gpaCalc(courseList);
       if (!g) return resultBox(out, 'Add at least one graded course', ['Pass/fail (P) and withdrawn (W) courses are excluded from GPA.']);
       var gl = cfg.noCredits ? ['Every class counts equally (' + fmt(g.credits, 0) + ' classes)'] : ['Total credits: ' + fmt(g.credits, 1)];
       if (cfg.planner) {
-        gl = ['Weighted GPA: <strong>' + fmt(g.gpa) + '</strong> · Unweighted GPA: <strong>' + fmt(g.unweighted) + '</strong>',
+        gl = ['Weighted GPA: <strong>' + g.gpa.toFixed(2) + '</strong> · Unweighted GPA: <strong>' + g.unweighted.toFixed(2) + '</strong>',
               'Total credits: ' + fmt(g.credits, 1) + ' · Quality points: ' + fmt(g.qualityPoints, 1) + ' weighted, ' + fmt(g.unweightedQualityPoints, 1) + ' unweighted',
               'Standing: ' + gpaBand(g.unweighted) + ' (unweighted)'];
         courseList.forEach(function (c) {
@@ -524,8 +524,8 @@ if (typeof document !== 'undefined') {
               (needDouble != null ? '; over ' + fmt(nc * 2, 0) + ' credits it needs ' + fmt(needDouble) + '.' : '.'));
           } else gl.push('Average needed over the next ' + fmt(nc, 0) + ' credits for your target: <strong>' + fmt(Math.max(need, 0)) + '</strong>');
         }
-      } else if (Math.abs(g.gpa - g.unweighted) > 0.001) gl.push('Unweighted GPA: ' + fmt(g.unweighted));
-      return resultBox(out, fmt(g.gpa) + ' GPA', gl);
+      } else if (Math.abs(g.gpa - g.unweighted) > 0.001) gl.push('Unweighted GPA: ' + g.unweighted.toFixed(2));
+      return resultBox(out, g.gpa.toFixed(2) + ' GPA', gl);
     }
     $('.add-row', root).addEventListener('click', function () { addRow(); calc(); });
     $('.reset-rows', root).addEventListener('click', function () { tbody.innerHTML = ''; addRow(); calc(); var ex = document.querySelector('.example-pill'); if (ex) ex.remove(); });

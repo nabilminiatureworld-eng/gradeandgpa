@@ -2076,3 +2076,7 @@ figure.chart svg{min-height:150px}
 
 /* Grade C rollout: dark label on light chart segments */
 .band-yellow figure.chart svg text.band-dark,.band-purple figure.chart svg text.band-dark{fill:#2a0a5e;font-weight:700}
+
+/* GPA batch1: calculator rows fit mobile, no sideways cut-off */
+.calc-card .table-wrap table{min-width:0}
+@media(max-width:759px){.calc-table th{white-space:normal;font-size:12.5px;line-height:1.25}.calc-table th,.calc-table td{padding:5px 3px}.row-remove{min-width:34px}}
