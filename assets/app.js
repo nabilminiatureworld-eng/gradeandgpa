@@ -645,6 +645,7 @@ if (typeof document !== 'undefined') {
           '<div style="background:#0E6655;height:100%;border-radius:8px;width:' + barW + '%"></div></div>' +
           '<p class="note">Needed score on a 0–120% bar. Past 100% means extra credit or a lower target.</p>' +
           '<h3>What every letter grade takes</h3><div class="table-wrap"><table class="calc-table chart"><thead><tr><th>Letter</th><th>Score needed on final</th></tr></thead><tbody>' + letterRows + '</tbody></table></div>' +
+          '<p class="note"><strong>Out of reach</strong> means even 100% on the final cannot reach that letter. Aim for the next letter down instead.</p>' +
           '<h3>What-if scenarios</h3><div class="table-wrap"><table class="calc-table chart"><thead><tr><th>Final score</th><th>Course grade</th><th>Letter</th></tr></thead><tbody>' + scenRows + '</tbody></table></div>';
       },
       whatif: function () {

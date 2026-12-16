@@ -1731,3 +1731,34 @@ header.site #searchBtn{padding:7px 15px;min-height:38px;font-size:13.5px}
  font-weight:800;letter-spacing:-.01em;font-size:34px}
 .calc-layout-final .side-result-detail{display:-webkit-box;-webkit-line-clamp:3;
  -webkit-box-orient:vertical;overflow:hidden}
+
+/* ===== Feedback box balance + chunky page action buttons (16 Dec) ===== */
+.feedback-box{gap:18px 36px;padding:26px 28px;align-items:start}
+.feedback-text{align-self:center}
+.feedback-form{gap:12px}
+.feedback-form textarea{width:100%;box-sizing:border-box;min-height:96px;padding:14px 16px;
+ background:#f8dc8f;color:#2a0a5e;border:2px solid #2a0a5e;font-size:16px;line-height:1.45}
+.feedback-form textarea::placeholder{color:#6b5510}
+.feedback-form .btn{justify-self:start;min-height:52px;padding:12px 30px;font-weight:800;
+ font-size:16px;background:linear-gradient(180deg,#f8dc8f,#f6d77a);color:#2a0a5e}
+.feedback-note{margin:0}
+@media(min-width:980px){.feedback-box{grid-template-columns:1fr 1.15fr}}
+@media(max-width:759px){.feedback-box{padding:22px 20px}.feedback-form .btn{width:100%}}
+/* Print / Free PDF / Share / Read aloud: chunky brand buttons, equal height */
+.tool-actions:has(> a[download]){display:flex;flex-wrap:wrap;gap:14px;margin:24px 0;align-items:stretch}
+.tool-actions:has(> a[download])>.btn{flex:1 1 150px;min-height:56px;padding:13px 22px;
+ display:inline-flex;align-items:center;justify-content:center;text-align:center;
+ background:linear-gradient(180deg,#f8dc8f,#f6d77a)!important;color:#2a0a5e!important;
+ border:2px solid #2a0a5e!important;border-radius:999px;font-weight:800;font-size:16px;
+ line-height:1.25;box-shadow:5px 5px 0 rgba(42,10,94,.85);text-decoration:none;
+ transition:transform .15s ease,box-shadow .15s ease}
+.tool-actions:has(> a[download])>a[download]{flex-grow:2.2}
+.tool-actions:has(> a[download])>.btn:hover{transform:translate(-2px,-2px);
+ box-shadow:7px 7px 0 rgba(42,10,94,.85);background:linear-gradient(180deg,#fbe49a,#f8dc8f)!important}
+.tool-actions:has(> a[download])>.btn:focus-visible{outline:3px solid #2a0a5e;outline-offset:3px}
+@media(max-width:759px){
+ .tool-actions:has(> a[download]){display:grid;grid-template-columns:1fr 1fr;gap:12px}
+ .tool-actions:has(> a[download])>a[download]{grid-column:1/-1;order:-1}
+ .tool-actions:has(> a[download])>.btn{min-height:54px;padding:12px 14px;font-size:15.5px}
+}
+@media(max-width:759px){.tool-actions:has(> a[download])>.btn:last-child{grid-column:1/-1}}
