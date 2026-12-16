@@ -854,7 +854,13 @@ if (typeof document !== 'undefined') {
       finalExamGrade: function () {
         var pct=percentOf(v('earned')+(isFinite(v('curvePoints'))?v('curvePoints'):0),v('possible'));
         if(pct==null)return resultBox(out,'Enter points earned and points possible',[]);
-        var lines=['Letter: <strong>'+letterFor(pct)+'</strong> plus/minus · '+(pct>=90?'A':pct>=80?'B':pct>=70?'C':pct>=60?'D':'F')+' plain'];
+        var used=v('earned')+(isFinite(v('curvePoints'))?v('curvePoints'):0), poss=v('possible');
+        var needA=Math.ceil(0.93*poss), needAm=Math.ceil(0.90*poss), need60=Math.ceil(0.60*poss);
+        var lines=['Letter: <strong>'+letterFor(pct)+'</strong> plus/minus · '+(pct>=90?'A':pct>=80?'B':pct>=70?'C':pct>=60?'D':'F')+' plain',
+          'Points needed: A <strong>'+needA+'</strong> · A- <strong>'+needAm+'</strong> · 60% <strong>'+need60+'</strong> of '+fmt(poss,0)+' points',
+          'Miss budget for A-: <strong>'+fmt(Math.max(0,poss-needAm),0)+' points</strong>'+(used<needA?(' · '+fmt(needA-used,1)+' point'+(needA-used===1?'':'s')+' below an A'):' · A reached'),
+          'Every letter: B+ <strong>'+Math.ceil(0.87*poss)+'</strong> · B <strong>'+Math.ceil(0.83*poss)+'</strong> · B- <strong>'+Math.ceil(0.80*poss)+'</strong> · C <strong>'+Math.ceil(0.73*poss)+'</strong> points',
+          'Must-pass check: 60% needs <strong>'+need60+' points</strong> - you are '+(used>=need60?'<strong>above</strong> that line':'<strong>below</strong> that line')];
         if(isFinite(v('current'))&&isFinite(v('weight'))&&v('weight')>0){var cg=v('current')*(1-v('weight')/100)+pct*v('weight')/100;
           lines.push('Course grade with this final: <strong>'+fmt(cg,1)+'% ('+letterFor(cg)+')</strong>');
           if(isFinite(v('target')))lines.push('To finish at '+fmt(v('target'),1)+'%, the final needed '+fmt((v('target')-v('current')*(1-v('weight')/100))/(v('weight')/100),1)+'%.');}

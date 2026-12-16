@@ -1966,3 +1966,17 @@ header.site #searchBtn{padding:7px 15px;min-height:38px;font-size:13.5px}
 .calc-layout-exam .field-grid{grid-template-columns:repeat(2,1fr)}
 .calc-layout-exam .result-box p{max-width:none}
 @media(max-width:640px){.calc-layout-exam .field-grid{grid-template-columns:1fr}}
+
+/* Final Exam Grade audit 16 Dec */
+.final-exam-grade-calculator-hero .final-hero-bar .banked{width:92.5%}
+.final-exam-grade-calculator-hero .final-report-wrap{padding-bottom:104px}
+.final-exam-grade-calculator-hero .final-hero-books{bottom:0}
+.calc-layout-examgrade .calc-side{gap:10px}
+.calc-layout-examgrade .side-steps{gap:8px}
+.calc-layout-examgrade .side-links{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.calc-layout-examgrade .side-links a{padding:10px 12px}
+@media(max-width:640px){.calc-layout-examgrade .side-links{grid-template-columns:1fr}}
+.calc-layout-examgrade .side-steps,.calc-layout-examgrade .calc-side h3:nth-of-type(2){display:none}
+.calc-layout-examgrade .side-links a strong{font-size:14px}
+.calc-layout-examgrade .side-links a span{font-size:12px}
+.calc-layout-examgrade ol.side-steps{display:none!important}
