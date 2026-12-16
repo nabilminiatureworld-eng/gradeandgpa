@@ -1883,3 +1883,25 @@ header.site #searchBtn{padding:7px 15px;min-height:38px;font-size:13.5px}
  background:linear-gradient(170deg,#4c1d95,#3b1478)!important;box-shadow:7px 7px 0 rgba(90,60,0,.55)}
 .band-purple .tool-actions:has(> a[download])>.btn{
  background:linear-gradient(180deg,#f8dc8f,#f6d77a)!important;color:#2a0a5e!important}
+
+/* ===== Final Grade hero wave fix (16 Dec, nabil screenshot): the
+   74svh min-height + flex column shrank the hero children, so the
+   gold wave sat mid-hero cutting the tagline, stickers, card and
+   books. Hero now grows with its content; wave stays below all of
+   it with clear padding. ===== */
+.band.page-hero.final-hero{min-height:0!important;height:auto;
+ justify-content:flex-start;padding-bottom:118px!important}
+.final-hero-layout,.final-hero-answer{flex:0 0 auto;width:100%}
+.final-hero .hero-tagline,.final-hero .hero-stickers{position:relative;z-index:2}
+.final-report-wrap{box-sizing:border-box;padding:38px 14px 80px}
+.final-hero-books{bottom:2px}
+.final-hero .hero-sticky{bottom:16px;right:2px}
+@media(max-width:759px){
+ .band.page-hero.final-hero{padding-bottom:96px!important}
+ .final-report-wrap{padding:34px 8px 66px}
+}
+.final-hero .final-hero-books{width:190px;left:-6px;bottom:2px;margin-top:0}
+@media(max-width:759px){
+ .final-hero .final-hero-books{width:140px;left:0;bottom:2px}
+ .final-report-wrap{padding-bottom:78px}
+}
