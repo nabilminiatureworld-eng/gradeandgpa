@@ -1385,3 +1385,66 @@ figure.chart svg{max-width:100%}
  .tool-grid,.cluster-grid,.featured-grid,.related,.stat-grid{
   grid-template-columns:1fr}
 }
+
+/* ===== Infographic two-column splits + TOC-safe gutter (16 Dec,
+   nabil): text BESIDE every infographic, alternating sides, no empty
+   side; TOC tab never covers text at any width. ===== */
+.chart-split{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+ gap:38px;align-items:center;margin:30px 0;clear:both}
+.chart-split.reverse figure.chart{order:-1}
+.chart-split figure.chart{float:none!important;clear:none!important;
+ width:100%!important;margin:0!important}
+.chart-split-text{min-width:0}
+.chart-split-text>:first-child{margin-top:0!important}
+.chart-split-text>:last-child{margin-bottom:0!important}
+.chart-split-text .table-wrap{width:100%}
+figure.chart.chart-solo{float:none!important;clear:both;
+ width:min(760px,100%)!important;margin:28px auto!important}
+@media(max-width:860px){
+ .chart-split{grid-template-columns:1fr;gap:20px}
+ .chart-split.reverse figure.chart{order:0}
+}
+/* Left safe gutter wider than the 64px TOC tab (+shadow) */
+.band,.home-carousel,.home-hero,.home-landing{
+ padding-left:max(92px,calc(50vw - 620px))!important}
+@media(max-width:759px){
+ .band,.home-carousel,.home-hero,.home-landing{padding-left:66px!important}
+}
+@media print{.band,.home-carousel,.home-hero,.home-landing{padding-left:0!important}}
+
+/* ===== Step lists as POINTS (16 Dec, nabil): numbered point cards
+   with chunky number circles, each step its own card/row. ===== */
+.band ol:not(.related):not(.toc-list),ol.steps{
+ columns:1!important;list-style:none;counter-reset:step;
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));
+ gap:16px;padding:0;margin:22px 0}
+.band ol:not(.related):not(.toc-list)>li,ol.steps>li{
+ counter-increment:step;position:relative;break-inside:avoid;
+ border-radius:16px;padding:18px 20px 18px 76px;margin:0!important;
+ line-height:28px;font-weight:600}
+.band ol:not(.related):not(.toc-list)>li::before,ol.steps>li::before{
+ content:counter(step);position:absolute;left:16px;top:14px;
+ width:44px;height:44px;border-radius:50%;display:flex;
+ align-items:center;justify-content:center;font-size:21px;font-weight:900;
+ border:3px solid currentColor}
+.band-yellow ol:not(.related):not(.toc-list)>li{
+ background:linear-gradient(160deg,#3b1478,#2a0a5e);color:#f3efff;
+ box-shadow:7px 7px 0 #ffd60a}
+.band-yellow ol:not(.related):not(.toc-list)>li::before{
+ background:#f6d77a;color:#2a0a5e;border-color:#ffd60a}
+.band-purple ol:not(.related):not(.toc-list)>li{
+ background:linear-gradient(160deg,#f8dc8f,#f6d77a);color:#2a0a5e;
+ box-shadow:7px 7px 0 #ffd60a}
+.band-purple ol:not(.related):not(.toc-list)>li::before{
+ background:#3b1478;color:#f6d77a;border-color:#2a0a5e}
+.band ol>li a{color:inherit;text-decoration:underline}
+/* Calculator side-panel steps: compact point rows */
+ol.side-steps{list-style:none;counter-reset:step;padding:0;margin:14px 0}
+ol.side-steps>li{counter-increment:step;position:relative;
+ padding:10px 12px 10px 52px;margin:0 0 10px!important;border-radius:12px;
+ background:rgba(246,215,122,.16);line-height:1.5}
+ol.side-steps>li::before{content:counter(step);position:absolute;left:10px;
+ top:8px;width:32px;height:32px;border-radius:50%;display:flex;
+ align-items:center;justify-content:center;font-weight:900;
+ background:#f6d77a;color:#2a0a5e;border:2px solid #ffd60a}
+@media print{.band ol>li,ol.side-steps>li{box-shadow:none!important}}
