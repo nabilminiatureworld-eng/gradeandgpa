@@ -1299,3 +1299,28 @@ if (typeof document !== 'undefined') {
   window.addEventListener('resize', update);
   update();
 })();
+
+/* Side-panel live result mirror: copies the calculator result into
+   the sticky side panel so it stays visible beside the calculator. */
+(function () {
+  var side = document.querySelector('[data-side-result]');
+  if (!side) return;
+  var detail = document.querySelector('[data-side-detail]');
+  function sync() {
+    var main = document.querySelector('.calc-card .result-main');
+    if (!main) return;
+    var text = main.textContent.replace(/\s+/g, ' ').trim();
+    if (text) side.textContent = text;
+    var line = document.querySelector('.calc-card .result-lines div');
+    if (detail && line) {
+      var d = line.textContent.replace(/\s+/g, ' ').trim();
+      if (d) detail.textContent = d;
+    }
+  }
+  var card = document.querySelector('.calc-card');
+  if (card && 'MutationObserver' in window) {
+    new MutationObserver(sync).observe(card, { childList: true, subtree: true, characterData: true });
+  }
+  sync();
+  setTimeout(sync, 300);
+})();

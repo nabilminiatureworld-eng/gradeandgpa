@@ -844,3 +844,77 @@ header.site #searchBtn{padding:8px 16px}
   background:#2a0a5e;padding:10px 12px;border-bottom:3px solid #f6d77a}
 }
 header.site nav.main a.active{color:#2a0a5e!important}
+
+/* ===== Calculator heading + trust strip + side panel (16 Dec, nabil:
+   empty space beside calculator; calculator needs its own heading;
+   trust strip with only true items) ===== */
+.calc-layout{display:grid;grid-template-columns:1fr;gap:24px;align-items:start;text-align:left}
+.calc-main{min-width:0}
+.home-calc .hero-calc{max-width:none;margin:14px auto 0}
+.page-calc .calc-card,.home-calc .calc-card{max-width:none;margin:0}
+.calc-heading{font-family:"Source Sans 3","Segoe UI",Arial,sans-serif;font-weight:800;
+ font-size:clamp(26px,3.4vw,36px);line-height:1.15;color:#2a0a5e;margin:0 0 14px;text-align:left}
+.trust-strip{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 18px;padding:12px 16px;
+ background:linear-gradient(170deg,#3b1478,#2a0a5e);border:1px solid #2a0a5e;border-radius:14px;
+ color:#f3efff;box-shadow:0 12px 28px rgba(90,60,0,.25)}
+.trust-strip li{display:inline-flex;align-items:center;gap:7px;font-size:14.5px;font-weight:700;line-height:1.3}
+.trust-strip svg{width:17px;height:17px;color:#f6d77a;flex:none}
+.calc-side{background:linear-gradient(170deg,#3b1478,#2a0a5e);border:1px solid #2a0a5e;
+ border-radius:20px;padding:22px;color:#f3efff;box-shadow:0 20px 48px rgba(90,60,0,.30)}
+.calc-side h3{color:#f6d77a;font-family:"Source Sans 3","Segoe UI",Arial,sans-serif;
+ font-size:17px;font-weight:800;margin:22px 0 10px}
+.calc-side h3:first-of-type{margin-top:20px}
+.side-result{background:linear-gradient(180deg,#f8dc8f,#f6d77a);border:1px solid #e3b94e;
+ border-radius:16px;padding:16px 18px;color:#2a0a5e;text-align:center}
+.side-result-label{display:block;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.side-result strong{display:block;font-size:clamp(30px,3vw,40px);line-height:1.15;font-weight:800;
+ font-variant-numeric:tabular-nums;margin:4px 0}
+.side-result-detail{display:block;font-size:14px;color:#4a3a10;line-height:1.45}
+.side-scale{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+.side-scale div{border-radius:8px;padding:8px 2px;text-align:center;font-weight:800;color:#2a0a5e;line-height:1.25}
+.side-scale span{display:block;font-size:11.5px;font-weight:700}
+.side-note{font-size:13.5px;color:#d8ccff;line-height:1.5;margin:10px 0 0}
+.side-note a{color:#f6d77a;font-weight:700}
+.side-steps{margin:0;padding-left:22px}
+.side-steps li{margin-bottom:8px;line-height:1.5;font-size:15.5px}
+.side-links{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.side-links a{display:block;padding:11px 14px;border:1px solid rgba(246,215,122,.45);
+ border-radius:12px;color:#f6d77a;font-weight:700;line-height:1.35}
+.side-links a:hover{background:rgba(246,215,122,.14);text-decoration:none}
+.side-links a:focus-visible{outline:3px solid #f6d77a;outline-offset:2px}
+@media(min-width:980px){
+ .calc-layout{grid-template-columns:minmax(0,1fr) 330px;gap:28px}
+ .calc-side{position:sticky;top:88px}
+}
+@media print{.calc-side,.trust-strip{display:none!important}}
+
+/* ===== Ruled copy lines: text sits ON the lines (16 Dec, nabil).
+   Rule spacing = body line-height (28px); the rule is drawn at the
+   text baseline (~20px into each 28px line box), headings and
+   paragraph margins are multiples of 28px so flow stays in phase. */
+.band-yellow,.home-carousel{
+ background-image:
+  repeating-linear-gradient(180deg,transparent 0 19px,rgba(90,60,0,.28) 19px 20px,transparent 20px 28px),
+  linear-gradient(180deg,#f6d77a,#f3cd63);
+ background-size:auto,auto;background-position:0 0,0 0}
+.band-yellow{padding-top:56px}
+.band-yellow p,.band-yellow li,.band-yellow .lede{
+ font-size:17px;line-height:28px}
+.band-yellow p{margin:0 0 28px;max-width:72ch}
+.band-yellow ul,.band-yellow ol{margin:0 0 28px}
+.band-yellow li{margin-bottom:0}
+.band-yellow h2{font-size:28px;line-height:56px;margin:0 0 28px}
+.band-yellow h3{font-size:21px;line-height:28px;margin:28px 0}
+.band-yellow h4,.band-yellow h5{line-height:28px;margin:28px 0 0}
+.band-yellow .calc-heading{line-height:56px;margin:0}
+.band-yellow .small,.band-yellow .note,.band-yellow .source-line{
+ font-size:14px;line-height:28px}
+.band-yellow details summary{line-height:28px}
+@media(max-width:759px){
+ .band-yellow{padding-top:28px}
+ .band-yellow h2{font-size:24px}
+}
+/* Panel/trust text keeps its own sizing inside ruled bands */
+.band-yellow .trust-strip li{font-size:14.5px;line-height:1.3}
+.band-yellow .calc-side li{font-size:15.5px;line-height:1.5}
+.band-yellow .calc-side p{font-size:13.5px;line-height:1.5;margin:10px 0 0}
