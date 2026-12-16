@@ -2080,3 +2080,4 @@ figure.chart svg{min-height:150px}
 /* GPA batch1: calculator rows fit mobile, no sideways cut-off */
 .calc-card .table-wrap table{min-width:0}
 @media(max-width:759px){.calc-table th{white-space:normal;font-size:12.5px;line-height:1.25}.calc-table th,.calc-table td{padding:5px 3px}.row-remove{min-width:34px}}
+@media(max-width:759px){.calc-table td input,.calc-table td select{padding:8px 4px;font-size:15px}.calc-table th:first-child{width:32%}.calc-table th:nth-child(2){width:19%}.calc-table th:nth-child(3){width:17%}.calc-table th:nth-child(4){width:23%}.calc-table th:last-child{width:9%}}
