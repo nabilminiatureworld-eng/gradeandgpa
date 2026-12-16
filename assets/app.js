@@ -700,8 +700,15 @@ if (typeof document !== 'undefined') {
       testScore: function () {
         var pct = percentOf(v('earned'), v('possible'));
         if (pct == null) return resultBox(out, 'Enter points earned and points possible', []);
-        resultBox(out, fmt(pct, 1) + '%  (' + letterFor(pct) + ')',
-          ['You missed ' + fmt(v('possible') - v('earned'), 1) + ' points.']);
+        var lines = ['Letter grade: <strong>' + letterFor(pct) + '</strong> on the plus/minus scale.',
+          'You missed ' + fmt(v('possible') - v('earned'), 1) + ' points.'];
+        var next = LETTER_FLOORS.filter(function (lf) { return lf[1] > pct; }).pop();
+        if (next) {
+          var needPts = Math.ceil(next[1] / 100 * v('possible') - v('earned') - 1e-9);
+          if (needPts > 0) lines.push(needPts + ' more point' + (needPts === 1 ? '' : 's') +
+            ' reaches ' + next[0] + ' (' + next[1] + '%).');
+        }
+        resultBox(out, fmt(pct, 1) + '%', lines);
       },
       assignment: function () {
         var pct = percentOf(v('earned'), v('possible'));
