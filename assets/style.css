@@ -1607,3 +1607,6 @@ header.site #searchBtn{padding:7px 15px;min-height:38px;font-size:13.5px}
   .hero-visual .report-card{transform:none}
   section.hero,section.page-hero{padding-bottom:2.2rem}
 }
+
+/* Final Grade approval pass: breadcrumb wraps on mobile, no scrollbar */
+@media (max-width:640px){.crumbs{white-space:normal;overflow-x:visible;line-height:1.5}}
