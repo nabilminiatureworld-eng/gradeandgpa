@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 9 0 R /F2 10 0 R /F3 11 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 2830 >>
+<< /Length 2858 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -65,7 +65,7 @@ BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
 BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
 BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Formula: test grade [%] = points earned / points possible x 100.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (Example: 42 of 50 points = 84%, a B.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (Example: 31/35 + 17/20 + 23/25 = 71 of 80 points = 88.75%, a B+.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Plus/minus scale used on the page: A+ 97, A 93, A- 90, B+ 87, B 83, B- 80,) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (C+ 77, C 73, C- 70, D+ 67, D 63, D- 60, F below 60.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (Source: common US scales, fetched 12 December 2026. Your school may differ.) Tj ET
@@ -251,15 +251,15 @@ xref
 0000000058 00000 n 
 0000000127 00000 n 
 0000000275 00000 n 
-0000003157 00000 n 
-0000003305 00000 n 
-0000007195 00000 n 
-0000007343 00000 n 
-0000010662 00000 n 
-0000010732 00000 n 
-0000010808 00000 n 
+0000003185 00000 n 
+0000003333 00000 n 
+0000007223 00000 n 
+0000007371 00000 n 
+0000010690 00000 n 
+0000010760 00000 n 
+0000010836 00000 n 
 trailer
 << /Size 12 /Root 1 0 R >>
 startxref
-10877
+10905
 %%EOF
