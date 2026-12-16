@@ -1762,3 +1762,53 @@ header.site #searchBtn{padding:7px 15px;min-height:38px;font-size:13.5px}
  .tool-actions:has(> a[download])>.btn{min-height:54px;padding:12px 14px;font-size:15.5px}
 }
 @media(max-width:759px){.tool-actions:has(> a[download])>.btn:last-child{grid-column:1/-1}}
+
+/* ===== Rich Free PDF section (16 Dec, nabil: empty gold band) ===== */
+.pdf-rich{background:transparent!important;border:none!important;box-shadow:none!important;
+ padding:0!important;margin:0!important}
+.pdf-rich-grid{display:grid;grid-template-columns:330px 1fr;gap:36px;align-items:center;
+ background:linear-gradient(170deg,#3b1478,#2a0a5e);border:2px solid #2a0a5e;border-radius:24px;
+ padding:30px 34px;box-shadow:8px 8px 0 rgba(90,60,0,.35);text-align:left}
+.band-purple .pdf-rich-grid{background:linear-gradient(180deg,#f8dc8f,#f6d77a)}
+.pdf-preview{position:relative;justify-self:center;width:min(300px,100%)}
+.pdf-badge{position:absolute;top:-14px;right:-8px;z-index:2;background:#e11d78;color:#fff;
+ font-weight:800;font-size:13px;letter-spacing:.08em;padding:7px 14px;border-radius:999px;
+ border:2px solid #2a0a5e;box-shadow:3px 3px 0 rgba(8,0,36,.55);transform:rotate(4deg)}
+.pdf-page{background:repeating-linear-gradient(180deg,#fff8e1 0 27px,#f3dfae 27px 28px);
+ border:2px solid #2a0a5e;border-radius:14px;overflow:hidden;transform:rotate(-2deg);
+ box-shadow:8px 10px 0 rgba(8,0,36,.45);color:#2a0a5e}
+.pdf-page-head{background:linear-gradient(170deg,#3b1478,#2a0a5e);color:#f6d77a;padding:16px 18px}
+.pdf-page-head span{display:block;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.pdf-page-head strong{display:block;font-size:20px;line-height:1.25;margin-top:4px;color:#fff}
+.pdf-scale{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;padding:16px 18px 4px}
+.pdf-scale span{border-radius:8px;text-align:center;font-weight:800;padding:8px 0}
+.pdf-lines{padding:12px 18px 6px;display:grid;gap:13px}
+.pdf-lines i{display:block;height:9px;border-radius:5px;background:rgba(59,20,120,.28)}
+.pdf-lines i:nth-child(2){width:86%}.pdf-lines i:nth-child(3){width:93%}.pdf-lines i:nth-child(4){width:70%}
+.pdf-page-foot{padding:12px 18px 16px;font-weight:800;font-size:13.5px;color:#5b21b6}
+.pdf-rich-text{color:#f3efff}
+.band-purple .pdf-rich-text{color:#2a0a5e}
+.pdf-rich-text p{margin:0 0 14px;line-height:1.6}
+.pdf-rich-text h3{color:#f6d77a;font-size:19px;margin:18px 0 10px}
+.band-purple .pdf-rich-text h3{color:#3b1478}
+.pdf-inside{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:10px}
+.pdf-inside li{position:relative;padding:11px 16px 11px 44px;border-radius:12px;font-weight:600;
+ background:rgba(246,215,122,.14);border:1px solid rgba(246,215,122,.4);line-height:1.45}
+.band-purple .pdf-inside li{background:rgba(59,20,120,.1);border-color:rgba(59,20,120,.35)}
+.pdf-inside li::before{content:"✓";position:absolute;left:12px;top:50%;transform:translateY(-50%);
+ width:22px;height:22px;border-radius:50%;background:#f6d77a;color:#2a0a5e;font-weight:800;
+ display:flex;align-items:center;justify-content:center;font-size:13px}
+.band-purple .pdf-inside li::before{background:#3b1478;color:#f6d77a}
+.pdf-download{margin:0 0 14px!important}
+.pdf-btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;
+ padding:14px 34px;border-radius:999px;font-weight:800;font-size:17px;text-decoration:none;
+ background:linear-gradient(180deg,#f8dc8f,#f6d77a)!important;color:#2a0a5e!important;
+ border:2px solid #2a0a5e!important;box-shadow:5px 5px 0 rgba(8,0,36,.6);
+ transition:transform .15s ease,box-shadow .15s ease}
+.band-purple .pdf-btn{background:linear-gradient(170deg,#3b1478,#2a0a5e)!important;color:#f6d77a!important}
+.pdf-btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 rgba(8,0,36,.6)}
+.pdf-rich-text .note{color:#d8ccff!important;margin:0!important}
+.band-purple .pdf-rich-text .note{color:#4a3a10!important}
+@media(max-width:860px){.pdf-rich-grid{grid-template-columns:1fr;gap:26px;padding:26px 22px}
+ .pdf-btn{width:100%}}
+.pdf-inside{grid-template-columns:1fr!important}
