@@ -1595,3 +1595,8 @@ header.site #searchBtn{padding:7px 15px;min-height:38px;font-size:13.5px}
  header.site .logo svg{width:34px;height:37px}
  header.site .menu-btn,header.site #searchBtn{padding:6px 13px;font-size:13.5px;min-height:38px}
 }
+
+/* Footer copyright one line (16 Dec, nabil): full width, smaller,
+   no 72ch paragraph cap; wraps gracefully only on small screens */
+.footer-bottom p{max-width:none;margin:0;font-size:13px;line-height:1.5}
+@media(min-width:900px){.footer-bottom p{white-space:nowrap;font-size:clamp(11.5px,1.02vw,13.5px)}}
