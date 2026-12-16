@@ -1959,3 +1959,10 @@ header.site #searchBtn{padding:7px 15px;min-height:38px;font-size:13.5px}
 /* Purple panels inside gold bands keep gold headings */
 .calc-side h3,.feedback-box h3,.calc-card h3{color:#f6d77a!important}
 .final-hero-answer .direct-answer{max-width:none!important}
+
+/* Final Exam audit 16 Dec: books clear of card note, balanced 2x2 fields */
+.final-exam-calculator-hero .final-report-wrap{padding-bottom:104px}
+.final-exam-calculator-hero .final-hero-books{bottom:0}
+.calc-layout-exam .field-grid{grid-template-columns:repeat(2,1fr)}
+.calc-layout-exam .result-box p{max-width:none}
+@media(max-width:640px){.calc-layout-exam .field-grid{grid-template-columns:1fr}}
