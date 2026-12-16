@@ -948,3 +948,69 @@ mark,.mark{background:transparent;color:inherit;padding:0;font-weight:700}
  .toc-bar-btn{min-height:40px;padding:6px 14px;font-size:13.5px}
  .toc-popup{left:8px;width:min(340px,calc(100vw - 16px))}
 }
+
+/* ===== Two-column hero + Gen Z sticker energy (16 Dec, nabil:
+   purple hero empty space; audience is Gen Z — bold, playful,
+   sticker/badge energy, chunky rounded buttons, still relaxed) ===== */
+.hero-layout{display:grid;grid-template-columns:1fr;gap:18px;align-items:center;position:relative;z-index:2}
+.hero-text{text-align:left;min-width:0}
+.home-hero .hero-crumbs{text-align:left}
+.home-hero h1{text-align:left}
+.hero-sub{text-align:left;margin-left:0}
+.hero-lede{text-align:left;margin-left:0}
+.hero-byline{text-align:left;margin-left:0}
+.home-hero .hero-cta{text-align:left;margin-left:0}
+.hero-visual-col{display:flex;justify-content:center;min-width:0}
+.hero-visual{margin:0 auto}
+.hero-stickers{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;align-items:center}
+.sticker{display:inline-flex;align-items:center;justify-content:center;font-weight:800;
+ border:2px solid #2a0a5e;border-radius:14px;padding:8px 14px;font-size:18px;
+ box-shadow:4px 4px 0 rgba(8,0,36,.55)}
+.sticker-aplus{background:#f6d77a;color:#2a0a5e;transform:rotate(-5deg)}
+.sticker-92{background:#ec4899;color:#fff;transform:rotate(4deg)}
+.sticker-bars{background:#1e9be0;gap:3px;align-items:flex-end;height:42px;transform:rotate(-3deg)}
+.sticker-bars i{display:block;width:6px;background:#fff;border-radius:2px}
+.sticker-bars i:nth-child(1){height:10px}.sticker-bars i:nth-child(2){height:16px}.sticker-bars i:nth-child(3){height:23px}
+.sticker-note{background:#fff;color:#3b1478;font-size:14.5px;transform:rotate(2deg)}
+@media(min-width:980px){
+ .hero-layout{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px}
+ .hero-visual{max-width:400px;width:100%}
+}
+/* Tool page heroes: text left, visual right */
+.page-hero{text-align:left}
+.page-hero-layout{display:grid;grid-template-columns:1fr;gap:20px;align-items:center}
+.page-hero-text{min-width:0}
+.page-hero h1{text-align:left;margin-left:0}
+.page-hero .lede{margin-left:0}
+.page-hero .byline{text-align:left}
+.page-hero .direct-answer{margin-left:0}
+.page-hero .hero-cta{text-align:left}
+.page-hero-visual{display:flex;justify-content:center}
+.hero-visual-card{position:relative;background:linear-gradient(180deg,#f8dc8f,#f6d77a);
+ border:2px solid #2a0a5e;border-radius:24px;padding:30px 26px 22px;max-width:380px;width:100%;
+ box-shadow:8px 8px 0 rgba(8,0,36,.5);transform:rotate(1.5deg);text-align:center}
+.hvc-badge{position:absolute;top:-18px;right:-14px;width:56px;height:56px;border-radius:50%;
+ background:#3b1478;color:#f6d77a;border:3px solid #f6d77a;font-weight:800;font-size:20px;
+ display:flex;align-items:center;justify-content:center;transform:rotate(10deg);
+ box-shadow:0 10px 22px rgba(8,0,36,.45)}
+.hero-visual-card .hero-chips{margin:6px auto 16px}
+.hero-visual-card .hero-chips span{border:2px solid #2a0a5e;box-shadow:3px 3px 0 rgba(8,0,36,.5)}
+.hvc-scale{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+.hvc-scale span{border-radius:8px;padding:7px 1px;font-size:12px;font-weight:800;color:#2a0a5e;line-height:1.3}
+.hero-visual-card p{margin:14px 0 0;font-weight:700;color:#2a0a5e;font-size:15px}
+@media(min-width:980px){
+ .page-hero-layout{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:44px}
+}
+/* Chunky Gen Z buttons + cards, tasteful */
+.hero-cta a{border:2px solid #2a0a5e;box-shadow:5px 5px 0 rgba(8,0,36,.6);
+ transition:transform .15s ease,box-shadow .15s ease}
+.hero-cta a:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 rgba(8,0,36,.6);filter:none}
+.btn{border-radius:14px;font-weight:800}
+.tool-card{border-radius:18px;transition:transform .15s ease,box-shadow .15s ease}
+.tool-card:hover{transform:translateY(-4px) rotate(-.5deg);box-shadow:0 16px 32px rgba(8,0,36,.28)}
+.carousel-btn{border:2px solid #2a0a5e;box-shadow:4px 4px 0 rgba(8,0,36,.5)}
+.band h2{font-family:"Source Sans 3","Segoe UI",Arial,sans-serif;font-weight:800;letter-spacing:-.01em}
+@media(prefers-reduced-motion:reduce){
+ .tool-card,.hero-cta a{transition:none}
+ .tool-card:hover,.hero-cta a:hover{transform:none}
+}
