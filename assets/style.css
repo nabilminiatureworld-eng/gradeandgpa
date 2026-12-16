@@ -732,3 +732,115 @@ footer.site a{color:#3b1478}
  input,select,textarea,.btn,.btn-ghost,footer.site{background:#fff;color:#000}
 }
 .mascot-panel .btn-ghost{border-color:#3b1478}
+
+/* ===== Compact hero pass 4 (16 Dec, nabil: hero too long, cap covering
+   "Report Card" text). Hero is hero-sized; calculator comes sooner.
+   Cap/books/sticky sit OUTSIDE the card, covering no text. ===== */
+.home-hero{padding-top:16px;padding-bottom:36px}
+.home-hero h1{font-size:clamp(36px,5vw,56px);margin:2px 0 2px}
+.hero-sub{font-size:clamp(17px,2vw,22px);margin:0 auto 6px}
+.hero-lede{font-size:15px;line-height:1.45;margin:0 auto 4px}
+.hero-byline{font-size:13px;margin:0 auto}
+.hero-cta{margin:14px auto 2px}
+.hero-cta a{font-size:17px;padding:11px 28px}
+.hero-visual{max-width:300px;margin:10px auto 0}
+.hero-visual.report-wrap{padding:30px 6px 22px}
+.hero-visual .report-card{padding:12px 14px}
+.hero-visual .rc-head strong{font-size:18px}
+.hero-visual .rc-head span{font-size:13px}
+.hero-visual .rc-final{padding:5px 10px;min-width:104px}
+.hero-visual .rc-final strong{font-size:24px}
+.hero-visual .rc-body{grid-template-columns:96px 1fr;gap:10px;margin-top:8px}
+.hero-visual .rc-pie{width:96px;height:96px}
+.hero-visual .rc-legend{font-size:13px}
+.hero-visual .rc-legend li{padding:2px 0}
+.hero-visual .rc-track{padding:7px 10px;margin-top:8px}
+.hero-visual .rc-track strong{font-size:14px}
+.hero-visual .rc-track span{font-size:12px}
+/* Decor clear of card text: cap above-left outside, books below-left
+   outside, sticky right outside */
+.hero-visual .hero-cap{width:84px;top:-2px;left:-40px;z-index:3}
+.hero-visual .hero-books{width:98px;left:-48px;bottom:-16px;z-index:3}
+.hero-visual .hero-sticky{right:-52px;bottom:4px;font-size:14px;padding:10px 12px;z-index:3}
+/* Side decor repositioned for the shorter hero */
+.note-left{top:120px}.note-right{top:100px}
+.badge-aplus{top:250px}.badge-92{top:240px}.badge-bars{top:355px}
+.plus-2{top:430px}
+/* Tool/cluster heroes compact too */
+.page-hero h1{font-size:clamp(30px,4.4vw,44px);margin:6px auto 8px}
+.hero-chips{margin:14px auto 2px}
+.hero-chips span{width:42px;height:42px;font-size:18px}
+@media(max-width:759px){
+ .home-hero{padding-top:12px;padding-bottom:32px}
+ .home-hero h1{font-size:34px}
+ .hero-visual{max-width:262px}
+ .hero-visual.report-wrap{padding:26px 4px 18px}
+ .hero-visual .rc-body{grid-template-columns:88px 1fr}
+ .hero-visual .rc-pie{width:88px;height:88px}
+ .hero-visual .hero-cap{width:64px;top:0;left:-16px}
+ .hero-visual .hero-books{width:78px;left:-18px;bottom:-12px}
+ .hero-visual .hero-sticky{display:none}
+}
+
+/* ===== Lively sticky header (16 Dec, nabil: header main jaan nahi) ===== */
+header.site{position:sticky;top:0;z-index:55;
+ background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px),
+  linear-gradient(120deg,#1b0640,#3b1478 60%,#2a0a5e);
+ background-size:24px 24px,24px 24px,auto;
+ border-bottom:3px solid #f6d77a;box-shadow:0 10px 30px rgba(8,0,36,.35)}
+header.site .wrap{min-height:64px;gap:14px;padding-top:6px;padding-bottom:6px;flex-wrap:nowrap}
+.logo{gap:10px;font-family:"Source Sans 3","Segoe UI",Arial,sans-serif;
+ font-size:23px;font-weight:800;letter-spacing:-.01em;color:#fff;flex:none}
+.logo:hover{text-decoration:none}
+.logo svg{filter:drop-shadow(0 4px 10px rgba(0,0,0,.4))}
+.brand-gold{color:#f6d77a}.brand-and{color:#fff;font-weight:600}
+nav.main{gap:2px;flex-wrap:nowrap;margin-left:auto}
+nav.main a{color:#e9e2ff;font-size:13.5px;font-weight:700;padding:8px 9px;
+ border-radius:999px;white-space:nowrap;transition:background .15s,color .15s}
+nav.main a:hover{background:rgba(246,215,122,.18);color:#f6d77a;text-decoration:none}
+nav.main a.active{background:#f6d77a;color:#2a0a5e}
+nav.main a:focus-visible{outline:3px solid #f6d77a;outline-offset:1px}
+header.site #searchBtn{flex:none;border-radius:999px;font-weight:800;padding:8px 20px;min-height:42px}
+header.site .menu-btn{border-radius:999px;font-weight:800;min-height:42px}
+/* TOC bar/popup sit below the sticky header, never over it */
+.toc-bar{top:67px;z-index:54}
+.toc-popup{top:127px;z-index:56}
+main [id]{scroll-margin-top:140px}
+@media(max-width:1080px){
+ nav.main a{font-size:12.5px;padding:7px 7px}
+ .logo{font-size:20px}
+}
+@media(max-width:759px){
+ header.site .wrap{flex-wrap:wrap;min-height:60px}
+ nav.main{display:none;width:100%;flex-direction:column;gap:2px;margin-left:0;padding:6px 0 10px}
+ nav.main.open{display:flex}
+ nav.main a{font-size:16px;padding:11px 14px;border-radius:12px}
+ .toc-bar{top:63px}
+ .toc-popup{top:123px}
+ main [id]{scroll-margin-top:132px}
+}
+@media print{header.site{position:static}}
+
+/* Header fit fixes: no clipping, active pill readable, mobile one row */
+header.site .wrap{max-width:1260px}
+header.site nav.main a{color:#e9e2ff}
+header.site nav.main a:hover{color:#f6d77a}
+header.site nav.main a.active{background:#f6d77a;color:#2a0a5e}
+.logo{font-size:21px}
+nav.main a{font-size:12.5px;padding:7px 7px}
+header.site #searchBtn{padding:8px 16px}
+@media(max-width:759px){
+ header.site .wrap{flex-wrap:nowrap;position:relative;gap:8px}
+ .logo{font-size:18px;gap:7px}
+ .logo svg{width:34px;height:34px}
+ header.site .menu-btn{margin-left:auto;padding:6px 14px;font-size:14px}
+ header.site #searchBtn{padding:6px 14px;font-size:14px}
+ nav.main.open{position:absolute;top:100%;left:0;right:0;z-index:56;
+  background:linear-gradient(180deg,#2a0a5e,#1b0640);
+  border-bottom:3px solid #f6d77a;padding:8px 12px 12px;
+  box-shadow:0 18px 36px rgba(8,0,36,.45)}
+ .site-search.open{position:absolute;top:100%;left:0;right:0;z-index:56;
+  background:#2a0a5e;padding:10px 12px;border-bottom:3px solid #f6d77a}
+}
+header.site nav.main a.active{color:#2a0a5e!important}

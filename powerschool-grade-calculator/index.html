@@ -16,9 +16,9 @@
 </head>
 <body>
 <header class="site"><div class="wrap">
-<a class="logo" href="../"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="6" fill="none" stroke="#0E6655" stroke-width="1.75"/><path d="M19 10.5A6 6 0 1 0 19 17.5" fill="none" stroke="#16233B" stroke-width="1.75"/><path d="M14 14h6" stroke="#0E6655" stroke-width="1.75"/></svg>GPAandGrade</a>
+<a class="logo" href="../"><svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><defs><linearGradient id="logoGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8dc8f"/><stop offset="1" stop-color="#f3cd63"/></linearGradient></defs><rect x="1" y="1" width="40" height="40" rx="11" fill="url(#logoGold)" stroke="#e3b94e" stroke-width="1.5"/><text x="7" y="29" font-family="Arial,sans-serif" font-size="21" font-weight="800" fill="#3b1478">G</text><text x="21" y="29" font-family="Arial,sans-serif" font-size="21" font-weight="800" fill="#7c3aed">G</text><circle cx="35" cy="8" r="3" fill="#3b1478"/></svg><span class="brand"><span class="brand-gold">GPA</span><span class="brand-and">and</span><span class="brand-gold">Grade</span></span></a>
 <button type="button" class="btn btn-ghost menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
-<nav class="main" id="mainNav" aria-label="Calculator clusters"><a href="../grade-calculators/">Grade Calculators</a><a href="../gpa-calculators/">GPA Calculators</a><a href="../exam-score-calculators/">Exam Score Calculators</a><a href="../percentage-math-calculators/">Percentage &amp; Math Calculators</a><a href="../teacher-classroom-calculators/">Teacher &amp; Classroom</a><a href="../school-age-sport-calculators/">School, Age &amp; Sport</a></nav>
+<nav class="main" id="mainNav" aria-label="Calculator clusters"><a href="../grade-calculators/" class="active" aria-current="page">Grade Calculators</a><a href="../gpa-calculators/">GPA Calculators</a><a href="../exam-score-calculators/">Exam Score Calculators</a><a href="../percentage-math-calculators/">Percentage &amp; Math Calculators</a><a href="../teacher-classroom-calculators/">Teacher &amp; Classroom</a><a href="../school-age-sport-calculators/">School, Age &amp; Sport</a></nav>
 <button type="button" class="btn btn-ghost" id="searchBtn">Search</button>
 <form class="site-search" id="siteSearch" role="search"><label class="sr-only" for="siteSearchInput">Search calculators</label><input id="siteSearchInput" type="search" placeholder="Search calculators"><button type="submit" class="btn">Search</button></form>
 </div></header>
@@ -128,7 +128,7 @@ function loadMascot(){
  document.querySelectorAll('.mascot-quick-btn').forEach(function(b){b.addEventListener('click',function(){log.innerHTML='<p>'+answers[b.getAttribute('data-q')]+'</p>';});});
  document.getElementById('mascotForm').addEventListener('submit',function(e){e.preventDefault();
   var q=document.getElementById('mascotInput').value.toLowerCase();
-  var hit=null;document.querySelectorAll('a[href^="/"]').forEach(function(a){if(!hit&&q.length>2&&a.textContent.toLowerCase().indexOf(q)>-1)hit=a;});
+  var hit=null;document.querySelectorAll('.tool-card,nav.main a,.related a').forEach(function(a){if(!hit&&q.length>2&&a.textContent.toLowerCase().indexOf(q)>-1)hit=a;});
   log.innerHTML=hit?'<p>Try <a href="'+hit.getAttribute('href')+'">'+hit.textContent+'</a>.</p>':'<p>I do not know that one. Try the search at the top of the page, or browse the <a href="../grade-calculators/">grade calculators</a>.</p>';});
 }
 openBtn.addEventListener('click',function(){loadMascot();panel.hidden=false;openBtn.setAttribute('aria-expanded','true');document.getElementById('mascotClose').focus();});
