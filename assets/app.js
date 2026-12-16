@@ -1282,8 +1282,12 @@ if (typeof document !== 'undefined') {
     if (e.key === 'Escape') close(true);
   });
 
+  var hero = document.querySelector('.home-hero, .page-hero');
   function update() {
-    var past = toc.getBoundingClientRect().bottom < 0;
+    // Tab appears once the hero ends (nabil could not see it before),
+    // or once the full TOC itself has scrolled past.
+    var past = toc.getBoundingClientRect().bottom < 0 ||
+      (hero && hero.getBoundingClientRect().bottom < 70);
     bar.hidden = !past;
     if (!past) close(false);
   }

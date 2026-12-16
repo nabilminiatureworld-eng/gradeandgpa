@@ -918,3 +918,33 @@ header.site nav.main a.active{color:#2a0a5e!important}
 .band-yellow .trust-strip li{font-size:14.5px;line-height:1.3}
 .band-yellow .calc-side li{font-size:15.5px;line-height:1.5}
 .band-yellow .calc-side p{font-size:13.5px;line-height:1.5;margin:10px 0 0}
+
+/* ===== Logo + nav hover + no highlight marks (16 Dec, nabil) ===== */
+.logo svg{width:46px;height:50px;flex:none}
+@media(max-width:759px){.logo svg{width:38px;height:41px}}
+/* Nav hover must be clearly visible: gold pill, purple text, lift */
+header.site nav.main a{transition:background .15s ease,color .15s ease,transform .15s ease,box-shadow .15s ease}
+header.site nav.main a:hover{
+ background:#f6d77a;color:#2a0a5e;text-decoration:none;
+ transform:translateY(-2px);
+ box-shadow:0 8px 18px rgba(8,0,36,.45),inset 0 -3px 0 #b45309}
+header.site nav.main a:active{transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){header.site nav.main a{transition:none}
+ header.site nav.main a:hover{transform:none}}
+/* No yellow highlight/mark styling anywhere; text stays, subtle bold */
+mark,.mark{background:transparent;color:inherit;padding:0;font-weight:700}
+.hero-lede mark,.band mark,main mark{background:transparent;color:inherit;padding:0;border-radius:0;font-weight:700}
+
+/* ===== TOC left tab (16 Dec, nabil): after the hero, only the words
+   "Table of Contents" remain, fixed on the LEFT below the header.
+   Click pops the panel up from the left. ===== */
+.toc-bar{left:12px;right:auto;justify-content:flex-start;padding:0}
+.toc-bar-btn{background:#3b1478;color:#f6d77a;border:2px solid #f6d77a;
+ font-weight:800;box-shadow:0 10px 26px rgba(8,0,36,.45)}
+.toc-bar-btn:hover{background:#4c1d95;color:#f6d77a}
+.toc-popup{left:12px;transform:none}
+@media(max-width:759px){
+ .toc-bar{left:8px}
+ .toc-bar-btn{min-height:40px;padding:6px 14px;font-size:13.5px}
+ .toc-popup{left:8px;width:min(340px,calc(100vw - 16px))}
+}
