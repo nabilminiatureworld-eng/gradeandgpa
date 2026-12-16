@@ -1679,3 +1679,55 @@ header.site #searchBtn{padding:7px 15px;min-height:38px;font-size:13.5px}
 .final-hero-rows li::before{content:none!important;display:none!important}
 .band ul.final-hero-rows{display:block;margin:16px 0 0;padding:0}
 .band ul.final-hero-rows>li{padding:9px 2px!important;line-height:1.35}
+
+/* ===== Final Grade calculator balance (16 Dec, nabil screenshot:
+   card too wide/tall vs side panel, 4+2 uneven fields, empty purple,
+   buttons cut/cluttered, Need help over side text). Scoped to this
+   page only; homepage calculator balance is the reference. ===== */
+.calc-layout-final{align-items:stretch}
+.calc-layout-final .calc-card{height:100%;box-sizing:border-box;padding:26px 28px}
+.calc-layout-final .example-pill{margin-bottom:18px}
+.calc-layout-final .field-grid{grid-template-columns:repeat(3,1fr);gap:18px 20px;margin-bottom:0}
+.calc-layout-final .field span{min-height:20px;margin-bottom:7px;font-size:14.5px;line-height:1.35}
+.calc-layout-final .field input{width:100%;box-sizing:border-box;height:52px;font-size:17px}
+.calc-layout-final .final-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;
+ margin:22px 0 0;padding-top:20px;border-top:1px solid rgba(246,215,122,.35)}
+.calc-layout-final .final-actions-label{font-weight:800;font-size:13px;letter-spacing:.1em;
+ text-transform:uppercase;color:#f6d77a;margin-right:2px}
+.calc-layout-final .final-actions .btn{min-height:46px;padding:10px 18px;white-space:nowrap}
+.calc-layout-final .final-actions-spacer{flex:1 1 12px}
+.calc-layout-final .result{margin-top:22px;padding:20px 22px}
+.calc-layout-final .result-main{font-size:44px}
+.calc-layout-final .result-lines{display:grid;grid-template-columns:1fr 1fr;gap:6px 26px}
+.calc-layout-final .result-lines div{margin-bottom:0;line-height:1.5}
+.calc-layout-final .calc-extra h3{margin:24px 0 10px}
+.calc-layout-final details{margin-top:22px}
+.calc-layout-final .planner{margin-bottom:0}
+.calc-layout-final .calc-side{display:flex;flex-direction:column;height:100%;box-sizing:border-box;
+ padding:24px 24px 84px}
+.calc-layout-final .calc-side .side-links{margin-top:auto;padding-top:6px}
+@media(min-width:980px){
+ .calc-layout-final{grid-template-columns:minmax(0,1fr) 372px;gap:28px}
+ .calc-layout-final .calc-side{position:static}
+}
+@media(max-width:979px){
+ .calc-layout-final .calc-side{height:auto;padding-bottom:24px}
+}
+@media(max-width:759px){
+ .calc-layout-final .calc-card{padding:20px 18px}
+ .calc-layout-final .field-grid{grid-template-columns:1fr 1fr;gap:14px}
+ .calc-layout-final .field span{font-size:13.5px;min-height:36px}
+ .calc-layout-final .final-actions{gap:8px}
+ .calc-layout-final .final-actions-label{flex-basis:100%}
+ .calc-layout-final .final-actions .btn{flex:1 1 30%;padding:10px 8px}
+ .calc-layout-final .final-actions-spacer{display:none}
+ .calc-layout-final .result-lines{grid-template-columns:1fr}
+ .calc-layout-final .result-main{font-size:38px}
+}
+/* Result heading typography: "96% Needed" capital, main + side consistent */
+.calc-layout-final .result-main{font-family:"Source Sans 3","Segoe UI",Arial,sans-serif;
+ font-weight:800;letter-spacing:-.01em;line-height:1.1}
+.calc-layout-final .side-result strong{font-family:"Source Sans 3","Segoe UI",Arial,sans-serif;
+ font-weight:800;letter-spacing:-.01em;font-size:34px}
+.calc-layout-final .side-result-detail{display:-webkit-box;-webkit-line-clamp:3;
+ -webkit-box-orient:vertical;overflow:hidden}

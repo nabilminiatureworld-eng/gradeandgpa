@@ -549,12 +549,18 @@ if (typeof document !== 'undefined') {
         html += field(f.label, 'f-' + f.id, f.value);
       }
     });
-    html += '</div><div class="tool-actions"><button type="button" class="btn btn-ghost reset-fields">Reset</button></div>';
-    if (cfg.engine === 'needed' && cfg.finalPack) {
-      html += '<div class="tool-actions" aria-label="Goal shortcuts">' +
+    var isFinalPack = cfg.engine === 'needed' && cfg.finalPack;
+    html += '</div>' + (isFinalPack ? '' :
+      '<div class="tool-actions"><button type="button" class="btn btn-ghost reset-fields">Reset</button></div>');
+    if (isFinalPack) {
+      html += '<div class="tool-actions final-actions" aria-label="Goal shortcuts">' +
+        '<span class="final-actions-label">Goal</span>' +
         [['A 90', 90], ['B 80', 80], ['C 70', 70], ['Pass 60', 60]].map(function (c) {
           return '<button type="button" class="btn btn-ghost goal-chip" data-target="' + c[1] + '">' + c[0] + '</button>';
-        }).join('') + '<button type="button" class="btn btn-ghost" id="copyResult">Copy result</button></div>' +
+        }).join('') + '<span class="final-actions-spacer"></span>' +
+        '<button type="button" class="btn btn-ghost" id="copyResult">Copy result</button>' +
+        '<button type="button" class="btn btn-ghost reset-fields">Reset</button></div>' +
+        '<div class="result" aria-live="polite"></div>' +
         '<details><summary>Advanced: counts as a test, replaces lowest test, points class</summary>' +
         '<div class="field-grid">' +
         field('Tests category weight % (counts-as-test)', 'adv-testsWeight', '') +
@@ -583,7 +589,7 @@ if (typeof document !== 'undefined') {
         '<button type="button" class="btn btn-ghost" id="stackClear">Clear stack</button></div>' +
         '<div id="stackOut" aria-live="polite"></div></div>';
     }
-    html += '<div class="result" aria-live="polite"></div><div class="calc-extra"></div>';
+    html += (isFinalPack ? '' : '<div class="result" aria-live="polite"></div>') + '<div class="calc-extra"></div>';
     root.innerHTML = html;
     var out = $('.result', root), extra = $('.calc-extra', root);
     function v(id) { var el = $('#f-' + id, root); return el ? num(el.value) : NaN; }
@@ -600,7 +606,7 @@ if (typeof document !== 'undefined') {
             fmt(projectedGrade(cur, wt, 100)) + '%.');
           else if (need0 <= 0) lines0.push('You have already secured your target grade, even with a score of 0.');
           else lines0.push('Letter grade needed: <strong>' + letterFor(need0) + '</strong>');
-          return resultBox(out, fmt(Math.max(0, need0)) + '% needed', lines0);
+          return resultBox(out, fmt(Math.max(0, need0)) + '% Needed', lines0);
         }
         if (!isFinite(wt) || wt <= 0 || wt > 100)
           return resultBox(out, 'Final weight must be above 0 and at most 100', ['Check the syllabus grading breakdown, never guess the weight.']);
@@ -625,7 +631,7 @@ if (typeof document !== 'undefined') {
         var pts = pointsFinalNeeded(v('adv-pointsEarned'), v('adv-finalPoints'), v('adv-totalPoints'), des);
         if (pts) adv.push('Points class: you need <strong>' + fmt(Math.max(0, pts.points), 1) + ' of ' + fmt(v('adv-finalPoints'), 0) + ' points (' + fmt(ceil1(Math.max(0, pts.percent)), 1) + '%)</strong>; the final is worth ' + fmt(pts.weight, 1) + '% of the course.');
         lines = lines.concat(adv);
-        resultBox(out, fmt(r.needed, 1) + '% needed', lines);
+        resultBox(out, fmt(r.needed, 1) + '% Needed', lines);
         var barW = Math.max(0, Math.min(100, r.neededRaw / 120 * 100));
         var letterRows = r.letters.map(function (l) {
           return '<tr><td>' + l.letter + ' (' + l.floor + '%+)</td><td>' +
@@ -817,7 +823,7 @@ if (typeof document !== 'undefined') {
         if(!isFinite(cur)||!isFinite(des)||!isFinite(wt)||wt<=0||wt>100) return resultBox(out,'Final weight must be above 0 and at most 100',['Check the syllabus grading breakdown.']);
         var banked=cur*(1-wt/100), needed=(des-banked)/(wt/100), floor=banked, ceiling=banked+mx*wt/100;
         var verdict=needed<=0?'Already secured':needed<=mx?'Reachable':'Out of reach';
-        resultBox(out, fmt(Math.max(0,needed),1)+'% needed', ['<strong>'+verdict+'</strong>. Banked points: '+fmt(banked,1)+'. Floor with 0: '+fmt(floor,1)+'% ('+letterFor(floor)+'). Ceiling with '+fmt(mx,0)+': '+fmt(ceiling,1)+'% ('+letterFor(ceiling)+').']);
+        resultBox(out, fmt(Math.max(0,needed),1)+'% Needed', ['<strong>'+verdict+'</strong>. Banked points: '+fmt(banked,1)+'. Floor with 0: '+fmt(floor,1)+'% ('+letterFor(floor)+'). Ceiling with '+fmt(mx,0)+': '+fmt(ceiling,1)+'% ('+letterFor(ceiling)+').']);
         var rows=[97,93,90,87,83,80,77,73,70,67,63,60].map(function(c){var n=(c-banked)/(wt/100);return '<tr><td>'+c+'%+</td><td>'+(n<=0?'Already secured':n>mx?'Out of reach ('+fmt(n,1)+'%)':fmt(n,1)+'%')+'</td></tr>';}).join('');
         var scen=[0,50,60,70,80,90,100].map(function(sc){var cg=banked+sc*wt/100;return '<tr><td>'+sc+'%</td><td>'+fmt(cg,1)+'%</td><td>'+letterFor(cg)+'</td></tr>';}).join('');
         extra.innerHTML='<h3>What every grade takes</h3><div class="table-wrap"><table class="data-table"><thead><tr><th>Course grade</th><th>Final score needed</th></tr></thead><tbody>'+rows+'</tbody></table></div><h3>Scenarios</h3><div class="table-wrap"><table class="data-table"><thead><tr><th>Final score</th><th>Course grade</th><th>Letter</th></tr></thead><tbody>'+scen+'</tbody></table></div>';
@@ -838,9 +844,9 @@ if (typeof document !== 'undefined') {
           return resultBox(out,fmt(cw/n,2)+'% effective weight',['Each of '+fmt(n,0)+' equal items in a '+fmt(cw,1)+'% category counts '+fmt(cw/n,2)+'% of the course.']);}
         if(!isFinite(cur)||!isFinite(score)||!isFinite(wt)||wt<0||wt>100) return resultBox(out,'Enter current grade, score and weight (0 to 100)',[]);
         if(mode==='neededWeight'){if(score===cur)return resultBox(out,'Score equals current grade',['No weight changes the grade.']);
-          var nw=(target-cur)/(score-cur)*100;return resultBox(out,fmt(nw,1)+'% weight needed',['To move from '+fmt(cur,1)+'% to '+fmt(target,1)+'% with a '+fmt(score,1)+'% score.']);}
+          var nw=(target-cur)/(score-cur)*100;return resultBox(out,fmt(nw,1)+'% Weight Needed',['To move from '+fmt(cur,1)+'% to '+fmt(target,1)+'% with a '+fmt(score,1)+'% score.']);}
         if(mode==='neededScore'){if(wt<=0)return resultBox(out,'Weight must be above 0',[]);
-          var ns=(target-cur*(1-wt/100))/(wt/100);return resultBox(out,fmt(ns,1)+'% score needed',['At '+fmt(wt,1)+'% weight to finish at '+fmt(target,1)+'%.']);}
+          var ns=(target-cur*(1-wt/100))/(wt/100);return resultBox(out,fmt(ns,1)+'% Score Needed',['At '+fmt(wt,1)+'% weight to finish at '+fmt(target,1)+'%.']);}
         var nw2=cur*(1-wt/100)+score*wt/100;
         resultBox(out,fmt(nw2,1)+'% new grade',['Move: '+fmt(nw2-cur,1)+' points · Contribution: '+fmt(score*wt/100,1)+' of '+fmt(wt,1)+' points · Letter: <strong>'+letterFor(nw2)+'</strong>']);
       },
