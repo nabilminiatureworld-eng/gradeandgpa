@@ -1314,3 +1314,74 @@ figure.chart.chart-right,figure.chart.chart-left{clear:both}
 .band-yellow .direct-answer h2,.band-yellow .direct-answer h3,
 .band-yellow details summary,.band-yellow .table-wrap th{color:#f6d77a}
 .signup h2,.kit-box h2,.email-box h2{margin-top:0}
+
+/* ===== FAQ purple hover (16 Dec, nabil): FAQ item turns purple on
+   hover/focus with gold question + light answer, 3D lift with yellow
+   shadow like the cards. Open state stays clearly marked. ===== */
+.band details{transition:background .25s ease,color .25s ease,
+ border-color .25s ease,transform .25s ease,box-shadow .25s ease}
+.band details summary{justify-content:space-between;gap:14px;list-style:none}
+.band details summary::-webkit-details-marker{display:none}
+.band details summary::after{content:"›";flex:0 0 auto;width:30px;height:30px;
+ display:flex;align-items:center;justify-content:center;border-radius:50%;
+ border:2px solid currentColor;font-size:20px;font-weight:800;line-height:1;
+ transition:transform .25s ease,background .25s ease,color .25s ease}
+.band details[open]{border-color:#ffd60a;border-width:2px;
+ box-shadow:8px 8px 0 #ffd60a,0 16px 32px rgba(8,0,36,.30)}
+.band details[open] summary::after{transform:rotate(90deg);
+ background:#ffd60a;color:#2a0a5e;border-color:#ffd60a}
+.band details:focus-within{background:linear-gradient(170deg,#4c1d95,#2a0a5e);
+ color:#f3efff;border-color:#ffd60a;transform:translate(-2px,-4px);
+ box-shadow:10px 11px 0 #ffd60a,0 22px 38px rgba(8,0,36,.34)}
+.band details:focus-within summary{color:#f6d77a}
+.band details:focus-within p,.band details:focus-within li,
+.band details:focus-within .note{color:#e9e2ff}
+.band details:focus-within a{color:#ffd60a;text-decoration:underline}
+.band details summary:focus-visible{outline:3px solid #ffd60a;outline-offset:3px;
+ border-radius:8px}
+@media(hover:hover) and (pointer:fine){
+ .band details:hover{background:linear-gradient(170deg,#4c1d95,#2a0a5e);
+  color:#f3efff;border-color:#ffd60a;transform:translate(-2px,-4px) rotate(-.3deg);
+  box-shadow:10px 11px 0 #ffd60a,0 22px 38px rgba(8,0,36,.34)}
+ .band details:hover summary{color:#f6d77a}
+ .band details:hover p,.band details:hover li,
+ .band details:hover .note{color:#e9e2ff}
+ .band details:hover a{color:#ffd60a;text-decoration:underline}
+}
+@media(prefers-reduced-motion:reduce){
+ .band details,.band details summary::after{transition:none}
+ .band details:hover,.band details:focus-within{transform:none}
+}
+@media print{
+ .band details{box-shadow:none!important;transform:none!important}
+}
+
+/* ===== Global empty-end fix (16 Dec, nabil): ONE content width
+   everywhere, aligned edges, no narrow column with empty right side
+   on any band or page type. Lists stay two balanced columns. ===== */
+.wrap,main .wrap,header.site .wrap,footer.site .wrap{max-width:1240px}
+.band,.home-carousel,.home-hero,.home-landing{
+ padding-left:max(16px,calc(50vw - 620px));
+ padding-right:max(16px,calc(50vw - 620px))}
+.carousel-layout{max-width:1240px}
+main p,main li,main h1,main h2,main h3,main h4,main h5,main h6,
+main .lede,main .reading,main .note,main .small,main .source-line,
+ol.steps li,ul.tight li,figure.chart figcaption,.landing-sub{
+ max-width:none}
+main ul:not(.related):not(.trust-strip):not(.side-links):not(.toc-list),
+main ol:not(.related):not(.toc-list){max-width:none}
+.band details,.band .table-wrap,.band table,.band .signup,.band .kit-box,
+.band .email-box,.band .feedback-box,.band .direct-answer,
+.band .tool-grid,.band .cluster-grid,.band .featured-grid,
+.band .related,.band .stat-grid{width:100%}
+figure.chart:not(.chart-right):not(.chart-left){width:100%}
+figure.chart svg{max-width:100%}
+/* Card grids stretch to the end: no empty cell at row end */
+.tool-grid,.cluster-grid,.featured-grid{
+ grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
+.related{grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+.stat-grid{grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
+@media(max-width:759px){
+ .tool-grid,.cluster-grid,.featured-grid,.related,.stat-grid{
+  grid-template-columns:1fr}
+}
