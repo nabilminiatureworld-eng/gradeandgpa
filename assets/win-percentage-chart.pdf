@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 2929 >>
+<< /Length 2671 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -49,27 +49,18 @@ BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 752 Td (Win Percentage Chart - Formula and the 14-6-2) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 732 Td (Example) Tj ET
-BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
-0.624 0.890 0.733 rg 44 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
-0.663 0.784 0.961 rg 150 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
-0.965 0.843 0.478 rg 256 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
-0.961 0.725 0.478 rg 362 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
-0.949 0.643 0.620 rg 468 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Win % [ties = half a win] = [wins + 0.5 x ties] / [wins+losses+ties] x 100.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (Preset 14-6-2: [14 + 1] / 22 = 15/22 = 68.2%, standings .682.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (No ties: win % = wins / [wins + losses] x 100. 90-72 = 55.6% [.556].) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (10-6-1 = 10.5/17 = 61.8% [.618]. .500 = as many wins as losses.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (Decimal form: percentage / 100, three decimals, leading zero dropped.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 638 Td (Win % [ties = half a win] = [wins + 0.5 x ties] / [wins+losses+ties] x 100.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 616 Td (Preset 14-6-2: [14 + 1] / 22 = 15/22 = 68.2%, standings .682.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (No ties: win % = wins / [wins + losses] x 100. 90-72 = 55.6% [.556].) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (10-6-1 = 10.5/17 = 61.8% [.618]. .500 = as many wins as losses.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (Decimal form: percentage / 100, three decimals, leading zero dropped.) Tj ET
+0.965 0.843 0.478 rg 44 501 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 506 Td (YOUR NUMBERS:) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (Notes: __________________________________) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
@@ -80,7 +71,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 3102 >>
+<< /Length 3730 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -119,19 +110,19 @@ stream
 BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 748 Td (Tie Rules by League - NFL, MLB and Soccer Points) Tj ET
-BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (WHOLE-LETTER GRADE SCALE) Tj ET
 0.624 0.890 0.733 rg 44 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90 and above) Tj ET
 0.663 0.784 0.961 rg 150 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80 to below 90) Tj ET
 0.965 0.843 0.478 rg 256 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70 to below 80) Tj ET
 0.961 0.725 0.478 rg 362 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60 to below 70) Tj ET
 0.949 0.643 0.620 rg 468 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
 BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
@@ -142,6 +133,13 @@ BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (14-6-2 soccer points: 44 of 66 po
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (vs 68.2% half-win % and 63.6% wins-over-all-matches.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (Games behind = [[leader W - your W] + [your L - leader L]] / 2.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (Sources checked 12 Dec 2026; see page for citations.) Tj ET
+0.965 0.843 0.478 rg 44 391 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 396 Td (YOUR NUMBERS:) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (Notes: __________________________________) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
@@ -164,13 +162,13 @@ xref
 0000000058 00000 n 
 0000000121 00000 n 
 0000000267 00000 n 
-0000003248 00000 n 
-0000003394 00000 n 
-0000006548 00000 n 
-0000006618 00000 n 
-0000006693 00000 n 
+0000002990 00000 n 
+0000003136 00000 n 
+0000006918 00000 n 
+0000006988 00000 n 
+0000007063 00000 n 
 trailer
 << /Size 10 /Root 1 0 R >>
 startxref
-6761
+7131
 %%EOF

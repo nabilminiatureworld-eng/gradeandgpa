@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 3315 >>
+<< /Length 3947 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -48,31 +48,38 @@ stream
 BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 748 Td (Grade Scale Chart - Plus/Minus, 10-Point and 7-Point) Tj ET
-BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (WHOLE-LETTER GRADE SCALE) Tj ET
 0.624 0.890 0.733 rg 44 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90 and above) Tj ET
 0.663 0.784 0.961 rg 150 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80 to below 90) Tj ET
 0.965 0.843 0.478 rg 256 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70 to below 80) Tj ET
 0.961 0.725 0.478 rg 362 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60 to below 70) Tj ET
 0.949 0.643 0.620 rg 468 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
 BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Plus/minus: A+ 97-100% [4.0], A 93-96% [4.0], A 90-92% [3.7], B+ 87-89% [3.3], B 83-86%) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td ([3.0], B 80-82% [2.7], C+ 77-79% [2.3], C 73-76% [2.0], C 70-72% [1.7], D+ 67-69% [1.3],) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (D 63-66% [1.0], D 60-62% [0.7], F below 60% [0.0].) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Plus/minus: A+ 97-100% [4.0], A 93-96% [4.0], A- 90-92% [3.7], B+ 87-89% [3.3], B 83-86%) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td ([3.0], B- 80-82% [2.7], C+ 77-79% [2.3], C 73-76% [2.0], C- 70-72% [1.7], D+ 67-69%) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td ([1.3], D 63-66% [1.0], D- 60-62% [0.7], F below 60% [0.0].) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (10-point: A 90-100% [4.0], B 80-89% [3.0], C 70-79% [2.0], D 60-69% [1.0], F below 60%) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td ([0.0].) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (7-point: A 93-100% [4.0], B 85-92% [3.0], C 77-84% [2.0], D 70-76% [1.0], F below 70%) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td ([0.0].) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (Example: 88% = B+ [3.3] plus/minus, B [3.0] 10-point, B [3.0] 7-point. 89.5% stays below) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (the 90% cutoff unless your school rounds first.) Tj ET
+0.965 0.843 0.478 rg 44 347 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 352 Td (YOUR NUMBERS:) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (Notes: __________________________________) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
@@ -83,7 +90,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 3238 >>
+<< /Length 3867 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -123,29 +130,36 @@ BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 752 Td (Same Percentage, Three Scales + GPA Scale Reporting) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 732 Td (Checklist) Tj ET
-BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (WHOLE-LETTER GRADE SCALE) Tj ET
 0.624 0.890 0.733 rg 44 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90 and above) Tj ET
 0.663 0.784 0.961 rg 150 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80 to below 90) Tj ET
 0.965 0.843 0.478 rg 256 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70 to below 80) Tj ET
 0.961 0.725 0.478 rg 362 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60 to below 70) Tj ET
 0.949 0.643 0.620 rg 468 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
 BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (92% = A [3.7] plus/minus, A [4.0] 10-point, B [3.0] 7-point. 69% = D+ [1.3] plus/minus,) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (92% = A- [3.7] plus/minus, A [4.0] 10-point, B [3.0] 7-point. 69% = D+ [1.3] plus/minus,) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (D [1.0] 10-point, F [0.0] 7-point.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Common App: select the scale your school uses, enter cumulative GPA exactly as on your) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (transcript, mark weighted or unweighted, report the weighted GPA if both exist, and) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (select none if your school has no cumulative GPA or an unlisted scale.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (Sources: NCES High School Transcript Studies handbook and Common App member support,) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (accessed 12 December 2026. Your school handbook or syllabus is the final authority.) Tj ET
+0.965 0.843 0.478 rg 44 391 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 396 Td (YOUR NUMBERS:) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (Notes: __________________________________) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
@@ -168,13 +182,13 @@ xref
 0000000058 00000 n 
 0000000121 00000 n 
 0000000267 00000 n 
-0000003634 00000 n 
-0000003780 00000 n 
-0000007070 00000 n 
-0000007140 00000 n 
-0000007215 00000 n 
+0000004266 00000 n 
+0000004412 00000 n 
+0000008331 00000 n 
+0000008401 00000 n 
+0000008476 00000 n 
 trailer
 << /Size 10 /Root 1 0 R >>
 startxref
-7283
+8544
 %%EOF

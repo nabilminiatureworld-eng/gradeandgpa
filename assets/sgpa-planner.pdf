@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 3207 >>
+<< /Length 2949 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -49,29 +49,20 @@ BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 752 Td (SGPA Planner - Semester Grade Point Average by) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 732 Td (Credits) Tj ET
-BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
-0.624 0.890 0.733 rg 44 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
-0.663 0.784 0.961 rg 150 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
-0.965 0.843 0.478 rg 256 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
-0.961 0.725 0.478 rg 362 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
-0.949 0.643 0.620 rg 468 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (SGPA = sum of [grade points x credits] / total credits, one semester, 10-point scale.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (Preset: Maths 9x4 + Physics 8x4 + Chemistry 9x3 + English 10x2 + CS 8x3) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (= 36 + 32 + 27 + 20 + 24 = 139 credit points / 16 credits = 8.69 SGPA.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (UGC grade points: O 10, A+ 9, A 8, B+ 7, B 6, C 5, P 4, F 0, Ab 0.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (Failed/absent: 0 points, credits still count. Non-credit courses: excluded.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (Simple average of preset points is 8.8 - wrong, because credits differ.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (Source: UGC Guidelines on Adoption of CBCS, accessed 12 Dec 2026.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 638 Td (SGPA = sum of [grade points x credits] / total credits, one semester, 10-point scale.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 616 Td (Preset: Maths 9x4 + Physics 8x4 + Chemistry 9x3 + English 10x2 + CS 8x3) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (= 36 + 32 + 27 + 20 + 24 = 139 credit points / 16 credits = 8.69 SGPA.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (UGC grade points: O 10, A+ 9, A 8, B+ 7, B 6, C 5, P 4, F 0, Ab 0.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (Failed/absent: 0 points, credits still count. Non-credit courses: excluded.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Simple average of preset points is 8.8 - wrong, because credits differ.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Source: UGC Guidelines on Adoption of CBCS, accessed 12 Dec 2026.) Tj ET
+0.965 0.843 0.478 rg 44 457 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 462 Td (YOUR NUMBERS:) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (Notes: __________________________________) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
@@ -82,7 +73,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 3173 >>
+<< /Length 2915 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -122,29 +113,20 @@ BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 752 Td (SGPA to CGPA and Percentage - Institution Rules) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 732 Td (Decide) Tj ET
-BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
-0.624 0.890 0.733 rg 44 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
-0.663 0.784 0.961 rg 150 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
-0.965 0.843 0.478 rg 256 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
-0.961 0.725 0.478 rg 362 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
-0.949 0.643 0.620 rg 468 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (CGPA = total credit points all semesters / total credits all semesters.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (Example: 8.0 over 20 credits + 9.0 over 24 credits = 376 / 44 = 8.55 CGPA.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Never average SGPAs unless every semester has identical credits.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Percentage: NO universal formula. For SGPA 8.69: x10 = 86.9%,) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td ([SGPA - 0.75] x 10 = 79.4%, x9.5 = 82.5% [CBSE school CGPA rule,) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (Circular 24, 28 May 2010 - not a university SGPA rule].) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (Use the formula printed by YOUR university, or ask for a conversion certificate.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 638 Td (CGPA = total credit points all semesters / total credits all semesters.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 616 Td (Example: 8.0 over 20 credits + 9.0 over 24 credits = 376 / 44 = 8.55 CGPA.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (Never average SGPAs unless every semester has identical credits.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Percentage: NO universal formula. For SGPA 8.69: x10 = 86.9%,) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td ([SGPA - 0.75] x 10 = 79.4%, x9.5 = 82.5% [CBSE school CGPA rule,) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Circular 24, 28 May 2010 - not a university SGPA rule].) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Use the formula printed by YOUR university, or ask for a conversion certificate.) Tj ET
+0.965 0.843 0.478 rg 44 457 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 462 Td (YOUR NUMBERS:) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (Notes: __________________________________) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
@@ -167,13 +149,13 @@ xref
 0000000058 00000 n 
 0000000121 00000 n 
 0000000267 00000 n 
-0000003526 00000 n 
-0000003672 00000 n 
-0000006897 00000 n 
-0000006967 00000 n 
-0000007042 00000 n 
+0000003268 00000 n 
+0000003414 00000 n 
+0000006381 00000 n 
+0000006451 00000 n 
+0000006526 00000 n 
 trailer
 << /Size 10 /Root 1 0 R >>
 startxref
-7110
+6594
 %%EOF

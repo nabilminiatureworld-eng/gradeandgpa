@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 4509 >>
+<< /Length 4555 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -48,19 +48,19 @@ stream
 BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 748 Td (College GPA Planner - GPAandGrade) Tj ET
-BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (WHOLE-LETTER GRADE SCALE) Tj ET
 0.624 0.890 0.733 rg 44 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90 and above) Tj ET
 0.663 0.784 0.961 rg 150 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80 to below 90) Tj ET
 0.965 0.843 0.478 rg 256 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70 to below 80) Tj ET
 0.961 0.725 0.478 rg 362 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60 to below 70) Tj ET
 0.949 0.643 0.620 rg 468 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
 BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
@@ -100,7 +100,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 1524 >>
+<< /Length 2106 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -140,6 +140,13 @@ BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 748 Td (College GPA Planner - GPAandGrade [continued]) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 660 Td ([144 + 47.4] / 59 = 3.24 cumulative GPA) Tj ET
+0.965 0.843 0.478 rg 44 611 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 616 Td (YOUR NUMBERS:) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Notes: __________________________________) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
@@ -150,7 +157,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 8 0 R /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> >>
 endobj
 8 0 obj
-<< /Length 3731 >>
+<< /Length 4359 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -189,19 +196,19 @@ stream
 BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 748 Td (SEMESTER WORKSHEET) Tj ET
-BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (WHOLE-LETTER GRADE SCALE) Tj ET
 0.624 0.890 0.733 rg 44 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90 and above) Tj ET
 0.663 0.784 0.961 rg 150 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80 to below 90) Tj ET
 0.965 0.843 0.478 rg 256 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70 to below 80) Tj ET
 0.961 0.725 0.478 rg 362 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60 to below 70) Tj ET
 0.949 0.643 0.620 rg 468 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
 BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
@@ -218,6 +225,13 @@ BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (Leave pass/fail, withdrawn [W] an
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (An F counts as 0.0 points and its credits stay in the denominator.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (Use GPA hours from your transcript for previous GPA, not total) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (earned or transfer credits.) Tj ET
+0.965 0.843 0.478 rg 44 259 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 264 Td (YOUR NUMBERS:) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 176 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td (Notes: __________________________________) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
@@ -228,7 +242,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> >>
 endobj
 10 0 obj
-<< /Length 3951 >>
+<< /Length 3997 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -267,19 +281,19 @@ stream
 BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 748 Td (TARGET AND SCHOLARSHIP-FLOOR PLANNER) Tj ET
-BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (WHOLE-LETTER GRADE SCALE) Tj ET
 0.624 0.890 0.733 rg 44 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90 and above) Tj ET
 0.663 0.784 0.961 rg 150 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80 to below 90) Tj ET
 0.965 0.843 0.478 rg 256 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70 to below 80) Tj ET
 0.961 0.725 0.478 rg 362 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60 to below 70) Tj ET
 0.949 0.643 0.620 rg 468 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
 BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
@@ -309,7 +323,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 12 0 R /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> >>
 endobj
 12 0 obj
-<< /Length 3784 >>
+<< /Length 4412 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -348,19 +362,19 @@ stream
 BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 748 Td (BENCHMARKS [source and date]) Tj ET
-BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (WHOLE-LETTER GRADE SCALE) Tj ET
 0.624 0.890 0.733 rg 44 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90 and above) Tj ET
 0.663 0.784 0.961 rg 150 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80 to below 90) Tj ET
 0.965 0.843 0.478 rg 256 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70 to below 80) Tj ET
 0.961 0.725 0.478 rg 362 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60 to below 70) Tj ET
 0.949 0.643 0.620 rg 468 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
 BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
@@ -378,6 +392,13 @@ BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (Probation commonly below a 2.0 cu
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (Your catalog, scholarship terms and registrar decide the) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (official numbers. This planner is an estimate, not a transcript.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (gpaandgrade.com/college-gpa-calculator/) Tj ET
+0.965 0.843 0.478 rg 44 237 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 242 Td (YOUR NUMBERS:) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 176 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 132 Td (Notes: __________________________________) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
@@ -400,19 +421,19 @@ xref
 0000000058 00000 n 
 0000000140 00000 n 
 0000000289 00000 n 
-0000004850 00000 n 
-0000004999 00000 n 
-0000006575 00000 n 
-0000006724 00000 n 
-0000010507 00000 n 
-0000010657 00000 n 
-0000014661 00000 n 
-0000014812 00000 n 
-0000018649 00000 n 
-0000018720 00000 n 
-0000018796 00000 n 
+0000004896 00000 n 
+0000005045 00000 n 
+0000007203 00000 n 
+0000007352 00000 n 
+0000011763 00000 n 
+0000011913 00000 n 
+0000015963 00000 n 
+0000016114 00000 n 
+0000020579 00000 n 
+0000020650 00000 n 
+0000020726 00000 n 
 trailer
 << /Size 16 /Root 1 0 R >>
 startxref
-18865
+20795
 %%EOF

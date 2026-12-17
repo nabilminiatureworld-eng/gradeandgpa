@@ -14,18 +14,18 @@
 - [AP Grade Calculator](https://gpaandgrade.com/ap-grade-calculator/): AP grade calculator: enter each AP, IB or Honors class percentage to see letter grades and weighted GPA. Class grade, not the AP exam score.
 - [Quarter Grade Calculator](https://gpaandgrade.com/quarter-grade-calculator/): Quarter grade calculator: enter category averages and teacher weights for your percentage and letter inside one nine-week quarter. Preset: 90.0%, an A-.
 - [GPA Calculator](https://gpaandgrade.com/gpa-calculator/): Free GPA calculator: add courses, grades and credits for weighted, unweighted and cumulative GPA on the 4.0 scale, plus a target planner. Instant, no sign-up.
-- [Cumulative GPA Calculator](https://gpaandgrade.com/cumulative-gpa-calculator/): Free cumulative GPA calculator: combine your previous GPA and credits with this term's courses for your new overall GPA, plus a target planner. No sign-up.
+- [Cumulative GPA Calculator](https://gpaandgrade.com/cumulative-gpa-calculator/): Free cumulative GPA calculator: combine your previous GPA and credits with this term's courses for your new overall GPA, with target examples. No sign-up.
 - [College GPA Calculator](https://gpaandgrade.com/college-gpa-calculator/): Free college GPA calculator: enter courses, grades and credit hours for semester and cumulative GPA on the 4.0 scale, plus a target planner. No sign-up.
 - [High School GPA Calculator](https://gpaandgrade.com/high-school-gpa-calculator/): High school GPA calculator: add classes, grades, credits and Honors or AP levels to see weighted and unweighted GPA side by side. Free, no sign-up.
 - [Weighted GPA Calculator](https://gpaandgrade.com/weighted-gpa-calculator/): Weighted GPA calculator: add Honors (+0.5) and AP/IB (+1.0) classes with credits to see weighted and unweighted GPA side by side. Free, no sign-up.
 - [Unweighted GPA Calculator](https://gpaandgrade.com/unweighted-gpa-calculator/): Unweighted GPA calculator on the plain 4.0 scale: enter classes, letter grades and credits. No Honors or AP bonus - the number colleges recalculate. Free.
-- [GPA to Percentage Calculator](https://gpaandgrade.com/gpa-to-percentage-calculator/): Convert GPA to percentage on 4.0, 4.3, 5.0 or 10.0 scales. Enter your GPA and get the equivalent percentage instantly, with conversion notes.
+- [GPA to Percentage Calculator](https://gpaandgrade.com/gpa-to-percentage-calculator/): Convert GPA to percentage on 4.0, 4.3 or 5.0 scales. Enter your GPA for the equivalent percentage, with conversion notes. CGPA has its own calculator.
 - [Letter Grade Calculator](https://gpaandgrade.com/letter-grade-calculator/): Free letter grade calculator: enter any percentage for its letter grade and GPA points. 85% is a B, 90% an A-. Full A to F chart, rounding rules, free PDF.
 - [Midterm Grade Calculator](https://gpaandgrade.com/midterm-grade-calculator/): Free midterm grade calculator: grade before the midterm, grade you want after it, and its weight. At 84% wanting 88% with a 25% midterm, you need 100%.
 - [Test Score Calculator](https://gpaandgrade.com/test-score-calculator/): Free test score calculator: enter points earned and points possible for your percentage, letter grade and points missed. 42 out of 50 is 84%, a B.
 - [Grade Average Calculator](https://gpaandgrade.com/grade-average-calculator/): Free grade average calculator: add equal percentage grades and divide by how many there are. 88, 92, 79, 95 and 84 average 87.6%, a B+. No weighting applied.
 - [Class Grade Calculator](https://gpaandgrade.com/class-grade-calculator/): Class grade calculator: enter homework, quizzes, tests, project and final with syllabus weights for your overall grade and letter. Example: 86.9%, a B.
-- [Exam Grade Calculator](https://gpaandgrade.com/exam-grade-calculator/): Free exam grade calculator for any upcoming exam: enter current grade, grade you want and exam weight. At 82% wanting 85% with a 20% exam, you need 97%.
+- [Exam Grade Calculator](https://gpaandgrade.com/exam-grade-calculator/): Exam grade calculator for any upcoming exam: enter current grade, grade you want and exam weight. At 82% wanting 85% with a 20% exam, you need 97%.
 - [Course Grade Calculator](https://gpaandgrade.com/course-grade-calculator/): Free course grade calculator: enter syllabus components and weights for your final course grade and letter. Assignments 90, midterm 78, final 84 = 84%, a B.
 - [Current Grade Calculator](https://gpaandgrade.com/current-grade-calculator/): Free current grade calculator: enter graded work and weights to see your grade so far. 95, 88, 81 and 86 on 65% of a course give 86.3%, a B.
 - [Honors GPA Calculator](https://gpaandgrade.com/honors-gpa-calculator/): Honors GPA calculator: add honors classes (+0.5 common bonus) with credits to see weighted and unweighted GPA side by side. Free, no sign-up.
@@ -76,13 +76,13 @@
 - [GAP Calculator](https://gpaandgrade.com/gap-calculator/): GAP calculator: enter hill pace and gradient for your grade adjusted pace (flat equivalent), uphill and downhill, min/mile and min/km. Free chart PDF.
 - [Percentage to GPA Calculator](https://gpaandgrade.com/percentage-to-gpa-calculator/): Percentage to GPA calculator: convert 93%, 85% or any percent to GPA points on the 4.0 scale, with letter grade, linear estimate and free chart PDF.
 - [Percentage to Grade Calculator](https://gpaandgrade.com/percentage-to-grade-calculator/): Percentage to grade calculator: enter any percent for its letter grade, GPA points and points to the next grade. 83% is a B. Free chart, no sign-up.
-- [Grade Calculators](https://gpaandgrade.com/grade-calculators/): Class grades by category weight, points or letter, plus what you need on the final exam.
-- [GPA Calculators](https://gpaandgrade.com/gpa-calculators/): Semester, cumulative, weighted and unweighted GPA for school and college, with conversions.
-- [Exam Score Calculators](https://gpaandgrade.com/exam-score-calculators/): Estimate AP, ACT, PSAT and IB scores from official scales. Estimates only, not affiliated with the exam boards.
-- [Percentage & Math Calculators](https://gpaandgrade.com/percentage-math-calculators/): Percentages, marks, averages and the maths students and teachers use every week.
-- [Teacher & Classroom](https://gpaandgrade.com/teacher-classroom-calculators/): Gradebooks, homework, quizzes, attendance and portal grade checks for teachers and students.
-- [School, Age & Sport](https://gpaandgrade.com/school-age-sport-calculators/): Age by grade, bowling scoring and grade adjusted pace.
-- [About GPA & Grade](https://gpaandgrade.com/about/): Free grade and GPA calculators for US students, teachers and parents, with formulas and worked examples on every page.
+- [Grade Calculators](https://gpaandgrade.com/grade-calculators/): Grade calculators: 29 free tools for class grades by category weight, points or letter, plus what you need on the final exam.
+- [GPA Calculators](https://gpaandgrade.com/gpa-calculators/): GPA calculators: 16 free tools for semester, cumulative, weighted and unweighted GPA for school and college, with conversions.
+- [Exam Score Calculators](https://gpaandgrade.com/exam-score-calculators/): Exam score calculators: 7 free tools to estimate AP, ACT, PSAT and IB scores from published scales. Estimates only, not affiliated.
+- [Percentage & Math Calculators](https://gpaandgrade.com/percentage-math-calculators/): Percentage and math calculators: 10 free tools for percentages, marks, averages and the math students and teachers use weekly.
+- [Teacher & Classroom](https://gpaandgrade.com/teacher-classroom-calculators/): Teacher and classroom calculators: 8 free tools for gradebooks, homework, quizzes, attendance and portal grade checks.
+- [School, Age & Sport](https://gpaandgrade.com/school-age-sport-calculators/): School, age and sport calculators: age by grade, bowling scoring and grade adjusted pace, free with worked examples.
+- [About GPA & Grade](https://gpaandgrade.com/about/): Free grade and GPA calculators for US students, teachers and parents, with formulas and worked examples on every tool page.
 - [Sources and data](https://gpaandgrade.com/sources/): Official sources behind GPAandGrade scales and data, with check dates.
 - [Affiliate disclosure](https://gpaandgrade.com/affiliate-disclosure/): How GPAandGrade makes money: ads, affiliate links, paid kits and sponsorship, always labelled.
 - [Contact](https://gpaandgrade.com/contact/): Contact GPAandGrade about corrections, sponsorship and service leads.

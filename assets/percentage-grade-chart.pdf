@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 3298 >>
+<< /Length 3931 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -49,30 +49,37 @@ BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 752 Td (Percentage Grade Chart - Score to Percentage and) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 732 Td (Letter) Tj ET
-BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (WHOLE-LETTER GRADE SCALE) Tj ET
 0.624 0.890 0.733 rg 44 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90 and above) Tj ET
 0.663 0.784 0.961 rg 150 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80 to below 90) Tj ET
 0.965 0.843 0.478 rg 256 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70 to below 80) Tj ET
 0.961 0.725 0.478 rg 362 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60 to below 70) Tj ET
 0.949 0.643 0.620 rg 468 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
 BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Formula: percentage grade = score you got / total possible score x 100. Example: 38 / 50) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (x 100 = 76% = C [12 points missed].) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Plus/minus scale: A+ 97-100%, A 93-96%, A 90-92%, B+ 87-89%, B 83-86%, B 80-82%, C+) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (77-79%, C 73-76%, C 70-72%, D+ 67-69%, D 63-66%, D 60-62%, F below 60%.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Plus/minus scale: A+ 97-100%, A 93-96%, A- 90-92%, B+ 87-89%, B 83-86%, B- 80-82%, C+) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (77-79%, C 73-76%, C- 70-72%, D+ 67-69%, D 63-66%, D- 60-62%, F below 60%.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (10-point scale: A 90-100%, B 80-89%, C 70-79%, D 60-69%, F below 60%. 7-point scale: A) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (93-100%, B 85-92%, C 77-84%, D 70-76%, F below 70%.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (Quick answers: 88% = B+, 85% = B, 78% = C+, 77% = C+, 75% = C, 68% = D+, 3/5 = 60% = D,) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (Quick answers: 88% = B+, 85% = B, 78% = C+, 77% = C+, 75% = C, 68% = D+, 3/5 = 60% = D-,) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (10/12 = 83.3% = B [plus/minus scale].) Tj ET
+0.965 0.843 0.478 rg 44 369 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 374 Td (YOUR NUMBERS:) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (Notes: __________________________________) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
@@ -83,7 +90,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 3336 >>
+<< /Length 3966 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -122,31 +129,38 @@ stream
 BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 748 Td (Points Needed and Common Mistakes) Tj ET
-BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (WHOLE-LETTER GRADE SCALE) Tj ET
 0.624 0.890 0.733 rg 44 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90 and above) Tj ET
 0.663 0.784 0.961 rg 150 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80 to below 90) Tj ET
 0.965 0.843 0.478 rg 256 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70 to below 80) Tj ET
 0.961 0.725 0.478 rg 362 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60 to below 70) Tj ET
 0.949 0.643 0.620 rg 468 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
 BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Points needed = target percentage / 100 x total possible, rounded up. Out of 50: A [90%]) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (needs 45, B+ [87%] needs 44, B [83%] needs 42, C+ [77%] needs 39, C [73%] needs 37, D) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td ([60%] needs 30.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Points needed = target percentage / 100 x total possible, rounded up. Out of 50: A-) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td ([90%] needs 45, B+ [87%] needs 44, B [83%] needs 42, C+ [77%] needs 39, C [73%] needs) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (37, D- [60%] needs 30.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Combine assignments by adding earned and possible separately: 8/10 + 15/20 = 23/30 =) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (76.7% [C]. Never average percentages from different-sized work.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (89.5% is a B+ unless your teacher rounds first. Bonus points can take a grade over 100%:) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (42/40 = 105%.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (Source: common US scale conventions checked 12 December 2026; NCES notes grading is not) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (standardised across schools. Your syllabus is the authority.) Tj ET
+0.965 0.843 0.478 rg 44 347 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 352 Td (YOUR NUMBERS:) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (________________________________________) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (Notes: __________________________________) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
@@ -169,13 +183,13 @@ xref
 0000000058 00000 n 
 0000000121 00000 n 
 0000000267 00000 n 
-0000003617 00000 n 
-0000003763 00000 n 
-0000007151 00000 n 
-0000007221 00000 n 
-0000007296 00000 n 
+0000004250 00000 n 
+0000004396 00000 n 
+0000008414 00000 n 
+0000008484 00000 n 
+0000008559 00000 n 
 trailer
 << /Size 10 /Root 1 0 R >>
 startxref
-7364
+8627
 %%EOF

@@ -167,11 +167,11 @@ function gpaCalc(courses) {
 }
 function gpaBand(gpa) {
   if (!isFinite(gpa)) return null;
-  if (gpa >= 3.7) return 'A- to A range (very strong)';
-  if (gpa >= 3.5) return 'B+ to A- range (strong)';
-  if (gpa >= 3.0) return 'B to B+ range (solid)';
-  if (gpa >= 2.5) return 'C+ to B- range (fair)';
-  if (gpa >= 2.0) return 'C to C+ range (good-standing zone at many colleges)';
+  if (gpa >= 3.7) return '3.70-4.00 band (very strong)';
+  if (gpa >= 3.5) return '3.50-3.69 band (strong)';
+  if (gpa >= 3.0) return '3.00-3.49 band (solid B range)';
+  if (gpa >= 2.5) return '2.50-2.99 band (fair range)';
+  if (gpa >= 2.0) return '2.00-2.49 band (good-standing zone at many colleges)';
   return 'Below C (academic probation risk at many colleges)';
 }
 function neededGpa(prevGpa, prevCredits, targetGpa, nextCredits) {
@@ -222,8 +222,8 @@ function sgpaCalc(subjects) {
 /* IB Diploma total: six subject grades 1-7 plus 0-3 TOK/EE bonus points. */
 function ibTotal(grades, bonus) {
   if (!Array.isArray(grades) || grades.length !== 6) return null;
-  for (var i = 0; i < 6; i++) if (!isFinite(grades[i]) || grades[i] < 1 || grades[i] > 7) return null;
-  if (!isFinite(bonus) || bonus < 0 || bonus > 3) return null;
+  for (var i = 0; i < 6; i++) if (!isFinite(grades[i]) || grades[i] < 1 || grades[i] > 7 || grades[i] % 1 !== 0) return null;
+  if (!isFinite(bonus) || bonus < 0 || bonus > 3 || bonus % 1 !== 0) return null;
   var subjects = grades.reduce(function (a, b) { return a + b; }, 0);
   return { subjects: subjects, bonus: bonus, total: subjects + bonus };
 }
@@ -267,7 +267,7 @@ function percentageDecrease(start, end) {
   return { decrease: (start - end) / Math.abs(start) * 100, difference: start - end };
 }
 function percentageOff(price, percent, taxPercent) {
-  if (!isFinite(price) || !isFinite(percent) || price < 0) return null;
+  if (!isFinite(price) || !isFinite(percent) || price < 0 || percent < 0 || percent > 100) return null;
   var savings = price * percent / 100, sale = price - savings;
   var tax = isFinite(taxPercent) && taxPercent > 0 ? sale * taxPercent / 100 : 0;
   return { savings: savings, salePrice: sale, tax: tax, total: sale + tax };
@@ -296,6 +296,8 @@ function gradeForAge(age) {
 }
 function actComposite(english, math, reading, science) {
   if (![english, math, reading].every(isFinite)) return null;
+  if ([english, math, reading].some(function (x) { return x < 1 || x > 36; })) return null;
+  if (isFinite(science) && science !== 0 && (science < 1 || science > 36)) return null;
   var avg = (english + math + reading) / 3;
   var four = isFinite(science) && science > 0 ? (english + math + reading + science) / 4 : null;
   return { average: avg, composite: Math.round(avg), fourSectionAverage: four,
@@ -462,7 +464,7 @@ if (typeof document !== 'undefined') {
         var sg = sgpaCalc(subjects);
         if (!sg) return resultBox(out, 'Enter grade points and credits', []);
         return resultBox(out, fmt(sg.sgpa) + ' SGPA', ['Total credits: ' + fmt(sg.credits, 1),
-          'On a 10-point scale. Percentage conversion varies by university (many multiply by 9.5).']);
+          'On a 10-point scale. Percentage conversion varies by university (use your university published formula; x9.5 is a CBSE school CGPA rule, not a university SGPA rule).']);
       }
       if (kind === 'powerschool') {
         var mode = $('#ps-mode', root).value;
@@ -731,8 +733,9 @@ if (typeof document !== 'undefined') {
         resultBox(out, letterFor(p), ['GPA points: ' + fmt(pointsForPercent(p), 1) + ' on a 4.0 scale']);
       },
       gpaPercent: function () {
-        var scale = num(s('scale')), pct = percentOf(v('gpa'), scale);
-        if (pct == null) return resultBox(out, 'Enter your GPA', []);
+        var scale = num(s('scale'));
+        if (!isFinite(v('gpa')) || v('gpa') < 0 || v('gpa') > scale) return resultBox(out, 'Enter a GPA from 0 to ' + fmt(scale, 1) + ' on that scale', []);
+        var pct = percentOf(v('gpa'), scale);
         resultBox(out, fmt(pct, 1) + '%', ['Based on a ' + fmt(scale, 1) + ' GPA scale. Schools convert GPA to percentage differently, so check your school policy for official conversions.']);
       },
       ibTotal: function () {
@@ -821,7 +824,7 @@ if (typeof document !== 'undefined') {
       },
       actScore: function () {
         var r = actComposite(v('english'), v('math'), v('reading'), v('science'));
-        if (!r) return resultBox(out, 'Enter your English, Math and Reading scores', []);
+        if (!r) return resultBox(out, 'Enter section scores from 1 to 36 (Science 0 if not taken)', []);
         var lines = ['Average of English, Math and Reading: ' + fmt(r.average)];
         if (r.fourSectionComposite != null) lines.push('Including Science (older four-section format), the composite would be ' + r.fourSectionComposite + '.');
         else lines.push('Science is optional and reported separately; leave it at 0 if you did not take it.');
@@ -887,6 +890,7 @@ if (typeof document !== 'undefined') {
         var g=v('gpa'); if(!isFinite(g)||g<0)return resultBox(out,'Enter a GPA from 0.0 to 4.0',[]);
         if(g>4)return resultBox(out,'Above 4.0 is weighted GPA',['Unweight it first: remove Honors and AP bonus points, then convert.']);
         var t=s('scale')==='thirds';
+        if(g===4)return resultBox(out,'A/A+ average',['A and A+ both carry 4.0 points, so a 4.0 GPA is the ceiling for both.']);
         var bands=[['A',4],['A-',t?3.67:3.7],['B+',t?3.33:3.3],['B',3],['B-',t?2.67:2.7],['C+',t?2.33:2.3],['C',2],['C-',t?1.67:1.7],['D+',t?1.33:1.3],['D',1],['D-',t?0.67:0.7],['F',0]];
         var sorted=bands.slice().sort(function(a,b){return Math.abs(g-a[1])-Math.abs(g-b[1]);});
         var tie=Math.abs(Math.abs(g-sorted[0][1])-Math.abs(g-sorted[1][1]))<1e-9;
@@ -965,6 +969,7 @@ if (typeof document !== 'undefined') {
         if(!isFinite(mult)||mult<=0)return resultBox(out,'Enter a custom multiplier above 0',[]);
         var pct=(cg-off)*mult, lines=['Rule: '+label+'. No universal CGPA to percentage formula exists; use your institution rule.'];
         if(isFinite(v('reversePercent')))lines.push('Reverse: '+fmt(v('reversePercent'),1)+'% is '+fmt(v('reversePercent')/mult+off,2)+' CGPA under the same rule.');
+        if(pct<0)return resultBox(out,'Below this rule usable range',['That CGPA is below the offset in '+label+', so the rule gives no usable percentage. Use your institution rule.']);
         resultBox(out,fmt(pct,2)+'%',lines);
       },
       apCalc: function () {
@@ -1034,7 +1039,7 @@ if (typeof document !== 'undefined') {
       },
       psatScore: function () {
         if(s('mode')==='exact'){var rw=v('rwScore'),ma=v('mathScore');
-          if(!isFinite(rw)||!isFinite(ma)||rw<160||rw>760||ma<160||ma>760)return resultBox(out,'Enter official section scores from 160 to 760',[]);
+          if(!isFinite(rw)||!isFinite(ma)||rw<160||rw>760||ma<160||ma>760||rw%10!==0||ma%10!==0)return resultBox(out,'Enter official section scores from 160 to 760, in 10-point steps',[]);
           return resultBox(out,'Total '+(rw+ma),['Selection Index: '+fmt((2*rw+ma)/10,0),'Exact from the section scores you entered.']);}
         var rc=v('rwCorrect'),mc=v('mathCorrect');
         if(!isFinite(rc)||!isFinite(mc)||rc<0||rc>54||mc<0||mc>44)return resultBox(out,'Enter Reading and Writing correct (0 to 54) and Math correct (0 to 44)',[]);
@@ -1093,8 +1098,8 @@ if (typeof document !== 'undefined') {
            'Energy cost '+fmt(cr,2)+' J/kg/m, '+fmt(cr/3.6,2)+'x flat cost (Minetti et al. 2002). Effort equivalence, not a holdable pace.']);
       },
       percentGpa: function () {
-        var p=v('percent');if(!isFinite(p))return resultBox(out,'Enter a percentage',[]);
-        var pts=pointsForPercent(p), linear=p/25;
+        var p=v('percent');if(!isFinite(p)||p<0)return resultBox(out,'Enter a percentage from 0 up',[]);
+        var pts=pointsForPercent(p), linear=Math.min(4,p/25);
         var head=s('method')==='linear'?fmt(linear,2)+' GPA (linear estimate)':fmt(pts,1)+' GPA points';
         resultBox(out,head,['Letter mapping: '+fmt(p,1)+'% = '+letterFor(p)+' = '+fmt(pts,1)+' GPA points.',
           'Linear estimate: '+fmt(linear,2)+' (labelled estimate, not an official conversion).']);

@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 3822 >>
+<< /Length 2982 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -49,36 +49,20 @@ BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 752 Td (GAP Gradient Chart - Grade Adjusted Pace -) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 732 Td (GPAandGrade) Tj ET
-BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
-0.624 0.890 0.733 rg 44 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
-0.663 0.784 0.961 rg 150 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
-0.965 0.843 0.478 rg 256 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
-0.961 0.725 0.478 rg 362 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
-0.949 0.643 0.620 rg 468 628 100 38 re f
-BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Minetti et al. [2002] energy-cost model. Estimate, not a) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (measurement. Not affiliated with Strava. Checked 12 Dec 2026.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (GRADIENT TABLE - GAP for hill pace 8:00 / 9:00 / 10:00 per mile) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (Gradient   Cost ratio   8:00/mi   9:00/mi   10:00/mi) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (+20%       2.50         3:12      3:36      4:00) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (+15%       2.06         3:53      4:22      4:51) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (+10%       1.66         4:50      5:26      6:02) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (+5%        1.30         6:09      6:55      7:41) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (0%         1.00         8:00      9:00      10:00) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (-5%        0.76         10:29     11:48     13:07) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (-10%       0.60         13:23     15:03     16:44) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (-15%       0.51         15:41     17:39     19:37) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (-20%       0.50         16:00     18:00     20:00) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (Steep-grade GAP is effort equivalence only, not a holdable pace.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 638 Td (Minetti et al. [2002] energy-cost model. Estimate, not a) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 616 Td (measurement. Not affiliated with Strava. Checked 12 Dec 2026.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (GRADIENT TABLE - GAP for hill pace 8:00 / 9:00 / 10:00 per mile) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (Gradient   Cost ratio   8:00/mi   9:00/mi   10:00/mi) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (+20%       2.50         3:12      3:36      4:00) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (+15%       2.06         3:53      4:22      4:51) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (+10%       1.66         4:50      5:26      6:02) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (+5%        1.30         6:09      6:55      7:41) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (0%         1.00         8:00      9:00      10:00) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (-5%        0.76         10:29     11:48     13:07) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (-10%       0.60         13:23     15:03     16:44) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (-15%       0.51         15:41     17:39     19:37) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (-20%       0.50         16:00     18:00     20:00) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (Steep-grade GAP is effort equivalence only, not a holdable pace.) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
@@ -89,7 +73,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 3995 >>
+<< /Length 4041 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -128,19 +112,19 @@ stream
 BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
 BT /F2 17 Tf 1 1 1 rg 44 748 Td (THE MODEL AND ITS LIMITS) Tj ET
-BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (GRADE SCALE) Tj ET
+BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (WHOLE-LETTER GRADE SCALE) Tj ET
 0.624 0.890 0.733 rg 44 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90-100) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 52 634 Td (90 and above) Tj ET
 0.663 0.784 0.961 rg 150 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 158 648 Td (B) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80-89) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 158 634 Td (80 to below 90) Tj ET
 0.965 0.843 0.478 rg 256 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 264 648 Td (C) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70-79) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 264 634 Td (70 to below 80) Tj ET
 0.961 0.725 0.478 rg 362 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 370 648 Td (D) Tj ET
-BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
+BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60 to below 70) Tj ET
 0.949 0.643 0.620 rg 468 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
 BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
@@ -184,13 +168,13 @@ xref
 0000000058 00000 n 
 0000000121 00000 n 
 0000000267 00000 n 
-0000004141 00000 n 
-0000004287 00000 n 
-0000008334 00000 n 
-0000008404 00000 n 
-0000008479 00000 n 
+0000003301 00000 n 
+0000003447 00000 n 
+0000007540 00000 n 
+0000007610 00000 n 
+0000007685 00000 n 
 trailer
 << /Size 10 /Root 1 0 R >>
 startxref
-8547
+7753
 %%EOF
