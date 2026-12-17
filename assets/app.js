@@ -409,6 +409,7 @@ if (typeof document !== 'undefined') {
       powerschool: ['Category', 'Grade (%) / points earned', 'Weight (%) / points possible'],
       homeGrade: ['Name', 'Grade (% or letter) / points earned', 'Weight (%) / points possible'],
       gpaPercent: ['Course', 'Grade (%)', 'Credits', 'Level'] }[kind];
+    if (cfg.labels) head = cfg.labels;
     root.innerHTML =
       (kind === 'powerschool' ? '<div class="field-grid"><label class="field"><span>Grading mode</span><select id="ps-mode" aria-label="Grading mode">' +
         '<option value="weighted">Category weighting</option><option value="points">Total points</option></select></label></div>' : '') +
@@ -446,9 +447,9 @@ if (typeof document !== 'undefined') {
         cells += '<td><input class="r-a" type="text" inputmode="decimal" value="' + (data[1] == null ? '' : data[1]) + '" aria-label="Category score percent or letter grade"></td>' +
                  '<td><input class="r-b" type="number" inputmode="decimal" step="any" min="0" value="' + (data[2] == null ? '' : data[2]) + '" aria-label="Category weight percent or points possible"></td>';
       } else {
-        var aLabel = kind === 'points' ? 'Points earned' : kind === 'sgpa' ? 'Grade points out of 10'
+        var aLabel = cfg.labels ? cfg.labels[1] : kind === 'points' ? 'Points earned' : kind === 'sgpa' ? 'Grade points out of 10'
           : kind === 'powerschool' ? 'Category score percent or points earned' : 'Category score percent';
-        var bLabel = kind === 'points' ? 'Points possible' : kind === 'sgpa' ? 'Subject credits'
+        var bLabel = cfg.labels ? cfg.labels[2] : kind === 'points' ? 'Points possible' : kind === 'sgpa' ? 'Subject credits'
           : kind === 'powerschool' ? 'Category weight percent or points possible' : 'Category weight percent';
         var aMax = kind === 'sgpa' ? ' max="10"' : '';
         var bMax = kind === 'weighted' ? ' max="100"' : '';
@@ -498,7 +499,7 @@ if (typeof document !== 'undefined') {
           add(b, psMode === 'points' ? 'Points possible' : 'Category weight', 0, psMode === 'points' ? null : 100,
               psMode === 'points' && isFinite(num(a && a.value)));
         } else if (kind === 'points') {
-          add(a, 'Points earned', 0, null); add(b, 'Points possible', 0, null, isFinite(num(a && a.value)));
+          add(a, cfg.labels ? cfg.labels[1] : 'Points earned', 0, null); add(b, cfg.labels ? cfg.labels[2] : 'Points possible', 0, null, isFinite(num(a && a.value)));
         } else if (kind === 'sgpa') {
           add(a, 'Grade points', 0, 10); add(b, 'Subject credits', 0, null, true);
         } else if (kind === 'average') {
@@ -584,9 +585,12 @@ if (typeof document !== 'undefined') {
           if (isFinite(e) && isFinite(p) && p > 0) { earned += e; possible += p; }
         });
         var pct = percentOf(earned, possible);
-        if (pct == null) return resultBox(out, 'Enter points earned and possible', []);
+        var unit = cfg.unit || 'points';
+        if (pct == null) return resultBox(out, 'Enter ' + (cfg.labels ? cfg.labels[1].toLowerCase() + ' and ' + cfg.labels[2].toLowerCase() : 'points earned and possible'), []);
         var plines2 = ['Letter grade: <strong>' + letterFor(pct) + '</strong>',
-          fmt(earned, 1) + ' of ' + fmt(possible, 1) + ' points'];
+          fmt(earned, 1) + ' of ' + fmt(possible, 1) + ' ' + unit];
+        var overRow = $$('tr', tbody).some(function (tr) { var e = num($('.r-a', tr).value), q = num($('.r-b', tr).value); return isFinite(e) && isFinite(q) && q > 0 && e > q; });
+        if (overRow) plines2.push('A row has more ' + unit + ' than its total. That is right only for extra credit; check for a typo.');
         if (pct > 100) plines2.push('Above 100% is extra credit; check for a typo.');
         return resultBox(out, fmt(pct) + '%', plines2);
       }
@@ -796,9 +800,11 @@ if (typeof document !== 'undefined') {
         var need = gradeNeeded(v('current'), v('desired'), v('remaining'));
         var proj = projectedGrade(v('current'), v('remaining'), v('expected'));
         if (need == null || proj == null) return resultBox(out, 'Enter your current grade and remaining weight', []);
-        resultBox(out, fmt(proj) + '% projected', [
+        var wlines = [
           'If you average ' + fmt(v('expected'), 1) + '% on the remaining work, your final grade will be ' + fmt(proj) + '% (' + letterFor(proj) + ').',
-          'To finish with ' + fmt(v('desired'), 1) + '%, you need to average ' + fmt(Math.max(0, need)) + '% on the remaining work.']);
+          'To finish with ' + fmt(v('desired'), 1) + '%, you need to average ' + fmt(Math.max(0, need)) + '% on the remaining work.'];
+        if (v('current') > 100 || v('expected') > 100 || proj > 100) wlines.push('A grade above 100% was entered. That is right only for extra credit; check for a typo.');
+        resultBox(out, fmt(proj) + '% projected', wlines);
       },
       easyGrader: function () {
         var total = v('total'), count = v('count'), mode = s('mode'), scale = s('scale');
@@ -862,6 +868,7 @@ if (typeof document !== 'undefined') {
         var pct = percentOf(v('earned'), v('possible'));
         if (pct == null) return resultBox(out, 'Enter points earned and points possible', []);
         var lines = ['Letter grade: <strong>' + letterFor(pct) + '</strong>'];
+        if (pct > 100) lines.push('Above 100% is extra credit; check whether your teacher caps it at 100%, and check for a typo.');
         if (isFinite(v('weight')) && v('weight') > 0)
           lines.push('This assignment adds ' + fmt(pct * v('weight') / 100) + ' percentage points to your course grade (out of ' + fmt(v('weight'), 1) + ' possible).');
         resultBox(out, fmt(pct, 1) + '%', lines);
@@ -891,6 +898,9 @@ if (typeof document !== 'undefined') {
         var lines = ['Subject points: ' + r.subjects + ' of 42', 'TOK / EE bonus points: ' + fmt(r.bonus, 0) + ' of 3'];
         lines.push(r.total >= 24 ? 'That is at or above the 24-point diploma minimum (other diploma conditions also apply).'
                                  : 'That is below the 24-point diploma minimum.');
+        if (grades.some(function (g) { return g === 1; })) lines.push('Warning: a grade 1 in any subject is a failing condition for the diploma, whatever the total.');
+        if (grades.filter(function (g) { return g === 2; }).length > 2) lines.push('Warning: more than two grade 2s is a failing condition for the diploma.');
+        if (grades.filter(function (g) { return g <= 3; }).length > 3) lines.push('Warning: more than three grades of 3 or below is a failing condition for the diploma.');
         resultBox(out, r.total + ' / 45', lines);
       },
       gradingScale: function () {
