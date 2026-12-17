@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 2949 >>
+<< /Length 2953 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -55,7 +55,7 @@ BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (= 36 + 32 + 27 + 20 + 24 = 139 cr
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (UGC grade points: O 10, A+ 9, A 8, B+ 7, B 6, C 5, P 4, F 0, Ab 0.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (Failed/absent: 0 points, credits still count. Non-credit courses: excluded.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Simple average of preset points is 8.8 - wrong, because credits differ.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Source: UGC Guidelines on Adoption of CBCS, accessed 12 Dec 2026.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Source: UGC Guidelines on Adoption of CBCS, accessed 17 Dec 2026.) Tj ET
 0.965 0.843 0.478 rg 44 457 26 4 re f
 BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 462 Td (YOUR NUMBERS:) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (________________________________________) Tj ET
@@ -66,14 +66,14 @@ BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (Notes: __________________________
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
-BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues/new   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 5 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 2915 >>
+<< /Length 2919 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -130,7 +130,7 @@ BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (Notes: __________________________
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
-BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues   |   gpaandgrade.com) Tj ET
+BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues/new   |   gpaandgrade.com) Tj ET
 endstream
 endobj
 7 0 obj
@@ -149,13 +149,13 @@ xref
 0000000058 00000 n 
 0000000121 00000 n 
 0000000267 00000 n 
-0000003268 00000 n 
-0000003414 00000 n 
-0000006381 00000 n 
-0000006451 00000 n 
-0000006526 00000 n 
+0000003272 00000 n 
+0000003418 00000 n 
+0000006389 00000 n 
+0000006459 00000 n 
+0000006534 00000 n 
 trailer
 << /Size 10 /Root 1 0 R >>
 startxref
-6594
+6602
 %%EOF

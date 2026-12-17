@@ -2,6 +2,10 @@
 /* GPAandGrade calculator engines. Pure maths first, DOM wiring second. */
 
 function num(v) { var n = parseFloat(v); return isFinite(n) ? n : NaN; }
+/* Central range check. max may be null where bonus/extra credit can pass
+   100 (e.g. 42/40 points, a current grade above 100); callers pass a real
+   max where the value is capped (weights, targets, GPA, ACT, ...). */
+function inRange(x, min, max) { return isFinite(x) && x >= min && (max == null || x <= max); }
 function fmt(n, d) { if (!isFinite(n)) return '–'; var t=n.toFixed(d == null ? 2 : d); return t.indexOf('.')>-1 ? t.replace(/0+$/,'').replace(/\.$/,'') : t; }
 
 function letterFor(p) {
@@ -14,21 +18,25 @@ var GRADE_POINTS = {'A+':4.0,'A':4.0,'A-':3.7,'B+':3.3,'B':3.0,'B-':2.7,'C+':2.3
 function pointsForPercent(p) { return GRADE_POINTS[letterFor(p)]; }
 
 function weightedAverage(rows) {
-  var sw = 0, s = 0;
-  rows.forEach(function (r) { if (isFinite(r.grade) && isFinite(r.weight) && r.weight > 0) { s += r.grade * r.weight; sw += r.weight; } });
-  return sw > 0 ? { average: s / sw, totalWeight: sw } : null;
+  var sw = 0, s = 0, invalid = false;
+  rows.forEach(function (r) {
+    if ((isFinite(r.grade) && r.grade < 0) || (isFinite(r.weight) && !inRange(r.weight, 0, 100))) invalid = true;
+    else if (isFinite(r.grade) && isFinite(r.weight) && r.weight > 0) { s += r.grade * r.weight; sw += r.weight; }
+  });
+  return !invalid && sw > 0 ? { average: s / sw, totalWeight: sw } : null;
 }
 function simpleAverage(values) {
+  if (values.some(function (x) { return isFinite(x) && x < 0; })) return null;
   var v = values.filter(isFinite);
   return v.length ? v.reduce(function (a, b) { return a + b; }, 0) / v.length : null;
 }
 /* Grade needed on a remaining assessment worth weight% to reach desired overall. */
 function gradeNeeded(current, desired, weight) {
-  if (![current, desired, weight].every(isFinite) || weight <= 0 || weight >= 100) return null;
+  if (!inRange(current, 0, null) || !inRange(desired, 0, 100) || !inRange(weight, 0, 100) || weight <= 0) return null;
   return (desired - current * (100 - weight) / 100) / (weight / 100);
 }
 function projectedGrade(current, remainingWeight, remainingScore) {
-  if (![current, remainingWeight, remainingScore].every(isFinite)) return null;
+  if (!inRange(current, 0, null) || !inRange(remainingWeight, 0, 100) || !inRange(remainingScore, 0, null)) return null;
   return current * (100 - remainingWeight) / 100 + remainingScore * remainingWeight / 100;
 }
 var LETTER_MIDPOINT = {'A+':98.5,'A':94.5,'A-':91,'B+':88,'B':84.5,'B-':81,'C+':78,'C':74.5,'C-':71,'D+':68,'D':64.5,'D-':61,'F':50};
@@ -44,13 +52,18 @@ function letterForFloors(p, floors) {
 }
 /* Homepage grade calculator: weighted (mixed % + letter) / points / letter modes + target planner. */
 function homeGradeCalc(rows, mode, target, remainingWeight, whatIfScore) {
-  var earned=0, possible=0, weighted=0, weights=0, contributions=[];
+  if (isFinite(target) && !inRange(target, 0, 100)) return null;
+  if (isFinite(remainingWeight) && !inRange(remainingWeight, 0, 100)) return null;
+  if (isFinite(whatIfScore) && whatIfScore < 0) return null;
+  var earned=0, possible=0, weighted=0, weights=0, contributions=[], invalid=false;
   rows.forEach(function(r){
     var a=gradeValue(r.grade), b=num(r.weight);
+    if ((isFinite(a) && a < 0) || (isFinite(b) && (b < 0 || (mode !== 'points' && b > 100)))) { invalid = true; return; }
     if (!isFinite(a) || !isFinite(b) || b<=0) return;
     if (mode==='points') { earned+=a; possible+=b; contributions.push({name:r.name||'', value:a/b*100, share:b}); }
     else { weighted+=a*b; weights+=b; contributions.push({name:r.name||'', value:a, share:b, points:a*b/100}); }
   });
+  if (invalid) return null;
   var average = mode==='points' ? percentOf(earned,possible) : (weights>0 ? weighted/weights : null);
   if (average==null) return null;
   var out={average:average, letter:letterFor(average), totalWeight:weights, earned:earned, possible:possible, contributions:contributions};
@@ -69,7 +82,10 @@ function ceil1(x) { return Math.ceil(x * 10 - 1e-9) / 10; }
 var LETTER_FLOORS = [['A+',97],['A',93],['A-',90],['B+',87],['B',83],['B-',80],['C+',77],['C',73],['C-',70],['D+',67],['D',63],['D-',60]];
 function finalGradeCalc(current, target, weight, opts) {
   opts = opts || {};
-  if (![current, target, weight].every(isFinite) || weight <= 0 || weight > 100) return null;
+  if (!inRange(current, 0, null) || !inRange(target, 0, 100) || !inRange(weight, 0, 100) || weight <= 0) return null;
+  if (isFinite(opts.expected) && opts.expected < 0) return null;
+  if (isFinite(opts.passGrade) && !inRange(opts.passGrade, 0, 100)) return null;
+  if (isFinite(opts.mustPass) && !inRange(opts.mustPass, 0, 100)) return null;
   var w = weight / 100, banked = current * (1 - w);
   var neededRaw = (target - banked) / w;
   var floor = banked, ceiling = banked + weight;
@@ -94,22 +110,22 @@ function finalGradeCalc(current, target, weight, opts) {
 }
 /* Final counts as extra tests inside a tests category. */
 function countsAsTestNeeded(current, target, testsAverage, testsWeight, testsTaken, countsAs) {
-  if (![current, target, testsAverage, testsWeight, testsTaken, countsAs].every(isFinite)) return null;
-  if (testsWeight <= 0 || testsTaken < 0 || countsAs <= 0) return null;
+  if (!inRange(current, 0, null) || !inRange(target, 0, 100) || !inRange(testsAverage, 0, null)) return null;
+  if (!inRange(testsWeight, 0, 100) || testsWeight <= 0 || !inRange(testsTaken, 0, null) || !inRange(countsAs, 0, null) || countsAs <= 0) return null;
   var share = testsWeight * countsAs / (testsTaken + countsAs) / 100;
   return share > 0 ? testsAverage + (target - current) / share : null;
 }
 /* Final replaces the lowest test (testsWeight is % of the pre-final grade). */
 function replaceLowestNeeded(current, target, weight, testsWeight, testCount, lowest) {
-  if (![current, target, weight, testsWeight, testCount, lowest].every(isFinite)) return null;
-  if (weight <= 0 || weight >= 100 || testsWeight <= 0 || testCount <= 0) return null;
+  if (!inRange(current, 0, null) || !inRange(target, 0, 100) || !inRange(lowest, 0, null)) return null;
+  if (!inRange(weight, 0, 100) || weight <= 0 || !inRange(testsWeight, 0, 100) || testsWeight <= 0 || !inRange(testCount, 0, null) || testCount <= 0) return null;
   var w = weight / 100, k = (testsWeight / 100) * (1 - w) / testCount;
   return (target - current * (1 - w) + k * lowest) / (w + k);
 }
 /* Points-based class: points still needed on the final. */
 function pointsFinalNeeded(earned, finalPoints, totalPoints, target) {
-  if (![earned, finalPoints, totalPoints, target].every(isFinite)) return null;
-  if (finalPoints <= 0 || totalPoints <= 0) return null;
+  if (!inRange(earned, 0, null) || !inRange(target, 0, 100)) return null;
+  if (!inRange(finalPoints, 0, null) || !inRange(totalPoints, 0, null) || finalPoints <= 0 || totalPoints <= 0 || finalPoints > totalPoints) return null;
   var pts = target / 100 * totalPoints - earned;
   return { points: pts, percent: pts / finalPoints * 100, weight: finalPoints / totalPoints * 100 };
 }
@@ -127,6 +143,9 @@ function letterForScale(pct, scale, custom) {
 }
 function easyGraderCalc(total, count, mode, scale, custom, roundUp) {
   if (![total, count].every(isFinite) || total <= 0 || total > 1000 || count < 0 || count > total) return null;
+  if (scale === 'custom' && (!custom || !inRange(custom.A, 0, 100) || !inRange(custom.B, 0, 100) ||
+      !inRange(custom.C, 0, 100) || !inRange(custom.D, 0, 100) ||
+      !(custom.A > custom.B && custom.B > custom.C && custom.C > custom.D))) return null;
   var wrong = mode === 'correct' ? total - count : count;
   var correct = total - wrong, pct = correct / total * 100;
   var letterPct = roundUp ? Math.round(pct) : pct;
@@ -151,19 +170,23 @@ function stackStats(percents) {
 }
 
 function percentOf(part, whole) {
-  if (!isFinite(part) || !isFinite(whole) || whole <= 0) return null;
+  /* part may pass whole where bonus points are intended (42/40); never below 0. */
+  if (!inRange(part, 0, null) || !isFinite(whole) || whole <= 0) return null;
   return part / whole * 100;
 }
 /* courses: {points, credits, bonus} -> {gpa, unweighted, credits, qualityPoints} */
 function gpaCalc(courses) {
-  var cr = 0, qp = 0, uqp = 0;
+  var cr = 0, qp = 0, uqp = 0, invalid = false;
   courses.forEach(function (c) {
-    if (isFinite(c.points) && isFinite(c.credits) && c.credits > 0) {
+    if ((isFinite(c.points) && !inRange(c.points, 0, 4)) ||
+        (isFinite(c.credits) && c.credits < 0) ||
+        (isFinite(c.bonus) && !inRange(c.bonus, 0, 1))) invalid = true;
+    else if (isFinite(c.points) && isFinite(c.credits) && c.credits > 0) {
       var bonus = isFinite(c.bonus) ? c.bonus : 0;
       cr += c.credits; qp += (c.points + (c.points > 0 ? bonus : 0)) * c.credits; uqp += c.points * c.credits;
     }
   });
-  return cr > 0 ? { gpa: qp / cr, unweighted: uqp / cr, credits: cr, qualityPoints: qp, unweightedQualityPoints: uqp } : null;
+  return !invalid && cr > 0 ? { gpa: qp / cr, unweighted: uqp / cr, credits: cr, qualityPoints: qp, unweightedQualityPoints: uqp } : null;
 }
 function gpaBand(gpa) {
   if (!isFinite(gpa)) return null;
@@ -175,12 +198,13 @@ function gpaBand(gpa) {
   return 'Below C (academic probation risk at many colleges)';
 }
 function neededGpa(prevGpa, prevCredits, targetGpa, nextCredits) {
-  if (![prevGpa, prevCredits, targetGpa, nextCredits].every(isFinite) || nextCredits <= 0 || prevCredits < 0) return null;
+  if (!inRange(prevGpa, 0, 5) || !inRange(targetGpa, 0, 5) || !inRange(prevCredits, 0, null) || !inRange(nextCredits, 0, null) || nextCredits <= 0) return null;
   return (targetGpa * (prevCredits + nextCredits) - prevGpa * prevCredits) / nextCredits;
 }
 function cumulativeGpa(prevGpa, prevCredits, courses) {
   var now = gpaCalc(courses);
-  if (!isFinite(prevGpa) || !isFinite(prevCredits) || prevCredits < 0) return null;
+  if (!inRange(prevGpa, 0, 5) || !inRange(prevCredits, 0, null)) return null;
+  if (!now && courses.some(function (c) { return (isFinite(c.points) && !inRange(c.points, 0, 4)) || (isFinite(c.credits) && c.credits < 0); })) return null;
   var cr = prevCredits + (now ? now.credits : 0);
   if (cr <= 0) return null;
   var qp = prevGpa * prevCredits + (now ? now.qualityPoints : 0);
@@ -188,21 +212,22 @@ function cumulativeGpa(prevGpa, prevCredits, courses) {
 }
 function curveScore(score, method, opts) {
   opts = opts || {};
-  if (!isFinite(score)) return null;
+  if (!inRange(score, 0, null)) return null;
   if (method === 'sqrt') return Math.min(100, 10 * Math.sqrt(Math.max(0, score)));
   if (method === 'linear') {
     if (!isFinite(opts.highest) || opts.highest <= 0) return null;
     return Math.min(100, score / opts.highest * 100);
   }
   if (method === 'shift') {
-    if (!isFinite(opts.classAverage) || !isFinite(opts.targetAverage)) return null;
+    if (!inRange(opts.classAverage, 0, null) || !inRange(opts.targetAverage, 0, 100)) return null;
     return Math.max(0, Math.min(100, score + (opts.targetAverage - opts.classAverage)));
   }
   return null;
 }
 /* Classes to attend in a row to reach target%, or classes that can be missed. */
 function attendance(attended, total, target) {
-  if (![attended, total, target].every(isFinite) || total <= 0 || attended < 0 || attended > total) return null;
+  if (!inRange(attended, 0, null) || !inRange(total, 0, null) || total <= 0 || attended > total) return null;
+  if (isFinite(target) && !inRange(target, 0, 100)) return null;
   var pct = attended / total * 100, need = null, canMiss = null;
   if (target > 0 && target < 100) {
     if (pct < target) need = Math.ceil((target * total - 100 * attended) / (100 - target));
@@ -213,11 +238,12 @@ function attendance(attended, total, target) {
 
 /* subjects: {points, credits} on a 10-point scale -> credit-weighted SGPA */
 function sgpaCalc(subjects) {
-  var cr = 0, qp = 0;
+  var cr = 0, qp = 0, invalid = false;
   subjects.forEach(function (x) {
-    if (isFinite(x.points) && isFinite(x.credits) && x.credits > 0) { cr += x.credits; qp += x.points * x.credits; }
+    if ((isFinite(x.points) && !inRange(x.points, 0, 10)) || (isFinite(x.credits) && x.credits < 0)) invalid = true;
+    else if (isFinite(x.points) && isFinite(x.credits) && x.credits > 0) { cr += x.credits; qp += x.points * x.credits; }
   });
-  return cr > 0 ? { sgpa: qp / cr, credits: cr } : null;
+  return !invalid && cr > 0 ? { sgpa: qp / cr, credits: cr } : null;
 }
 /* IB Diploma total: six subject grades 1-7 plus 0-3 TOK/EE bonus points. */
 function ibTotal(grades, bonus) {
@@ -247,7 +273,7 @@ function gradeScaleRows(type) {
           [77,79,'C+',2.3],[73,76,'C',2.0],[70,72,'C-',1.7],[67,69,'D+',1.3],[63,66,'D',1.0],[60,62,'D-',0.7],[0,59,'F',0.0]];
 }
 function gradeScaleLookup(percent, type) {
-  if (!isFinite(percent)) return null;
+  if (!inRange(percent, 0, null)) return null;
   var rows = gradeScaleRows(type);
   for (var i = 0; i < rows.length; i++) if (percent >= rows[i][0]) return { letter: rows[i][2], points: rows[i][3], range: rows[i] };
   return { letter: 'F', points: 0, range: rows[rows.length - 1] };
@@ -267,7 +293,8 @@ function percentageDecrease(start, end) {
   return { decrease: (start - end) / Math.abs(start) * 100, difference: start - end };
 }
 function percentageOff(price, percent, taxPercent) {
-  if (!isFinite(price) || !isFinite(percent) || price < 0 || percent < 0 || percent > 100) return null;
+  if (!inRange(price, 0, null) || !inRange(percent, 0, 100)) return null;
+  if (isFinite(taxPercent) && !inRange(taxPercent, 0, 100)) return null;
   var savings = price * percent / 100, sale = price - savings;
   var tax = isFinite(taxPercent) && taxPercent > 0 ? sale * taxPercent / 100 : 0;
   return { savings: savings, salePrice: sale, tax: tax, total: sale + tax };
@@ -286,7 +313,7 @@ function zScoreCalc(x, mean, sd) {
 }
 /* Typical US grade for age on the school cutoff date (around Sept 1). */
 function gradeForAge(age) {
-  if (!isFinite(age) || age < 0) return null;
+  if (!inRange(age, 0, 120)) return null;
   var a = Math.floor(age);
   if (a < 5) return { grade: 'Preschool / pre-K', age: a };
   if (a === 5) return { grade: 'Kindergarten', age: a };
@@ -312,7 +339,7 @@ function winPercentage(wins, losses, ties, tiesHalf) {
 }
 
 if (typeof module !== 'undefined' && module.exports) {
-  module.exports = { letterFor: letterFor, letterForFloors: letterForFloors, homeGradeCalc: homeGradeCalc, gradeValue: gradeValue, pointsForPercent: pointsForPercent, weightedAverage: weightedAverage,
+  module.exports = { inRange: inRange, letterFor: letterFor, letterForFloors: letterForFloors, homeGradeCalc: homeGradeCalc, gradeValue: gradeValue, pointsForPercent: pointsForPercent, weightedAverage: weightedAverage,
     simpleAverage: simpleAverage, gradeNeeded: gradeNeeded, projectedGrade: projectedGrade,
     percentOf: percentOf, gpaCalc: gpaCalc, cumulativeGpa: cumulativeGpa, neededGpa: neededGpa, curveScore: curveScore, attendance: attendance,
     sgpaCalc: sgpaCalc, ibTotal: ibTotal, gradingScaleRows: gradingScaleRows,
@@ -337,8 +364,33 @@ if (typeof document !== 'undefined') {
     el.classList.add('show');
   }
   function field(label, id, value, attrs) {
-    return '<label class="field"><span>' + label + '</span><input id="' + id + '" type="number" inputmode="decimal" step="any" value="' +
+    return '<label class="field"><span>' + label + '</span><input id="' + id + '" type="number" inputmode="decimal" step="any" aria-label="' +
+      label.replace(/"/g, '&quot;') + '" value="' +
       (value == null ? '' : value) + '" ' + (attrs || '') + '></label>';
+  }
+  /* Central validation: checks are [element, value, label, min, max, minExclusive].
+     Blank (NaN) values are left to each calculator's "enter ..." message; a
+     filled value outside its range gets one clear message and aria-invalid. */
+  function rangeMessage(value, label, min, max, minExclusive) {
+    if (!isFinite(value)) return null;
+    if (value < min || (minExclusive && value === min) || (max != null && value > max)) {
+      var low = minExclusive ? 'above ' + min : min + ' or more';
+      return label + ' must be ' + low + (max != null ? ' and at most ' + max : '') + '.';
+    }
+    return null;
+  }
+  function firstRangeError(checks) {
+    var first = null;
+    checks.forEach(function (c) {
+      var msg = rangeMessage(c[1], c[2], c[3], c[4], c[5]);
+      if (c[0]) { if (msg) c[0].setAttribute('aria-invalid', 'true'); else c[0].removeAttribute('aria-invalid'); }
+      if (msg && !first) first = msg;
+    });
+    return first;
+  }
+  function showInvalid(out, msg, extra) {
+    if (extra) extra.innerHTML = '';
+    return resultBox(out, msg, ['Fix that value and the result will update.']);
   }
 
   var LETTERS = Object.keys(GRADE_POINTS);
@@ -357,9 +409,9 @@ if (typeof document !== 'undefined') {
       homeGrade: ['Name', 'Grade (% or letter) / points earned', 'Weight (%) / points possible'],
       gpaPercent: ['Course', 'Grade (%)', 'Credits', 'Level'] }[kind];
     root.innerHTML =
-      (kind === 'powerschool' ? '<div class="field-grid"><label class="field"><span>Grading mode</span><select id="ps-mode">' +
+      (kind === 'powerschool' ? '<div class="field-grid"><label class="field"><span>Grading mode</span><select id="ps-mode" aria-label="Grading mode">' +
         '<option value="weighted">Category weighting</option><option value="points">Total points</option></select></label></div>' : '') +
-      (kind === 'homeGrade' ? '<div class="field-grid"><label class="field"><span>Grading mode</span><select id="home-mode">' +
+      (kind === 'homeGrade' ? '<div class="field-grid"><label class="field"><span>Grading mode</span><select id="home-mode" aria-label="Grading mode">' +
         '<option value="weighted">Weighted categories (%)</option><option value="points">Total points</option><option value="letter">Letter grades with weights</option></select></label></div>' +
         '<div class="field-grid">' + field('Target overall grade % (optional)','homeTarget',(cfg.homeDefaults||{}).target) + field('Remaining weight % (optional)','homeRemaining',(cfg.homeDefaults||{}).remaining) + field('What-if score on remaining work % (optional)','homeWhatIf',(cfg.homeDefaults||{}).whatIf) + '</div>' + '<details class="scale-edit"><summary>Your school grade scale (optional)</summary><div class="field-grid">' + field('A starts at %','scaleA',90) + field('B starts at %','scaleB',80) + field('C starts at %','scaleC',70) + field('D starts at %','scaleD',60) + '</div><p class="note">Leave as 90/80/70/60 for the common scale, or enter your syllabus cut-offs. Mixed rows work too: type 92 in one row and B+ in another.</p></details>' : '') +
       (cfg.prev ? '<div class="field-grid">' + field('Previous GPA', 'prevGpa', cfg.prev[0]) + field('Previous credits', 'prevCredits', cfg.prev[1]) + '</div>' : '') +
@@ -373,27 +425,37 @@ if (typeof document !== 'undefined') {
     function addRow(data) {
       data = data || {};
       var tr = document.createElement('tr');
-      var cells = '<td><input class="r-name" type="text" value="' + (data[0] || '') + '" aria-label="Name"></td>';
+      var nameLabel = (kind === 'gpa' || kind === 'gpaPercent') ? 'Course name'
+        : kind === 'sgpa' ? 'Subject name'
+        : kind === 'average' ? 'Assessment name' : 'Category name';
+      var cells = '<td><input class="r-name" type="text" value="' + (data[0] || '') + '" aria-label="' + nameLabel + '"></td>';
       if (kind === 'gpa') {
-        cells += '<td><select class="r-grade" aria-label="Letter grade">' + letterOptions(data[1] || 'A') + (cfg.allowPW ? '<option>P</option><option>W</option>' : '') + '</select></td>';
-        if (!cfg.noCredits) cells += '<td><input class="r-credits" type="number" inputmode="decimal" step="any" value="' + (data[2] == null ? 3 : data[2]) + '" aria-label="Credits"></td>';
+        cells += '<td><select class="r-grade" aria-label="Course grade">' + letterOptions(data[1] || 'A') + (cfg.allowPW ? '<option>P</option><option>W</option>' : '') + '</select></td>';
+        if (!cfg.noCredits) cells += '<td><input class="r-credits" type="number" inputmode="decimal" step="any" min="0" value="' + (data[2] == null ? 3 : data[2]) + '" aria-label="Course credits"></td>';
         if (cfg.levels) cells += '<td><select class="r-level" aria-label="Course level">' +
           ['Regular', 'Honors', 'AP / IB'].map(function (l) { return '<option' + (l === data[3] ? ' selected' : '') + '>' + l + '</option>'; }).join('') + '</select></td>';
       } else if (kind === 'average') {
-        cells += '<td><input class="r-grade" type="number" inputmode="decimal" step="any" value="' + (data[1] == null ? '' : data[1]) + '" aria-label="Grade percent"></td>';
+        cells += '<td><input class="r-grade" type="number" inputmode="decimal" step="any" min="0" value="' + (data[1] == null ? '' : data[1]) + '" aria-label="Grade percent"></td>';
       } else if (kind === 'gpaPercent') {
-        cells += '<td><input class="r-grade" type="number" inputmode="decimal" step="any" value="' + (data[1] == null ? '' : data[1]) + '" aria-label="Grade percent"></td>' +
-                 '<td><input class="r-credits" type="number" inputmode="decimal" step="any" value="' + (data[2] == null ? 1 : data[2]) + '" aria-label="Credits"></td>' +
+        cells += '<td><input class="r-grade" type="number" inputmode="decimal" step="any" min="0" value="' + (data[1] == null ? '' : data[1]) + '" aria-label="Course grade percent"></td>' +
+                 '<td><input class="r-credits" type="number" inputmode="decimal" step="any" min="0" value="' + (data[2] == null ? 1 : data[2]) + '" aria-label="Course credits"></td>' +
                  '<td><select class="r-level" aria-label="Course level">' +
           ['Regular', 'Honors', 'AP / IB'].map(function (l) { return '<option' + (l === data[3] ? ' selected' : '') + '>' + l + '</option>'; }).join('') + '</select></td>';
       } else if (kind === 'homeGrade') {
-        cells += '<td><input class="r-a" type="text" inputmode="decimal" value="' + (data[1] == null ? '' : data[1]) + '" aria-label="Grade"></td>' +
-                 '<td><input class="r-b" type="number" inputmode="decimal" step="any" value="' + (data[2] == null ? '' : data[2]) + '" aria-label="Weight or points possible"></td>';
+        cells += '<td><input class="r-a" type="text" inputmode="decimal" value="' + (data[1] == null ? '' : data[1]) + '" aria-label="Category score percent or letter grade"></td>' +
+                 '<td><input class="r-b" type="number" inputmode="decimal" step="any" min="0" value="' + (data[2] == null ? '' : data[2]) + '" aria-label="Category weight percent or points possible"></td>';
       } else {
-        cells += '<td><input class="r-a" type="number" inputmode="decimal" step="any" value="' + (data[1] == null ? '' : data[1]) + '"></td>' +
-                 '<td><input class="r-b" type="number" inputmode="decimal" step="any" value="' + (data[2] == null ? '' : data[2]) + '"></td>';
+        var aLabel = kind === 'points' ? 'Points earned' : kind === 'sgpa' ? 'Grade points out of 10'
+          : kind === 'powerschool' ? 'Category score percent or points earned' : 'Category score percent';
+        var bLabel = kind === 'points' ? 'Points possible' : kind === 'sgpa' ? 'Subject credits'
+          : kind === 'powerschool' ? 'Category weight percent or points possible' : 'Category weight percent';
+        var aMax = kind === 'sgpa' ? ' max="10"' : '';
+        var bMax = kind === 'weighted' ? ' max="100"' : '';
+        cells += '<td><input class="r-a" type="number" inputmode="decimal" step="any" min="0"' + aMax + ' value="' + (data[1] == null ? '' : data[1]) + '" aria-label="' + aLabel + '"></td>' +
+                 '<td><input class="r-b" type="number" inputmode="decimal" step="any" min="0"' + bMax + ' value="' + (data[2] == null ? '' : data[2]) + '" aria-label="' + bLabel + '"></td>';
       }
-      cells += '<td><button type="button" class="row-remove" aria-label="Remove row">&times;</button></td>';
+      cells += '<td><button type="button" class="row-remove" aria-label="Remove ' +
+        ((kind === 'gpa' || kind === 'gpaPercent') ? 'course' : kind === 'sgpa' ? 'subject' : 'category') + ' row">&times;</button></td>';
       tr.innerHTML = cells;
       tbody.appendChild(tr);
       $('.row-remove', tr).addEventListener('click', function () { tr.remove(); calc(); });
@@ -415,7 +477,68 @@ if (typeof document !== 'undefined') {
           name: $('.r-name', tr).value, grade: $('.r-grade', tr).value, level: lvl ? lvl.value : 'Regular' };
       });
     }
+    function validateRows() {
+      var checks = [], textError = null, textErrorEl = null;
+      function add(el, label, min, max, excl) { if (el) checks.push([el, num(el.value), label, min, max, excl]); }
+      $$('tr', tbody).forEach(function (tr) {
+        var a = $('.r-a', tr), b = $('.r-b', tr), grade = $('.r-grade', tr), credits = $('.r-credits', tr);
+        if (kind === 'homeGrade') {
+          var mode = $('#home-mode', root).value;
+          if (a && a.value.trim() !== '' && !isFinite(gradeValue(a.value)))
+            textErrorEl = a, textError = 'Each grade must be a percentage or a letter grade (A+ to F).';
+          else if (a) checks.push([a, gradeValue(a.value), 'Category score', 0, null]);
+          add(b, mode === 'points' ? 'Points possible' : 'Category weight', 0, mode === 'points' ? null : 100,
+              mode === 'points' && isFinite(gradeValue(a && a.value)));
+        } else if (kind === 'weighted') {
+          add(a, 'Category score', 0, null); add(b, 'Category weight', 0, 100);
+        } else if (kind === 'powerschool') {
+          var psMode = $('#ps-mode', root).value;
+          add(a, psMode === 'points' ? 'Points earned' : 'Category score', 0, null);
+          add(b, psMode === 'points' ? 'Points possible' : 'Category weight', 0, psMode === 'points' ? null : 100,
+              psMode === 'points' && isFinite(num(a && a.value)));
+        } else if (kind === 'points') {
+          add(a, 'Points earned', 0, null); add(b, 'Points possible', 0, null, isFinite(num(a && a.value)));
+        } else if (kind === 'sgpa') {
+          add(a, 'Grade points', 0, 10); add(b, 'Subject credits', 0, null, true);
+        } else if (kind === 'average') {
+          add(grade, 'Grade', 0, null);
+        } else if (kind === 'gpaPercent') {
+          add(grade, 'Course grade', 0, null); add(credits, 'Course credits', 0, null, true);
+        } else if (kind === 'gpa') {
+          add(credits, 'Course credits', 0, null, true);
+        }
+      });
+      if (kind === 'homeGrade') {
+        add($('#homeTarget', root), 'Target overall grade', 0, 100);
+        add($('#homeRemaining', root), 'Remaining weight', 0, 100);
+        add($('#homeWhatIf', root), 'What-if score', 0, null);
+        ['scaleA', 'scaleB', 'scaleC', 'scaleD'].forEach(function (id) {
+          add($('#' + id, root), 'Grade scale cut-off', 0, 100);
+        });
+      }
+      if (cfg.prev) {
+        add($('#prevGpa', root), 'Previous GPA', 0, 5);
+        add($('#prevCredits', root), 'Previous credits', 0, null);
+      }
+      if (cfg.planner) {
+        add($('#planPrevGpa', root), 'Previous GPA', 0, 5);
+        add($('#planPrevCredits', root), 'Previous credits', 0, null);
+        add($('#planTarget', root), 'Target GPA', 0, 5);
+        add($('#planNextCredits', root), 'Credits next term', 0, null, true);
+      }
+      var msg = firstRangeError(checks);
+      if (textError) { if (textErrorEl) textErrorEl.setAttribute('aria-invalid', 'true'); return textError; }
+      if (msg) return msg;
+      if (kind === 'homeGrade') {
+        var floors = ['scaleA', 'scaleB', 'scaleC', 'scaleD'].map(function (id) { return num($('#' + id, root).value); });
+        if (floors.every(isFinite) && !(floors[0] > floors[1] && floors[1] > floors[2] && floors[2] > floors[3]))
+          return 'Grade scale cut-offs must go down from A to D (for example 90, 80, 70, 60).';
+      }
+      return null;
+    }
     function calc() {
+      var invalidMsg = validateRows();
+      if (invalidMsg) return showInvalid(out, invalidMsg);
       if (kind === 'homeGrade') {
         var mode = $('#home-mode', root).value;
         var hrows = $$('tr', tbody).map(function (tr) { return { name: $('.r-name', tr).value, grade: $('.r-a', tr).value, weight: num($('.r-b', tr).value) }; });
@@ -532,7 +655,7 @@ if (typeof document !== 'undefined') {
     $('.add-row', root).addEventListener('click', function () { addRow(); calc(); });
     $('.reset-rows', root).addEventListener('click', function () { tbody.innerHTML = ''; addRow(); calc(); var ex = document.querySelector('.example-pill'); if (ex) ex.remove(); });
     if (kind === 'powerschool') $('#ps-mode', root).addEventListener('input', calc);
-    if (kind === 'homeGrade') ['home-mode','homeTarget','homeRemaining','homeWhatIf'].forEach(function(id){ $('#'+id, root).addEventListener('input', calc); });
+    if (kind === 'homeGrade') ['home-mode','homeTarget','homeRemaining','homeWhatIf','scaleA','scaleB','scaleC','scaleD'].forEach(function(id){ $('#'+id, root).addEventListener('input', calc); });
     if (cfg.prev) ['prevGpa', 'prevCredits'].forEach(function (id) { $('#' + id, root).addEventListener('input', calc); });
     if (cfg.planner) ['planPrevGpa', 'planPrevCredits', 'planTarget', 'planNextCredits'].forEach(function (id) { $('#' + id, root).addEventListener('input', calc); });
     (cfg.rows || []).forEach(addRow);
@@ -544,10 +667,10 @@ if (typeof document !== 'undefined') {
     var html = '<div class="field-grid">';
     cfg.fields.forEach(function (f) {
       if (f.type === 'select') {
-        html += '<label class="field"><span>' + f.label + '</span><select id="f-' + f.id + '">' +
+        html += '<label class="field"><span>' + f.label + '</span><select id="f-' + f.id + '" aria-label="' + f.label.replace(/"/g, '&quot;') + '">' +
           f.options.map(function (o) { return '<option value="' + o[0] + '"' + (o[0] === f.value ? ' selected' : '') + '>' + o[1] + '</option>'; }).join('') + '</select></label>';
       } else if (f.type === 'text') {
-        html += '<label class="field"><span>' + f.label + '</span><input id="f-' + f.id + '" type="text" value="' + (f.value == null ? '' : f.value) + '"></label>';
+        html += '<label class="field"><span>' + f.label + '</span><input id="f-' + f.id + '" type="text" aria-label="' + f.label.replace(/"/g, '&quot;') + '" value="' + (f.value == null ? '' : f.value) + '"></label>';
       } else {
         html += field(f.label, 'f-' + f.id, f.value);
       }
@@ -595,8 +718,9 @@ if (typeof document !== 'undefined') {
     html += (isFinalPack ? '' : '<div class="result" aria-live="polite"></div>') + '<div class="calc-extra"></div>';
     root.innerHTML = html;
     var out = $('.result', root), extra = $('.calc-extra', root);
-    function v(id) { var el = $('#f-' + id, root); return el ? num(el.value) : NaN; }
-    function s(id) { var el = $('#f-' + id, root); return el ? el.value : ''; }
+    function elFor(id) { return $('#f-' + id, root) || $('#' + id, root); }
+    function v(id) { var el = elFor(id); return el ? num(el.value) : NaN; }
+    function s(id) { var el = elFor(id); return el ? el.value : ''; }
 
     var engines = {
       needed: function () {
@@ -612,7 +736,7 @@ if (typeof document !== 'undefined') {
           return resultBox(out, fmt(Math.max(0, need0)) + '% Needed', lines0);
         }
         if (!isFinite(wt) || wt <= 0 || wt > 100)
-          return resultBox(out, 'Final weight must be above 0 and at most 100', ['Check the syllabus grading breakdown, never guess the weight.']);
+          return resultBox(out, 'Enter your current grade, target and final weight', ['Check the syllabus grading breakdown, never guess the weight.']);
         var r = finalGradeCalc(cur, des, wt, { expected: v('expected'), passGrade: v('passGrade'), mustPass: v('mustPass') });
         if (!r) return resultBox(out, 'Enter your current grade, target and final weight', []);
         var lines = ['<strong>' + r.verdict + '</strong>, banked so far: ' + fmt(r.banked, 1) + ' points (' +
@@ -840,7 +964,7 @@ if (typeof document !== 'undefined') {
       },
       finalExam: function () {
         var cur=v('current'), wt=v('weight'), des=v('desired'), mx=isFinite(v('examMax'))?v('examMax'):100;
-        if(!isFinite(cur)||!isFinite(des)||!isFinite(wt)||wt<=0||wt>100) return resultBox(out,'Final weight must be above 0 and at most 100',['Check the syllabus grading breakdown.']);
+        if(!isFinite(cur)||!isFinite(des)||!isFinite(wt)||wt<=0||wt>100) return resultBox(out,'Enter your current grade, desired grade and final weight',['Check the syllabus grading breakdown.']);
         var banked=cur*(1-wt/100), needed=(des-banked)/(wt/100), floor=banked, ceiling=banked+mx*wt/100;
         var verdict=needed<=0?'Already secured':needed<=mx?'Reachable':'Out of reach';
         resultBox(out, fmt(Math.max(0,needed),1)+'% Needed', ['<strong>'+verdict+'</strong>. Banked points: '+fmt(banked,1)+'. Floor with 0: '+fmt(floor,1)+'% ('+letterFor(floor)+'). Ceiling with '+fmt(mx,0)+': '+fmt(ceiling,1)+'% ('+letterFor(ceiling)+').']);
@@ -1122,10 +1246,182 @@ if (typeof document !== 'undefined') {
         if (a.need != null) lines.push(a.need === 0 ? 'You are already at your target.' :
           'Attend the next <strong>' + a.need + '</strong> classes in a row to reach ' + fmt(v('target'), 0) + '%.');
         if (a.canMiss != null) lines.push('You can miss <strong>' + a.canMiss + '</strong> more classes and stay at or above ' + fmt(v('target'), 0) + '%.');
+        if (v('target') === 100 && a.percent < 100) lines.push('A 100% target is no longer reachable after a missed class; attend every remaining class to get as close as possible.');
         resultBox(out, fmt(a.percent, 1) + '% attendance', lines);
       }
     };
-    var run = engines[cfg.engine] || function(){ resultBox(out,'Enter your numbers',[]); };
+    /* Central per-engine ranges: [field id, label, min, max, minExclusive].
+       max is null where bonus/extra credit may pass the usual ceiling
+       (points earned, current/score percentages, letter-lookup percents);
+       weights, targets, GPA and test-score scales are capped. Blank
+       optional fields are ignored; filled out-of-range values stop the
+       calculation with a clear message instead of a nonsense result. */
+    var FIELD_RULES = {
+      needed: [['current','Current grade',0,null],['desired','Target grade',0,100],['weight','Final weight',0,100,true],
+        ['expected','Expected final score',0,null],['passGrade','Passing grade',0,100],['mustPass','Must-pass final score',0,100],
+        ['adv-testsWeight','Tests category weight',0,100,true],['adv-testsTaken','Tests taken',0,null],
+        ['adv-countsAs','Final counts as (tests)',0,null,true],['adv-testsAverage','Tests average',0,null],
+        ['adv-lowest','Lowest test score',0,null],['adv-testCount','Number of tests',0,null,true],
+        ['adv-pointsEarned','Points earned so far',0,null],['adv-finalPoints','Final points',0,null,true],
+        ['adv-totalPoints','Total course points',0,null,true]],
+      whatif: [['current','Current grade',0,null],['remaining','Remaining work weight',0,100,true],
+        ['expected','Expected average on remaining work',0,null],['desired','Desired final grade',0,100]],
+      easyGrader: [['total','Total questions',0,1000,true],['count','Number wrong or correct',0,null],
+        ['customA','Custom A cut-off',0,100],['customB','Custom B cut-off',0,100],
+        ['customC','Custom C cut-off',0,100],['customD','Custom D cut-off',0,100]],
+      quiz: [['correct','Correct answers',0,null],['total','Total questions',0,null,true]],
+      testScore: [['earned','Points earned',0,null],['possible','Points possible',0,null,true]],
+      assignment: [['earned','Points earned',0,null],['possible','Points possible',0,null,true],['weight','Assignment weight',0,100]],
+      curve: [['score','Your score',0,null],['highest','Highest score in class',0,null,true],
+        ['average','Class average',0,null],['target','Target average',0,100]],
+      letter: [['percent','Percentage grade',0,null]],
+      gpaPercent: [['gpa','GPA',0,null]],
+      ibTotal: [['s1','Subject 1 grade',1,7],['s2','Subject 2 grade',1,7],['s3','Subject 3 grade',1,7],
+        ['s4','Subject 4 grade',1,7],['s5','Subject 5 grade',1,7],['s6','Subject 6 grade',1,7],['bonus','TOK / EE bonus points',0,3]],
+      gradingScale: [['total','Total points or questions',0,null,true],['passing','Passing grade',0,100]],
+      gradeScale: [['percent','Percentage',0,null]],
+      apScore: [['mcq','Multiple-choice correct',0,null],['mcqTotal','Multiple-choice total',0,null,true],
+        ['frq','Free-response points earned',0,null],['frqTotal','Free-response points possible',0,null,true],
+        ['mcqWeight','Multiple-choice weight',0,100]],
+      ageGrade: [['age','Age',0,120]],
+      pctOff: [['price','Original price',0,null],['percent','Discount',0,100],['tax','Sales tax',0,100]],
+      zScore: [['sd','Standard deviation',0,null,true]],
+      actScore: [['english','English score',1,36],['math','Math score',1,36],['reading','Reading score',1,36],['science','Science score',0,36]],
+      winPct: [['wins','Wins',0,null],['losses','Losses',0,null],['ties','Ties',0,null]],
+      finalExam: [['current','Current grade',0,null],['weight','Final exam weight',0,100,true],
+        ['desired','Desired course grade',0,100],['examMax','Highest possible final score',0,null,true]],
+      letterScale: [['percent','Percentage',0,null]],
+      gradeWeight: [['current','Current grade',0,null],['score','Assignment score',0,null],['weight','Assignment weight',0,100],
+        ['target','Target grade',0,100],['categoryWeight','Category weight',0,100],['itemCount','Equal items in the category',0,null,true]],
+      finalExamGrade: [['earned','Points earned on the final',0,null],['possible','Points possible on the final',0,null,true],
+        ['current','Current course grade',0,null],['weight','Final exam weight',0,100],['target','Course grade target',0,100]],
+      gpaLetter: [['gpa','GPA',0,null]],
+      teacherGrade: [['homeworkScore','Homework average',0,null],['homeworkWeight','Homework weight',0,100],
+        ['quizzesScore','Quizzes average',0,null],['quizzesWeight','Quizzes weight',0,100],
+        ['testsScore','Tests average',0,null],['testsWeight','Tests weight',0,100],
+        ['remainingWeight','Remaining weight',0,100],['target','Target for remaining work',0,100],
+        ['totalQuestions','Total questions',0,null,true],['wrong','Number wrong',0,null]],
+      gradebook: [['homeworkEarned','Homework points earned',0,null],['homeworkPossible','Homework points possible',0,null,true],['homeworkWeight','Homework weight',0,100],
+        ['quizzesEarned','Quizzes points earned',0,null],['quizzesPossible','Quizzes points possible',0,null,true],['quizzesWeight','Quizzes weight',0,100],
+        ['testsEarned','Tests points earned',0,null],['testsPossible','Tests points possible',0,null,true],['testsWeight','Tests weight',0,100]],
+      gradeConversion: [['value','Value',0,null],['sourceMax','Source scale maximum',0,null,true],['targetMax','Target scale maximum',0,null,true]],
+      cgpaPercent: [['cgpa','CGPA',0,10],['customMultiplier','Custom multiplier',0,null,true],['reversePercent','Percentage to convert back',0,100]],
+      apCalc: [['mcqCorrect','Multiple-choice correct',0,null],['frq1','Free-response Q1',0,9],['frq2','Free-response Q2',0,9],
+        ['frq3','Free-response Q3',0,9],['frq4','Free-response Q4',0,9],['frq5','Free-response Q5',0,9],['frq6','Free-response Q6',0,9]],
+      bowling: [['totalPins','Total pins',0,null],['games','Games bowled',0,null,true],
+        ['basis','Handicap basis score',0,null,true],['handicapPercent','Handicap percentage',0,100]],
+      averagePercentage: [['percent1','Percentage 1',0,null],['weight1','Weight 1',0,null],
+        ['percent2','Percentage 2',0,null],['weight2','Weight 2',0,null],
+        ['percent3','Percentage 3',0,null],['weight3','Weight 3',0,null]],
+      psatScore: [['rwCorrect','Reading and Writing correct',0,54],['mathCorrect','Math correct',0,44],
+        ['rwScore','Reading and Writing score',160,760],['mathScore','Math score',160,760]],
+      gradeChart: [['percent','Percentage',0,null]],
+      marksCalc: [['s1Obtained','Maths marks obtained',0,null],['s1Total','Maths total marks',0,null,true],
+        ['s2Obtained','English marks obtained',0,null],['s2Total','English total marks',0,null,true],
+        ['s3Obtained','Science marks obtained',0,null],['s3Total','Science total marks',0,null,true],
+        ['s4Obtained','History marks obtained',0,null],['s4Total','History total marks',0,null,true],
+        ['targetPercent','Target overall percentage',0,100],['remainingTotal','Total marks still to come',0,null]],
+      gapCalc: [['paceMinutes','Pace minutes',0,null],['paceSeconds','Pace seconds',0,59],['gradient','Gradient',-45,45]],
+      percentGpa: [['percent','Percentage',0,null]],
+      percentGrade: [['percent','Percentage',0,null]],
+      attendance: [['attended','Classes attended',0,null],['total','Total classes',0,null,true],['target','Target attendance',0,100]]
+    };
+    function validationError() {
+      var rules = (FIELD_RULES[cfg.engine] || []).slice();
+      var skip = {};
+      if (cfg.engine === 'curve') {
+        if (s('method') === 'sqrt') skip = { highest: 1, average: 1, target: 1 };
+        else if (s('method') === 'linear') skip = { average: 1, target: 1 };
+        else skip = { highest: 1 };
+      } else if (cfg.engine === 'easyGrader' && s('scale') !== 'custom') {
+        skip = { customA: 1, customB: 1, customC: 1, customD: 1 };
+      } else if (cfg.engine === 'gradeWeight') {
+        skip = s('mode') === 'effectiveWeight'
+          ? { current: 1, score: 1, weight: 1, target: 1 }
+          : { categoryWeight: 1, itemCount: 1 };
+        if (s('mode') === 'impact') skip.target = 1;
+      } else if (cfg.engine === 'teacherGrade') {
+        skip = s('mode') === 'stack'
+          ? { homeworkScore: 1, homeworkWeight: 1, quizzesScore: 1, quizzesWeight: 1, testsScore: 1, testsWeight: 1, remainingWeight: 1, target: 1 }
+          : { totalQuestions: 1, wrong: 1 };
+      } else if (cfg.engine === 'gradeConversion') {
+        if (s('mode') === 'percent') skip = { sourceMax: 1, targetMax: 1 };
+        else if (s('mode') !== 'scale') skip = { value: 1, sourceMax: 1, targetMax: 1 };
+      } else if (cfg.engine === 'cgpaPercent' && s('rule') !== 'custom') {
+        skip = { customMultiplier: 1 };
+      } else if (cfg.engine === 'psatScore') {
+        skip = s('mode') === 'exact' ? { rwCorrect: 1, mathCorrect: 1 } : { rwScore: 1, mathScore: 1 };
+      }
+      var checks = rules.filter(function (r) { return !skip[r[0]]; }).map(function (r) {
+        var excl = r[4];
+        if (cfg.engine === 'gradeWeight' && r[0] === 'weight' && s('mode') === 'neededScore') excl = true;
+        return [elFor(r[0]), v(r[0]), r[1], r[2], r[3], excl];
+      });
+      var msg = firstRangeError(checks);
+      if (msg) return msg;
+      /* Cross-field ranges a single-field rule cannot express. */
+      ['correct','count','customA','mcq','frq','attended','wrong','adv-finalPoints','gpa','science','s1',
+       'mcqCorrect','curvePoints','classFinals','paceMinutes','start'].forEach(function (id) {
+        var el = elFor(id); if (el) el.removeAttribute('aria-invalid');
+      });
+      var cross = [];
+      function crossCheck(bad, text, id) { if (bad) cross.push([text, id]); }
+      if (cfg.engine === 'quiz') crossCheck(v('correct') > v('total'), 'Correct answers cannot be more than total questions.', 'correct');
+      if (cfg.engine === 'easyGrader') {
+        crossCheck(v('count') > v('total'), 'The count cannot be more than the total questions.', 'count');
+        if (s('scale') === 'custom' && [v('customA'), v('customB'), v('customC'), v('customD')].every(isFinite) &&
+            !(v('customA') > v('customB') && v('customB') > v('customC') && v('customC') > v('customD')))
+          crossCheck(true, 'Custom cut-offs must go down from A to D (for example 90, 80, 70, 60).', 'customA');
+      }
+      if (cfg.engine === 'apScore') {
+        crossCheck(v('mcq') > v('mcqTotal'), 'Multiple-choice correct cannot be more than the multiple-choice total.', 'mcq');
+        crossCheck(v('frq') > v('frqTotal'), 'Free-response points earned cannot be more than points possible.', 'frq');
+      }
+      if (cfg.engine === 'attendance') crossCheck(v('attended') > v('total'), 'Classes attended cannot be more than total classes held.', 'attended');
+      if (cfg.engine === 'teacherGrade' && s('mode') === 'stack')
+        crossCheck(v('wrong') > v('totalQuestions'), 'Number wrong cannot be more than total questions.', 'wrong');
+      if (cfg.engine === 'needed')
+        crossCheck(isFinite(v('adv-finalPoints')) && isFinite(v('adv-totalPoints')) && v('adv-finalPoints') > v('adv-totalPoints'),
+          'Final points cannot be more than total course points.', 'adv-finalPoints');
+      if (cfg.engine === 'gpaPercent')
+        crossCheck(isFinite(v('gpa')) && v('gpa') > num(s('scale')), 'GPA must be at most ' + fmt(num(s('scale')), 1) + ' on that scale.', 'gpa');
+      if (cfg.engine === 'actScore')
+        crossCheck(isFinite(v('science')) && v('science') > 0 && v('science') < 1, 'Science score must be 0 if not taken, or from 1 to 36.', 'science');
+      if (cfg.engine === 'ibTotal')
+        crossCheck(['s1','s2','s3','s4','s5','s6','bonus'].some(function (id) { return isFinite(v(id)) && v(id) % 1 !== 0; }),
+          'IB subject grades and bonus points must be whole numbers.', 's1');
+      if (cfg.engine === 'apCalc') {
+        var mcqMax = (s('format') === 'earlier-45' || s('format') === '45') ? 45 : 42;
+        crossCheck(v('mcqCorrect') > mcqMax, 'Multiple-choice correct must be at most ' + mcqMax + ' for that exam format.', 'mcqCorrect');
+      }
+      if (cfg.engine === 'finalExamGrade')
+        crossCheck(isFinite(v('earned')) && v('earned') + (isFinite(v('curvePoints')) ? v('curvePoints') : 0) < 0,
+          'Points earned plus curve points cannot be below 0.', 'curvePoints');
+      if (cfg.engine === 'gradebook') {
+        var finals = (s('classFinals') || '').split(',').map(function (x) { return num(x); }).filter(isFinite);
+        crossCheck(finals.some(function (x) { return x < 0; }), 'Class final grades cannot be below 0.', 'classFinals');
+      }
+      if (cfg.engine === 'gapCalc')
+        crossCheck(isFinite(v('paceMinutes')) && isFinite(v('paceSeconds')) && v('paceMinutes') * 60 + v('paceSeconds') <= 0,
+          'Pace must be above 0.', 'paceMinutes');
+      if (cfg.engine === 'pctDecrease')
+        crossCheck(v('start') === 0, 'Starting value cannot be 0 for a percentage decrease.', 'start');
+      if (cross.length) {
+        var el = elFor(cross[0][1]); if (el) el.setAttribute('aria-invalid', 'true');
+        return cross[0][0];
+      }
+      return null;
+    }
+    (FIELD_RULES[cfg.engine] || []).forEach(function (r) {
+      var el = elFor(r[0]); if (!el) return;
+      el.setAttribute('min', r[2]); if (r[3] != null) el.setAttribute('max', r[3]);
+    });
+    var runEngine = engines[cfg.engine] || function(){ resultBox(out,'Enter your numbers',[]); };
+    function run() {
+      var msg = validationError();
+      if (msg) return showInvalid(out, msg, extra);
+      return runEngine();
+    }
     $$('input,select', root).forEach(function (i) { i.addEventListener('input', run); });
     var resetBtn = $('.reset-fields', root);
     if (resetBtn) resetBtn.addEventListener('click', function(){ $$('input',root).forEach(function(i){i.value='';}); var ex=document.querySelector('.example-pill'); if(ex)ex.remove(); run(); });
@@ -1138,6 +1434,17 @@ if (typeof document !== 'undefined') {
         copyBtn.textContent = 'Copied'; });
       var plannerRows = $('#plannerRows', root), plannerOut = $('#plannerOut', root);
       function plannerCalc() {
+        var checks = [];
+        $$('.planner-row', plannerRows).forEach(function (row) {
+          checks.push([$('.p-current', row), num($('.p-current', row).value), 'Planner current grade', 0, null]);
+          checks.push([$('.p-weight', row), num($('.p-weight', row).value), 'Planner final weight', 0, 100, true]);
+          checks.push([$('.p-target', row), num($('.p-target', row).value), 'Planner target grade', 0, 100]);
+        });
+        var invalidMsg = firstRangeError(checks);
+        if (invalidMsg) {
+          plannerOut.innerHTML = '<p class="note" role="alert">' + invalidMsg + ' Fix that value and the ranking will update.</p>';
+          return;
+        }
         var items = $$('.planner-row', plannerRows).map(function (row) {
           var name = $('.p-name', row).value || 'Class';
           var r = finalGradeCalc(num($('.p-current', row).value), num($('.p-target', row).value), num($('.p-weight', row).value), {});
@@ -1150,10 +1457,10 @@ if (typeof document !== 'undefined') {
       function plannerAdd(name, cur, wt, tgt) {
         var row = document.createElement('div');
         row.className = 'field-grid planner-row';
-        row.innerHTML = '<label class="field"><span>Class</span><input class="p-name" type="text" value="' + name + '"></label>' +
-          '<label class="field"><span>Current %</span><input class="p-current" type="number" step="any" value="' + cur + '"></label>' +
-          '<label class="field"><span>Final weight %</span><input class="p-weight" type="number" step="any" value="' + wt + '"></label>' +
-          '<label class="field"><span>Target %</span><input class="p-target" type="number" step="any" value="' + tgt + '"></label>';
+        row.innerHTML = '<label class="field"><span>Class</span><input class="p-name" type="text" aria-label="Class name" value="' + name + '"></label>' +
+          '<label class="field"><span>Current %</span><input class="p-current" type="number" inputmode="decimal" step="any" min="0" aria-label="Current grade percent" value="' + cur + '"></label>' +
+          '<label class="field"><span>Final weight %</span><input class="p-weight" type="number" inputmode="decimal" step="any" min="0" max="100" aria-label="Final weight percent" value="' + wt + '"></label>' +
+          '<label class="field"><span>Target %</span><input class="p-target" type="number" inputmode="decimal" step="any" min="0" max="100" aria-label="Target grade percent" value="' + tgt + '"></label>';
         plannerRows.appendChild(row);
         $$('input', row).forEach(function (i) { i.addEventListener('input', plannerCalc); });
         plannerCalc();
@@ -1198,8 +1505,8 @@ if (typeof document !== 'undefined') {
         if (e.ctrlKey || e.metaKey || e.altKey || t === 'INPUT' || t === 'TEXTAREA' || t === 'SELECT') return;
         var countEl = $('#f-count', root), cur = num(countEl.value) || 0;
         var dir = s('mode') === 'correct' ? -1 : 1;
-        if (e.key === 'w' || e.key === 'W') { countEl.value = cur + dir; run(); }
-        else if (e.key === 'e' || e.key === 'E') { countEl.value = cur + dir * 0.5; run(); }
+        if (e.key === 'w' || e.key === 'W') { countEl.value = Math.max(0, cur + dir); run(); }
+        else if (e.key === 'e' || e.key === 'E') { countEl.value = Math.max(0, cur + dir * 0.5); run(); }
         else if (e.key === 'r' || e.key === 'R') stackSave();
       });
       stackRender();
@@ -1267,6 +1574,7 @@ if (typeof document !== 'undefined') {
 /* Homepage illustrated carousel: buttons, dots, gentle auto-advance.
    Pauses on hover/focus and for prefers-reduced-motion. */
 (function () {
+  if (typeof document === 'undefined') return;
   var root = document.getElementById('homeCarousel');
   if (!root) return;
   var track = root.querySelector('.carousel-track');
@@ -1309,6 +1617,7 @@ if (typeof document !== 'undefined') {
    same links up in a panel. Closes on link click, outside click,
    or Esc. */
 (function () {
+  if (typeof document === 'undefined') return;
   var toc = document.querySelector('.toc');
   if (!toc) return;
   var list = toc.querySelector('ol, ul');
@@ -1392,6 +1701,7 @@ if (typeof document !== 'undefined') {
 /* Side-panel live result mirror: copies the calculator result into
    the sticky side panel so it stays visible beside the calculator. */
 (function () {
+  if (typeof document === 'undefined') return;
   var side = document.querySelector('[data-side-result]');
   if (!side) return;
   var detail = document.querySelector('[data-side-detail]');
@@ -1417,6 +1727,7 @@ if (typeof document !== 'undefined') {
 /* 3D hero tilt: report card / tool visual follows the mouse gently.
    Desktop fine-pointer only; off for reduced motion; mobile floats. */
 (function () {
+  if (typeof document === 'undefined' || typeof window === 'undefined') return;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   if (!window.matchMedia('(pointer: fine)').matches) return;
   var targets = document.querySelectorAll('.home-hero .report-card, .hero-visual-card');
