@@ -876,7 +876,7 @@ if (typeof document !== 'undefined') {
         var scale = num(s('scale'));
         if (!isFinite(v('gpa')) || v('gpa') < 0 || v('gpa') > scale) return resultBox(out, 'Enter a GPA from 0 to ' + fmt(scale, 1) + ' on that scale', []);
         var pct = percentOf(v('gpa'), scale);
-        resultBox(out, fmt(pct, 1) + '%', ['Based on a ' + fmt(scale, 1) + ' GPA scale. Schools convert GPA to percentage differently, so check your school policy for official conversions.']);
+        resultBox(out, fmt(pct, 1) + '%', ['Based on a ' + fixedHalfUp(scale, 1) + ' GPA scale. Schools convert GPA to percentage differently, so check your school policy for official conversions.']);
       },
       ibTotal: function () {
         var grades = [v('s1'), v('s2'), v('s3'), v('s4'), v('s5'), v('s6')];
