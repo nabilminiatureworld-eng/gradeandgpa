@@ -415,7 +415,7 @@ if (typeof document !== 'undefined') {
       (kind === 'homeGrade' ? '<div class="field-grid"><label class="field"><span>Grading mode</span><select id="home-mode" aria-label="Grading mode">' +
         '<option value="weighted">Weighted categories (%)</option><option value="points">Total points</option><option value="letter">Letter grades with weights</option></select></label></div>' +
         '<div class="field-grid">' + field('Target overall grade % (optional)','homeTarget',(cfg.homeDefaults||{}).target) + field('Remaining weight % (optional)','homeRemaining',(cfg.homeDefaults||{}).remaining) + field('What-if score on remaining work % (optional)','homeWhatIf',(cfg.homeDefaults||{}).whatIf) + '</div>' + '<details class="scale-edit"><summary>Your school grade scale (optional)</summary><div class="field-grid">' + field('A starts at %','scaleA',90) + field('B starts at %','scaleB',80) + field('C starts at %','scaleC',70) + field('D starts at %','scaleD',60) + '</div><p class="note">Leave as 90/80/70/60 for the common scale, or enter your syllabus cut-offs. Mixed rows work too: type 92 in one row and B+ in another.</p></details>' : '') +
-      (cfg.prev ? '<div class="field-grid">' + field('Previous GPA', 'prevGpa', cfg.prev[0]) + field('Previous credits', 'prevCredits', cfg.prev[1]) + '</div>' : '') +
+      (cfg.prev ? '<div class="field-grid">' + field('Previous GPA', 'prevGpa', cfg.prev[0]) + field('Previous credits', 'prevCredits', cfg.prev[1]) + field('Target GPA (optional)', 'prevTarget', '') + field('Credits still to take', 'prevNextCredits', 15) + '</div>' : '') +
       (cfg.planner ? '<div class="field-grid">' + field('Previous GPA (optional)', 'planPrevGpa', '') + field('Previous credits (optional)', 'planPrevCredits', '') + field('Target GPA (optional)', 'planTarget', '') + field('Credits next term', 'planNextCredits', 15) + '</div>' : '') +
       '<div class="table-wrap"><table class="calc-table"><thead><tr>' + head.map(function (h) { return '<th>' + h + '</th>'; }).join('') +
       '<th><span class="sr-only">Remove</span></th></tr></thead><tbody></tbody></table></div>' +
@@ -520,6 +520,8 @@ if (typeof document !== 'undefined') {
       if (cfg.prev) {
         add($('#prevGpa', root), 'Previous GPA', 0, 5);
         add($('#prevCredits', root), 'Previous credits', 0, null);
+        add($('#prevTarget', root), 'Target GPA', 0, 5);
+        add($('#prevNextCredits', root), 'Credits still to take', 0, null, true);
       }
       if (cfg.planner) {
         add($('#planPrevGpa', root), 'Previous GPA', 0, 5);
@@ -615,6 +617,11 @@ if (typeof document !== 'undefined') {
         if (!c) return resultBox(out, 'Enter your previous GPA and credits', []);
         var cl = ['Total credits: ' + fmt(c.credits, 1)];
         if (c.termGpa != null) cl.push('GPA for the new courses: ' + fixedHalfUp(c.termGpa, 2));
+        var pNeed = neededGpa(c.gpa, c.credits, num($('#prevTarget', root).value), num($('#prevNextCredits', root).value));
+        if (pNeed != null) {
+          if (pNeed > 4) cl.push('Target needs a ' + fixedHalfUp(pNeed, 2) + ' average over the next ' + fmt(num($('#prevNextCredits', root).value), 0) + ' credits, above 4.0, so the target is out of reach in those credits.');
+          else cl.push('Average needed over the next ' + fmt(num($('#prevNextCredits', root).value), 0) + ' credits for your target: <strong>' + fixedHalfUp(Math.max(pNeed, 0), 2) + '</strong>');
+        }
         return resultBox(out, fixedHalfUp(c.gpa, 2) + ' GPA', cl);
       }
       var courseList = courses();
@@ -657,7 +664,7 @@ if (typeof document !== 'undefined') {
     $('.reset-rows', root).addEventListener('click', function () { tbody.innerHTML = ''; addRow(); calc(); var ex = document.querySelector('.example-pill'); if (ex) ex.remove(); });
     if (kind === 'powerschool') $('#ps-mode', root).addEventListener('input', function(){ tbody.innerHTML=''; addRow(); calc(); });
     if (kind === 'homeGrade') ['home-mode','homeTarget','homeRemaining','homeWhatIf','scaleA','scaleB','scaleC','scaleD'].forEach(function(id){ $('#'+id, root).addEventListener('input', calc); });
-    if (cfg.prev) ['prevGpa', 'prevCredits'].forEach(function (id) { $('#' + id, root).addEventListener('input', calc); });
+    if (cfg.prev) ['prevGpa', 'prevCredits', 'prevTarget', 'prevNextCredits'].forEach(function (id) { $('#' + id, root).addEventListener('input', calc); });
     if (cfg.planner) ['planPrevGpa', 'planPrevCredits', 'planTarget', 'planNextCredits'].forEach(function (id) { $('#' + id, root).addEventListener('input', calc); });
     (cfg.rows || []).forEach(addRow);
     calc();
@@ -1278,7 +1285,7 @@ if (typeof document !== 'undefined') {
        optional fields are ignored; filled out-of-range values stop the
        calculation with a clear message instead of a nonsense result. */
     var FIELD_RULES = {
-      needed: [['current','Current grade',0,null],['desired','Target grade',0,100],['weight','Remaining assessment weight',0,100,true],
+      needed: [['current','Current grade',0,null],['desired','Target grade',0,100],['weight','Assessment weight (midterm or final)',0,100,true],
         ['expected','Expected final score',0,null],['passGrade','Passing grade',0,100],['mustPass','Must-pass final score',0,100],
         ['adv-testsWeight','Tests category weight',0,100,true],['adv-testsTaken','Tests taken',0,null],
         ['adv-countsAs','Final counts as (tests)',0,null,true],['adv-testsAverage','Tests average',0,null],
