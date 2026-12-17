@@ -1294,6 +1294,7 @@ if (typeof document !== 'undefined') {
       gradeWeight: [['current','Current grade',0,null],['score','Assignment score',0,null],['weight','Assignment weight',0,100],
         ['target','Target grade',0,100],['categoryWeight','Category weight',0,100],['itemCount','Equal items in the category',0,null,true]],
       finalExamGrade: [['earned','Points earned on the final',0,null],['possible','Points possible on the final',0,null,true],
+        ['curvePoints','Curve or extra points',0,null],
         ['current','Current course grade',0,null],['weight','Final exam weight',0,100],['target','Course grade target',0,100]],
       gpaLetter: [['gpa','GPA',0,null]],
       teacherGrade: [['homeworkScore','Homework average',0,null],['homeworkWeight','Homework weight',0,100],
