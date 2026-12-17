@@ -4,7 +4,7 @@
 
 ## Calculators
 - [Grade Calculator](https://gpaandgrade.com/): Free grade calculator for weighted, points and letter grades. See your percent, letter, what you need on the final and what-if scores instantly. No sign-up.
-- [Final Grade Calculator](https://gpaandgrade.com/final-grade-calculator/): Enter your current grade, final weight and target grade to see the exact score you need on your final — plus every letter grade, what-if scores and pass line.
+- [Final Grade Calculator](https://gpaandgrade.com/final-grade-calculator/): See the course grade you can still finish with: your floor, ceiling, every letter outcome, pass line and the final score each one needs.
 - [Easy Grader](https://gpaandgrade.com/easy-grader/): Free easy grader for teachers: enter total questions and number wrong for instant percentage, letter grade and a printable grading chart. Half points included.
 - [Test Grade Calculator](https://gpaandgrade.com/test-grade-calculator/): Free test grade calculator: enter points earned and points possible for your percentage and letter grade. Half points and partial credit included.
 - [Weighted Grade Calculator](https://gpaandgrade.com/weighted-grade-calculator/): Weighted grade calculator: enter each category average and syllabus weight to see your course grade, letter grade and total weight graded. Free, no sign-up.
