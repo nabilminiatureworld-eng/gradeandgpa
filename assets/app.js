@@ -701,7 +701,7 @@ if (typeof document !== 'undefined') {
         var pct = percentOf(v('earned'), v('possible'));
         if (pct == null) return resultBox(out, 'Enter points earned and points possible', []);
         var lines = ['Letter grade: <strong>' + letterFor(pct) + '</strong> on the plus/minus scale.',
-          'You missed ' + fmt(v('possible') - v('earned'), 1) + ' points.'];
+          (v('earned') > v('possible') ? fmt(v('earned') - v('possible'), 1) + ' bonus points above the total.' : 'You missed ' + fmt(v('possible') - v('earned'), 1) + ' points.')];
         var next = LETTER_FLOORS.filter(function (lf) { return lf[1] > pct; }).pop();
         if (next) {
           var needPts = Math.ceil(next[1] / 100 * v('possible') - v('earned') - 1e-9);
@@ -785,7 +785,7 @@ if (typeof document !== 'undefined') {
           'Multiple choice: ' + fmt(r.mcqPct, 1) + '% · Free response: ' + fmt(r.frqPct, 1) + '%',
           'Weighted composite: ' + fmt(r.composite, 1) + '%',
           gap,
-          'Rough estimate only. Official boundaries vary by subject and year.']);
+          'Rough estimate only, not subject-specific. Official boundaries vary by subject and year.']);
       },
       pctDecrease: function () {
         var r = percentageDecrease(v('start'), v('end'));

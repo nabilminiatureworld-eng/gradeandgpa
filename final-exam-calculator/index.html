@@ -74,11 +74,11 @@
 <p>If the final sits inside a Tests category, its real share is smaller than the category label: tests worth 60%, four tests taken, final counts as two tests, so the paper carries 60 x 2 / 6 = <strong>20% of the course</strong>. If it also replaces your lowest test when higher, a strong paper helps twice. Confirm the exact policy in your syllabus; the <a href="../grade-weight-calculator/">grade weight calculator</a> works out one item share inside a category.</p>
 <h3>Points on the paper, miss budget and extra credit</h3>
 <p>Turn the percentage target into points before exam day. Needing 95% means 190 of 200 points, 95 of 100, or 47.5 of 50, so your miss budget is 10, 5 or 2.5 points. That budget tells you when to leave a stuck question and move on. If extra credit can record above 100%, raise the highest possible score field; only announced extra credit counts.</p>
-<h4>Exam-day checklist</h4>
+<h3>Exam-day checklist</h3>
 <ol class="steps"><li>Needed score on this paper, plus your study buffer.</li><li>Miss budget in points or questions.</li><li>Any must-pass minimum on the final itself.</li><li>Ceiling grade if the target is out of reach.</li><li>Time per question, so one hard question cannot eat the paper.</li></ol>
-<h5>Excel and Google Sheets formula</h5>
+<h3>Excel and Google Sheets formula</h3>
 <p>Current grade in B1, exam weight in B2, desired grade in B3 (80, 40, 86 for the preset): <code>=IF(AND(B2&gt;0,B2&lt;=100),MAX(0,ROUNDUP(ROUND((100*B3-B1*(100-B2))/B2,6),2)),"Exam weight must be above 0 and at most 100")</code>. It returns 95.</p>
-<h5>Mistakes that wreck the target</h5>
+<h3>Mistakes that wreck the target</h3>
 <p>Entering a grade that already counts the final as zero; using a whole Exams category as the final weight; aiming exactly at the minimum with no buffer; ignoring a must-pass rule; counting on an unannounced curve; and forgetting work still ungraded besides the final.</p>
 <h3>Turning the target into a revision plan</h3>
 <p>A needed score only helps when it changes what you do this week. Start by splitting the paper into topics and marking each one green, amber or red from a past paper or topic quiz. Green topics need light review; amber topics usually give the cheapest marks because you already know half the method; red topics deserve time only when they carry enough marks to move you toward the target. If you need 95% with a miss budget of 10 points on a 200-point paper, there is almost no room for a whole weak topic, so the plan has to cover the syllabus broadly and then drill accuracy. If you need 73% to rescue a finish at 70%, the smarter plan is securing the high-mark topics you can actually master instead of spreading the same hours thinly over everything.</p>
