@@ -357,7 +357,7 @@ if (typeof document !== 'undefined') {
 
   function resultBox(el, big, lines) {
     var chip = '';
-    var m = /\(([A-F][+-]?)\)/.exec(big) || /Letter grade: <strong>([A-F][+-]?)<\/strong>/.exec((lines||[]).join(' '));
+    var m = /\(([A-F][+-]?)\)/.exec(big) ? null : /Letter grade: <strong>([A-F][+-]?)<\/strong>/.exec((lines||[]).join(' '));
     if (m) chip = ' <span class="letter-chip band-' + m[1].charAt(0).toLowerCase() + '">' + m[1] + '</span>';
     el.setAttribute('aria-live', 'polite');
     el.innerHTML = '<div class="result-main">' + big + chip + '</div>' +
@@ -572,8 +572,10 @@ if (typeof document !== 'undefined') {
         var vals = $$('tr', tbody).map(function (tr) { return num($('.r-grade', tr).value); });
         var a = simpleAverage(vals);
         if (a == null) return resultBox(out, 'Enter your grades', []);
-        return resultBox(out, fmt(a) + '%', ['Letter grade: <strong>' + letterFor(a) + '</strong>',
-          'Based on ' + vals.filter(isFinite).length + ' grades']);
+        var alines = ['Letter grade: <strong>' + letterFor(a) + '</strong>',
+          'Based on ' + vals.filter(isFinite).length + ' grades'];
+        if (vals.some(function (x) { return isFinite(x) && x > 100; })) alines.push('A grade above 100% was entered. That is right only for extra credit; check for a typo.');
+        return resultBox(out, fmt(a) + '%', alines);
       }
       if (kind === 'points') {
         var earned = 0, possible = 0;
@@ -583,8 +585,10 @@ if (typeof document !== 'undefined') {
         });
         var pct = percentOf(earned, possible);
         if (pct == null) return resultBox(out, 'Enter points earned and possible', []);
-        return resultBox(out, fmt(pct) + '%', ['Letter grade: <strong>' + letterFor(pct) + '</strong>',
-          fmt(earned, 1) + ' of ' + fmt(possible, 1) + ' points']);
+        var plines2 = ['Letter grade: <strong>' + letterFor(pct) + '</strong>',
+          fmt(earned, 1) + ' of ' + fmt(possible, 1) + ' points'];
+        if (pct > 100) plines2.push('Above 100% is extra credit; check for a typo.');
+        return resultBox(out, fmt(pct) + '%', plines2);
       }
       if (kind === 'sgpa') {
         var subjects = $$('tr', tbody).map(function (tr) { return { points: num($('.r-a', tr).value), credits: num($('.r-b', tr).value) }; });
@@ -744,6 +748,7 @@ if (typeof document !== 'undefined') {
           if (need0 > 100) lines0.push('That is above 100%, so the target is not reachable on this assessment alone. The highest grade you can still reach is ' +
             fmt(projectedGrade(cur, wt, 100)) + '%.');
           else if (need0 <= 0) lines0.push('You have already secured your target grade, even with a score of 0.');
+          if (cur > 100) lines0.push('A current grade above 100% was entered. That is right only for extra credit; check for a typo.');
           else lines0.push('Letter grade needed: <strong>' + letterFor(need0) + '</strong>');
           return resultBox(out, fmt(Math.max(0, need0)) + '% Needed', lines0);
         }
@@ -833,7 +838,7 @@ if (typeof document !== 'undefined') {
         var pct = percentOf(v('correct'), v('total'));
         if (pct == null) return resultBox(out, 'Enter correct answers and total questions', []);
         resultBox(out, fmt(pct, 1) + '%  (' + letterFor(pct) + ')',
-          [v('correct') > v('total') ? fmt(v('correct') - v('total'), 1) + ' bonus points above the total of ' + fmt(v('total'), 0) + ' questions'
+          [v('correct') > v('total') ? fmt(v('correct') - v('total'), 1) + ' bonus points above the total of ' + fmt(v('total'), 0) + ' questions. Above 100% is extra credit; check whether your teacher caps it at 100%.'
             : fmt(v('total') - v('correct'), 1) + ' wrong out of ' + fmt(v('total'), 0) + ' questions']);
       },
       testScore: function () {
@@ -847,6 +852,7 @@ if (typeof document !== 'undefined') {
           if (needPts > 0) lines.push(fmt(needPts, 2) + ' more point' + (needPts === 1 ? '' : 's') +
             ' reaches ' + next[0] + ' (' + next[1] + '%).');
         }
+        if (pct > 100) lines.push('Above 100% is extra credit; check whether your teacher caps it at 100%, and check for a typo.');
         if (v('possible') > 0) lines.push('Each point is worth ' + fmt(100 / v('possible'), 2) + ' percentage points.');
         var missA = Math.floor(v('possible') - 0.90 * v('possible'));
         if (isFinite(missA) && missA >= 0) lines.push('Can-miss budget: up to ' + fmt(missA, 0) + ' points missed keeps 90% (A- floor) on this total.');
@@ -1317,7 +1323,7 @@ if (typeof document !== 'undefined') {
        optional fields are ignored; filled out-of-range values stop the
        calculation with a clear message instead of a nonsense result. */
     var FIELD_RULES = {
-      needed: [['current','Current grade',0,null],['desired','Target grade',0,100],['weight','Assessment weight (midterm or final)',0,100,true],
+      needed: [['current','Current grade',0,null],['desired','Target grade',0,100],['weight', /exam/i.test(document.title) && !/final|midterm/i.test(document.title) ? 'Exam weight' : /midterm/i.test(document.title) ? 'Midterm weight' : 'Assessment weight (midterm or final)',0,100,true],
         ['expected','Expected final score',0,null],['passGrade','Passing grade',0,100],['mustPass','Must-pass final score',0,100],
         ['adv-testsWeight','Tests category weight',0,100,true],['adv-testsTaken','Tests taken',0,null],
         ['adv-countsAs','Final counts as (tests)',0,null,true],['adv-testsAverage','Tests average',0,null],
@@ -1427,7 +1433,7 @@ if (typeof document !== 'undefined') {
       });
       var cross = [];
       function crossCheck(bad, text, id) { if (bad) cross.push([text, id]); }
-      if (cfg.engine === 'quiz') crossCheck(v('correct') > v('total'), 'Correct answers cannot be more than total questions.', 'correct');
+      if (cfg.engine === 'quiz') crossCheck(isFinite(v('total')) && v('total') % 1 !== 0, 'Total questions must be a whole number.', 'total');
       if (cfg.engine === 'easyGrader') {
         crossCheck(v('count') > v('total'), 'The count cannot be more than the total questions.', 'count');
         if (s('scale') === 'custom' && [v('customA'), v('customB'), v('customC'), v('customD')].every(isFinite) &&
