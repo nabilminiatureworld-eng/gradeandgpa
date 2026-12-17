@@ -6,7 +6,8 @@ function num(v) { var n = parseFloat(v); return isFinite(n) ? n : NaN; }
    100 (e.g. 42/40 points, a current grade above 100); callers pass a real
    max where the value is capped (weights, targets, GPA, ACT, ...). */
 function inRange(x, min, max) { return isFinite(x) && x >= min && (max == null || x <= max); }
-function fmt(n, d) { if (!isFinite(n)) return '–'; var t=n.toFixed(d == null ? 2 : d); return t.indexOf('.')>-1 ? t.replace(/0+$/,'').replace(/\.$/,'') : t; }
+function fixedHalfUp(n, d) { var p=Math.pow(10,d); var r=Math.round((Math.abs(n)+1e-9)*p)/p; return (n<0?-r:r).toFixed(d); }
+function fmt(n, d) { if (!isFinite(n)) return '–'; var t=fixedHalfUp(n, d == null ? 2 : d); return t.indexOf('.')>-1 ? t.replace(/0+$/,'').replace(/\.$/,'') : t; }
 
 function letterFor(p) {
   if (!isFinite(p)) return '–';
@@ -613,15 +614,15 @@ if (typeof document !== 'undefined') {
         var c = cumulativeGpa(num($('#prevGpa', root).value), num($('#prevCredits', root).value), courses());
         if (!c) return resultBox(out, 'Enter your previous GPA and credits', []);
         var cl = ['Total credits: ' + fmt(c.credits, 1)];
-        if (c.termGpa != null) cl.push('GPA for the new courses: ' + c.termGpa.toFixed(2));
-        return resultBox(out, c.gpa.toFixed(2) + ' GPA', cl);
+        if (c.termGpa != null) cl.push('GPA for the new courses: ' + fixedHalfUp(c.termGpa, 2));
+        return resultBox(out, fixedHalfUp(c.gpa, 2) + ' GPA', cl);
       }
       var courseList = courses();
       var g = gpaCalc(courseList);
       if (!g) return resultBox(out, 'Add at least one graded course', ['Pass/fail (P) and withdrawn (W) courses are excluded from GPA.']);
       var gl = cfg.noCredits ? ['Every class counts equally (' + fmt(g.credits, 0) + ' classes)'] : ['Total credits: ' + fmt(g.credits, 1)];
       if (cfg.planner) {
-        gl = ['Weighted GPA: <strong>' + g.gpa.toFixed(2) + '</strong> · Unweighted GPA: <strong>' + g.unweighted.toFixed(2) + '</strong>',
+        gl = ['Weighted GPA: <strong>' + fixedHalfUp(g.gpa, 2) + '</strong> · Unweighted GPA: <strong>' + fixedHalfUp(g.unweighted, 2) + '</strong>',
               'Total credits: ' + fmt(g.credits, 1) + ' · Quality points: ' + fmt(g.qualityPoints, 1) + ' weighted, ' + fmt(g.unweightedQualityPoints, 1) + ' unweighted',
               'Standing: ' + gpaBand(g.unweighted) + ' (unweighted)'];
         courseList.forEach(function (c) {
@@ -649,8 +650,8 @@ if (typeof document !== 'undefined') {
               (needDouble != null ? '; over ' + fmt(nc * 2, 0) + ' credits it needs ' + fmt(needDouble) + '.' : '.'));
           } else gl.push('Average needed over the next ' + fmt(nc, 0) + ' credits for your target: <strong>' + fmt(Math.max(need, 0)) + '</strong>');
         }
-      } else if (Math.abs(g.gpa - g.unweighted) > 0.001) gl.push('Unweighted GPA: ' + g.unweighted.toFixed(2));
-      return resultBox(out, g.gpa.toFixed(2) + ' GPA', gl);
+      } else if (Math.abs(g.gpa - g.unweighted) > 0.001) gl.push('Unweighted GPA: ' + fixedHalfUp(g.unweighted, 2));
+      return resultBox(out, fixedHalfUp(g.gpa, 2) + ' GPA', gl);
     }
     $('.add-row', root).addEventListener('click', function () { addRow(); calc(); });
     $('.reset-rows', root).addEventListener('click', function () { tbody.innerHTML = ''; addRow(); calc(); var ex = document.querySelector('.example-pill'); if (ex) ex.remove(); });
@@ -806,13 +807,13 @@ if (typeof document !== 'undefined') {
         if (r.wrong + step <= total) lines.push(fmt(step, 1) + ' more wrong would be ' + letterAt(r.wrong + step) + '.');
         lines.push(s('roundUp') === 'round' ? 'Rounding rule: percentage rounded up at .5 before the letter is chosen.'
                                             : 'Rounding rule: letter chosen from the exact percentage; display is rounded.');
-        resultBox(out, r.pct.toFixed(dec) + '%  (' + r.letter + ')', lines);
+        resultBox(out, fixedHalfUp(r.pct, dec) + '%  (' + r.letter + ')', lines);
         var rows = '', rowCount = Math.floor(total / step) + 1;
         for (var i = 0; i < rowCount && i <= 2000; i++) {
           var w = Math.round(i * step * 10) / 10;
           var p = (total - w) / total * 100;
           rows += '<tr' + (Math.abs(w - r.wrong) < 1e-9 ? ' class="hl"' : '') + '><td>' + fmt(w, 1) + '</td><td>' + fmt(total - w, 1) +
-            '</td><td>' + p.toFixed(dec) + '%</td><td>' + letterAt(w) + '</td></tr>';
+            '</td><td>' + fixedHalfUp(p, dec) + '%</td><td>' + letterAt(w) + '</td></tr>';
         }
         extra.innerHTML = '<h3>Grading chart for ' + fmt(total, 0) + ' questions</h3><div class="table-wrap"><table class="calc-table chart">' +
           '<thead><tr><th>Wrong</th><th>Correct</th><th>Grade</th><th>Letter</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
@@ -1496,7 +1497,7 @@ if (typeof document !== 'undefined') {
       $('#stackClear', root).addEventListener('click', function () { stack = []; stackRender(); });
       $('#stackCopy', root).addEventListener('click', function () {
         var csv = 'wrong,correct,total,percent,letter\n' + stack.map(function (x) {
-          return [x.wrong, x.correct, x.total, x.pct.toFixed(1), x.letter].join(',');
+          return [x.wrong, x.correct, x.total, fixedHalfUp(x.pct, 1), x.letter].join(',');
         }).join('\n');
         if (navigator.clipboard) navigator.clipboard.writeText(csv);
         this.textContent = 'CSV copied';
