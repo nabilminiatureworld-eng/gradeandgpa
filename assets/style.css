@@ -2081,3 +2081,11 @@ figure.chart svg{min-height:150px}
 .calc-card .table-wrap table{min-width:0}
 @media(max-width:759px){.calc-table th{white-space:normal;font-size:12.5px;line-height:1.25}.calc-table th,.calc-table td{padding:5px 3px}.row-remove{min-width:34px}}
 @media(max-width:759px){.calc-table td input,.calc-table td select{padding:8px 4px;font-size:15px}.calc-table th:first-child{width:32%}.calc-table th:nth-child(2){width:19%}.calc-table th:nth-child(3){width:17%}.calc-table th:nth-child(4){width:23%}.calc-table th:last-child{width:9%}}
+
+/* Smaller supporting text: FAQ answers, chart captions and source lines
+   sit below body size; chart labels (e.g. Algebra B) stay readable. */
+.band details summary{font-size:16px;line-height:1.45}
+.band details p,.band details li{font-size:15px;line-height:1.6}
+figure.chart figcaption{font-size:13.5px;line-height:1.55}
+.source-under,.source-line,main .note,main .small{font-size:13.5px;line-height:1.55}
+figure.chart svg text{font-size:12px}
