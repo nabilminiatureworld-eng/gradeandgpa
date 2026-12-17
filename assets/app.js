@@ -870,7 +870,7 @@ if (typeof document !== 'undefined') {
         var lines = ['Letter grade: <strong>' + letterFor(pct) + '</strong>'];
         if (pct > 100) lines.push('Above 100% is extra credit; check whether your teacher caps it at 100%, and check for a typo.');
         if (isFinite(v('weight')) && v('weight') > 0)
-          lines.push('This assignment adds ' + fmt(pct * v('weight') / 100) + ' percentage points to your course grade (out of ' + fmt(v('weight'), 1) + ' possible).');
+          lines.push('This assignment adds ' + fmt(Math.min(pct, 100) * v('weight') / 100) + ' percentage points to your course grade (out of ' + fmt(v('weight'), 1) + ' possible).');
         resultBox(out, fmt(pct, 1) + '%', lines);
       },
       curve: function () {
