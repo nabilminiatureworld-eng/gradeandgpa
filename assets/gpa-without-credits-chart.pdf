@@ -89,7 +89,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 3938 >>
+<< /Length 3893 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -150,8 +150,8 @@ BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Divergence case: A in a 0.5-credi
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (weight, but 10.0 / 4.5 = 2.22 credit-weighted. Small classes get a big vote.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (Quick mixes, 5 classes: 5A 4.00; 4A+1B 3.80; 3A+2B 3.60; 2A+3B 3.40; 5B 3.00.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (One grade in 5 classes: B to A adds 0.20; B to B+ adds 0.06; A to F drops 0.80.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (Sources: NCES High School Transcript Studies [nces.ed.gov] and UNC Asheville) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (Registrar [unca.edu], accessed 17 Dec 2026. Your school table is the authority.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (Source: NCES High School Transcript Studies handbook,) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (accessed 17 Dec 2026. Your school table is the authority.) Tj ET
 0.965 0.843 0.478 rg 44 369 26 4 re f
 BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 374 Td (YOUR NUMBERS:) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (________________________________________) Tj ET
@@ -183,11 +183,11 @@ xref
 0000000267 00000 n 
 0000004154 00000 n 
 0000004300 00000 n 
-0000008290 00000 n 
-0000008360 00000 n 
-0000008435 00000 n 
+0000008245 00000 n 
+0000008315 00000 n 
+0000008390 00000 n 
 trailer
 << /Size 10 /Root 1 0 R >>
 startxref
-8503
+8458
 %%EOF

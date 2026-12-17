@@ -40,7 +40,7 @@ function projectedGrade(current, remainingWeight, remainingScore) {
   if (!inRange(current, 0, null) || !inRange(remainingWeight, 0, 100) || !inRange(remainingScore, 0, null)) return null;
   return current * (100 - remainingWeight) / 100 + remainingScore * remainingWeight / 100;
 }
-var LETTER_MIDPOINT = {'A+':98.5,'A':94.5,'A-':91,'B+':88,'B':84.5,'B-':81,'C+':78,'C':74.5,'C-':71,'D+':68,'D':64.5,'D-':61,'F':50};
+var LETTER_MIDPOINT = {'A+':98.5,'A':95,'A-':91.5,'B+':88.5,'B':85,'B-':81.5,'C+':78.5,'C':75,'C-':71.5,'D+':68.5,'D':65,'D-':61.5,'F':30};
 function gradeValue(v) {
   if (typeof v === 'string') { var t=v.trim().toUpperCase(); if (LETTER_MIDPOINT.hasOwnProperty(t)) return LETTER_MIDPOINT[t]; }
   return num(v);
@@ -622,7 +622,7 @@ if (typeof document !== 'undefined') {
       if (!g) return resultBox(out, 'Add at least one graded course', ['Pass/fail (P) and withdrawn (W) courses are excluded from GPA.']);
       var gl = cfg.noCredits ? ['Every class counts equally (' + fmt(g.credits, 0) + ' classes)'] : ['Total credits: ' + fmt(g.credits, 1)];
       if (cfg.planner) {
-        gl = ['Weighted GPA: <strong>' + fixedHalfUp(g.gpa, 2) + '</strong> · Unweighted GPA: <strong>' + fixedHalfUp(g.unweighted, 2) + '</strong>',
+        gl = [Math.abs(g.gpa-g.unweighted)<0.001 ? 'Semester GPA: <strong>' + fixedHalfUp(g.gpa, 2) + '</strong>' : 'Weighted GPA: <strong>' + fixedHalfUp(g.gpa, 2) + '</strong> · Unweighted GPA: <strong>' + fixedHalfUp(g.unweighted, 2) + '</strong>',
               'Total credits: ' + fmt(g.credits, 1) + ' · Quality points: ' + fmt(g.qualityPoints, 1) + ' weighted, ' + fmt(g.unweightedQualityPoints, 1) + ' unweighted',
               'Standing: ' + gpaBand(g.unweighted) + ' (unweighted)'];
         courseList.forEach(function (c) {
@@ -655,7 +655,7 @@ if (typeof document !== 'undefined') {
     }
     $('.add-row', root).addEventListener('click', function () { addRow(); calc(); });
     $('.reset-rows', root).addEventListener('click', function () { tbody.innerHTML = ''; addRow(); calc(); var ex = document.querySelector('.example-pill'); if (ex) ex.remove(); });
-    if (kind === 'powerschool') $('#ps-mode', root).addEventListener('input', calc);
+    if (kind === 'powerschool') $('#ps-mode', root).addEventListener('input', function(){ tbody.innerHTML=''; addRow(); calc(); });
     if (kind === 'homeGrade') ['home-mode','homeTarget','homeRemaining','homeWhatIf','scaleA','scaleB','scaleC','scaleD'].forEach(function(id){ $('#'+id, root).addEventListener('input', calc); });
     if (cfg.prev) ['prevGpa', 'prevCredits'].forEach(function (id) { $('#' + id, root).addEventListener('input', calc); });
     if (cfg.planner) ['planPrevGpa', 'planPrevCredits', 'planTarget', 'planNextCredits'].forEach(function (id) { $('#' + id, root).addEventListener('input', calc); });
@@ -831,11 +831,11 @@ if (typeof document !== 'undefined') {
           (v('earned') > v('possible') ? fmt(v('earned') - v('possible'), 1) + ' bonus points above the total.' : 'You missed ' + fmt(v('possible') - v('earned'), 1) + ' points.')];
         var next = LETTER_FLOORS.filter(function (lf) { return lf[1] > pct; }).pop();
         if (next) {
-          var needPts = Math.ceil(next[1] / 100 * v('possible') - v('earned') - 1e-9);
-          if (needPts > 0) lines.push(needPts + ' more point' + (needPts === 1 ? '' : 's') +
+          var needPts = next[1] / 100 * v('possible') - v('earned');
+          if (needPts > 0) lines.push(fmt(needPts, 2) + ' more point' + (needPts === 1 ? '' : 's') +
             ' reaches ' + next[0] + ' (' + next[1] + '%).');
         }
-        resultBox(out, fmt(pct, 1) + '%', lines);
+        resultBox(out, fmt(pct, 2) + '%', lines);
       },
       assignment: function () {
         var pct = percentOf(v('earned'), v('possible'));
@@ -855,7 +855,7 @@ if (typeof document !== 'undefined') {
       letter: function () {
         var p = v('percent');
         if (!isFinite(p) || p < 0) return resultBox(out, 'Enter a percentage from 0 up', []);
-        resultBox(out, letterFor(p), ['GPA points: ' + fmt(pointsForPercent(p), 1) + ' on a 4.0 scale']);
+        resultBox(out, letterFor(p), ['GPA points: ' + fmt(pointsForPercent(p), 1) + ' on a 4.0 scale' + (p > 100 ? ' · Above 100% is extra credit.' : '')]);
       },
       gpaPercent: function () {
         var scale = num(s('scale'));
@@ -874,6 +874,7 @@ if (typeof document !== 'undefined') {
       },
       gradingScale: function () {
         var total = v('total'), passing = v('passing');
+        if (!isFinite(total) || total <= 0 || Math.floor(total) !== total) return resultBox(out, 'Enter a whole-number total of points or questions', []);
         var rows = gradingScaleRows(total);
         if (!rows) return resultBox(out, 'Enter the total points or questions', []);
         if (isFinite(passing) && (passing < 0 || passing > 100)) return resultBox(out, 'Passing grade must be 0 to 100%', []);
@@ -893,7 +894,7 @@ if (typeof document !== 'undefined') {
         var r = gradeScaleLookup(pct, type);
         if (!r) return resultBox(out, 'Enter a percentage', []);
         var plainL = pct >= 90 ? 'A' : pct >= 80 ? 'B' : pct >= 70 ? 'C' : pct >= 60 ? 'D' : 'F';
-        resultBox(out, fmt(pct, 1) + '% = ' + r.letter, ['GPA points: ' + fmt(r.points, 1) + ' on a 4.0 scale · Plain 10-point letter: ' + plainL + (pct > 100 ? ' · Above 100% is extra credit.' : '')]);
+        resultBox(out, fmt(pct, 1) + '% = ' + r.letter, [(type === 'plain' ? 'Plain-scale GPA points: ' + fmt(r.points, 1) : 'Plus/minus GPA points: ' + fmt(r.points, 1)) + ' on a 4.0 scale · Plain 10-point letter: ' + plainL + (pct > 100 ? ' · Above 100% is extra credit.' : '')]);
         var body = gradeScaleRows(type).map(function (row) {
           return '<tr' + (row[2] === r.letter ? ' class="hl"' : '') + '><td>' + row[0] + '–' + row[1] + '%</td><td>' +
             row[2] + '</td><td>' + fmt(row[3], 1) + '</td></tr>';
@@ -944,13 +945,16 @@ if (typeof document !== 'undefined') {
         var r = zScoreCalc(v('x'), v('mean'), v('sd'));
         if (!r) return resultBox(out, 'Enter a score, mean and standard deviation', []);
         resultBox(out, 'z = ' + fmt(r.z, 3), [
-          'Percentile: ' + fmt(r.percentile, 1) + ' (about ' + fmt(r.percentile, 1) + '% of values fall below this score)',
+          'Percentile: ' + fmt(r.percentile, 2) + 'nd percentile (about ' + fmt(r.percentile, 2) + '% of values fall below this score)',
           'Area to the left: ' + fmt(r.areaLeft, 4) + ' · Area to the right: ' + fmt(r.areaRight, 4)]);
       },
       actScore: function () {
+        var secs=[v('english'),v('math'),v('reading'),v('science')];
+        if (secs.some(function(x){return isFinite(x)&&Math.floor(x)!==x;})) return resultBox(out, 'ACT section scores are whole numbers from 1 to 36 (Science 0 if not taken)', []);
         var r = actComposite(v('english'), v('math'), v('reading'), v('science'));
         if (!r) return resultBox(out, 'Enter section scores from 1 to 36 (Science 0 if not taken)', []);
         var lines = ['Average of English, Math and Reading: ' + fmt(r.average)];
+        if (v('science') > 0) lines.push('STEM score (Math and Science average, rounded): <strong>' + Math.round((v('math')+v('science'))/2) + '</strong>');
         if (r.fourSectionComposite != null) lines.push('Including Science (older four-section format), the composite would be ' + r.fourSectionComposite + '.');
         else lines.push('Science is optional and reported separately; leave it at 0 if you did not take it.');
         resultBox(out, 'ACT composite: ' + r.composite, lines);
@@ -958,7 +962,7 @@ if (typeof document !== 'undefined') {
       winPct: function () {
         var r = winPercentage(v('wins'), v('losses'), v('ties'), s('tiesMode') === 'half');
         if (!r) return resultBox(out, 'Enter wins, losses and ties', []);
-        resultBox(out, fmt(r.percent, 1) + '% win percentage', [
+        resultBox(out, fmt(r.percent, 1) + '% win percentage (' + fmt(r.percent/100, 3).replace(/^0/, '') + ')', [
           'Record: ' + fmt(v('wins'), 0) + '–' + fmt(v('losses'), 0) + (v('ties') > 0 ? '–' + fmt(v('ties'), 0) : '') +
           ' over ' + fmt(r.games, 0) + ' games',
           s('tiesMode') === 'half' ? 'Ties count as half a win.' : 'Ties count as games played but not as wins.']);
@@ -990,9 +994,9 @@ if (typeof document !== 'undefined') {
           return resultBox(out,fmt(cw/n,2)+'% effective weight',['Each of '+fmt(n,0)+' equal items in a '+fmt(cw,1)+'% category counts '+fmt(cw/n,2)+'% of the course.']);}
         if(!isFinite(cur)||!isFinite(score)||!isFinite(wt)||wt<0||wt>100) return resultBox(out,'Enter current grade, score and weight (0 to 100)',[]);
         if(mode==='neededWeight'){if(score===cur)return resultBox(out,'Score equals current grade',['No weight changes the grade.']);
-          var nw=(target-cur)/(score-cur)*100;return resultBox(out,fmt(nw,1)+'% Weight Needed',['To move from '+fmt(cur,1)+'% to '+fmt(target,1)+'% with a '+fmt(score,1)+'% score.']);}
+          var nw=(target-cur)/(score-cur)*100;var verdict=nw<0?'Already there: no positive weight is needed.':(nw>100?'Not possible: that would need over 100% weight.':'Possible at that weight.');return resultBox(out,fmt(Math.max(0,nw),1)+'% Weight Needed',['To move from '+fmt(cur,1)+'% to '+fmt(target,1)+'% with a '+fmt(score,1)+'% score.',verdict]);}
         if(mode==='neededScore'){if(wt<=0)return resultBox(out,'Weight must be above 0',[]);
-          var ns=(target-cur*(1-wt/100))/(wt/100);return resultBox(out,fmt(ns,1)+'% Score Needed',['At '+fmt(wt,1)+'% weight to finish at '+fmt(target,1)+'%.']);}
+          var ns=(target-cur*(1-wt/100))/(wt/100);var verdict2=ns<=0?'Already secured even with 0.':(ns>100?'Out of reach: needs over 100%.':'Reachable.');return resultBox(out,fmt(Math.max(0,ns),1)+'% Score Needed',['At '+fmt(wt,1)+'% weight to finish at '+fmt(target,1)+'%.',verdict2]);}
         var nw2=cur*(1-wt/100)+score*wt/100;
         resultBox(out,fmt(nw2,1)+'% new grade',['Move: '+fmt(nw2-cur,1)+' points · Contribution: '+fmt(score*wt/100,1)+' of '+fmt(wt,1)+' points · Letter: <strong>'+letterFor(nw2)+'</strong>']);
       },
@@ -1019,7 +1023,8 @@ if (typeof document !== 'undefined') {
         var bands=[['A',4],['A-',t?3.67:3.7],['B+',t?3.33:3.3],['B',3],['B-',t?2.67:2.7],['C+',t?2.33:2.3],['C',2],['C-',t?1.67:1.7],['D+',t?1.33:1.3],['D',1],['D-',t?0.67:0.7],['F',0]];
         var sorted=bands.slice().sort(function(a,b){return Math.abs(g-a[1])-Math.abs(g-b[1]);});
         var tie=Math.abs(Math.abs(g-sorted[0][1])-Math.abs(g-sorted[1][1]))<1e-9;
-        resultBox(out,(tie?sorted[0][0]+'/'+sorted[1][0]:sorted[0][0])+' average',
+        var tiePair=tie?[sorted[0],sorted[1]].sort(function(a,b){return a[1]-b[1];}):null;
+        resultBox(out,(tie?tiePair[0][0]+'/'+tiePair[1][0]:sorted[0][0])+' average',
           [tie?'Exactly halfway between '+sorted[0][0]+' ('+sorted[0][1]+') and '+sorted[1][0]+' ('+sorted[1][1]+').':
                fmt(Math.abs(g-sorted[0][1]),2)+' from the '+sorted[0][0]+' band value ('+sorted[0][1]+').']);
       },
@@ -1055,8 +1060,9 @@ if (typeof document !== 'undefined') {
         var finals=(s('classFinals')||'').split(',').map(function(x){return num(x);}).filter(isFinite).sort(function(a,b){return a-b;});
         if(finals.length){var mean=finals.reduce(function(a,b){return a+b;},0)/finals.length;
           var med=finals.length%2?finals[(finals.length-1)/2]:(finals[finals.length/2-1]+finals[finals.length/2])/2;
-          lines.push('Class finals mean '+fmt(mean,1)+'%, median '+fmt(med,1)+'% over '+finals.length+' students');}
-        lines.push('Letter grade: <strong>'+letterFor(grade)+'</strong>');
+          lines.push('Class finals mean '+fmt(mean,1)+'%, median '+fmt(med,1)+'% over '+finals.length+' students');
+          if(finals.some(function(x){return x>100;}))lines.push('Note: a class final above 100% was entered; check for extra credit or a typo.');}
+        lines.push('Letter grade: <strong>'+letterFor(grade)+'</strong> · based on '+fmt(tw,1)+'% weight entered');
         resultBox(out,fmt(grade,1)+'%',lines);
       },
       gradeConversion: function () {
@@ -1065,7 +1071,7 @@ if (typeof document !== 'undefined') {
         ['value','letter','sourceMax','targetMax','ects'].forEach(function(id){
           var el=document.getElementById('f-'+id); if(el&&el.closest('label')) el.closest('label').style.display=show.indexOf(id)>-1?'':'none';});
         if(mode==='letter'){var L=s('letter'),pts=GRADE_POINTS[L];if(pts==null)return resultBox(out,'Choose a letter grade',[]);
-          var bands={'A+':'97-100','A':'93-96','A-':'90-92','B+':'87-89','B':'83-86','B-':'80-82','C+':'77-79','C':'73-76','C-':'70-72','D+':'67-69','D':'63-66','D-':'60-62','F':'below 60'};
+          var bands={'A+':'97 and above','A':'93 to below 97','A-':'90 to below 93','B+':'87 to below 90','B':'83 to below 87','B-':'80 to below 83','C+':'77 to below 80','C':'73 to below 77','C-':'70 to below 73','D+':'67 to below 70','D':'63 to below 67','D-':'60 to below 63','F':'below 60'};
           var bonus=L==='F'?0:1, hon=L==='F'?0:0.5;
           return resultBox(out,L+' = '+fmt(pts,1)+' GPA points',
             ['Percentage band: '+bands[L]+'% on the common plus/minus scale.',
@@ -1076,12 +1082,12 @@ if (typeof document !== 'undefined') {
           var lines=['Proportional estimate only. Official conversion tables differ by institution.'];
           if(sm===5&&tm===4)lines.push('Weighted range: '+fmt(Math.max(0,val-1),1)+' to '+fmt(Math.min(4,val),1)+' unweighted, depending on course mix. Re-average course by course without bonuses for the exact figure.');
           return resultBox(out,fmt(val/sm*tm,2)+' on a '+fmt(tm,1)+' scale',lines);}
-        if(mode==='ects'){var map={A:'A (excellent), orientation about 4.0',B:'B (very good), orientation about 3.3-3.7',C:'C (good), orientation about 2.7-3.0',D:'D (satisfactory), orientation about 2.3',E:'E (sufficient), orientation about 2.0',FX:'FX (fail, some work required)',F:'F (fail)'};
+        if(mode==='ects'){var map={A:'A (excellent)',B:'B (very good)',C:'C (good)',D:'D (satisfactory)',E:'E (sufficient)',FX:'FX (fail, some work required)',F:'F (fail)'};
           return resultBox(out,'ECTS '+s('ects'),[map[s('ects')]||'','Orientation only: there is no universal ECTS to GPA or percentage conversion. Institutions publish their own tables.']);}
         var p=v('value');if(!isFinite(p)||p<0)return resultBox(out,'Enter a percentage from 0 up',[]);
         resultBox(out,fmt(p,1)+'% = '+letterFor(p)+' = '+fmt(pointsForPercent(p),1)+' GPA points',
           ['Exact band value on the common plus/minus scale.'+(p>100?' Above 100% is extra credit.':''),
-           'Proportional estimate: '+fmt(p/25,2)+' (labelled estimate, not the band value).']);
+           'Proportional estimate: '+fmt(Math.min(4,p/25),2)+(p>100?' (capped at 4.0; above 100% is extra credit)':'')+' (labelled estimate, not the band value).']);
       },
       cgpaPercent: function () {
         var cg=v('cgpa'),rule=s('rule');
@@ -1094,24 +1100,27 @@ if (typeof document !== 'undefined') {
         if(!isFinite(mult)||mult<=0)return resultBox(out,'Enter a custom multiplier above 0',[]);
         var pct=(cg-off)*mult, lines=['Rule: '+label+'. No universal CGPA to percentage formula exists; use your institution rule.'];
         if(isFinite(v('reversePercent')))lines.push('Reverse: '+fmt(v('reversePercent'),1)+'% is '+fmt(v('reversePercent')/mult+off,2)+' CGPA under the same rule.');
+        if(pct>100)lines.push('That is above 100%, so check the rule and CGPA before reporting it.');
+        if(isFinite(v('reversePercent'))&&(v('reversePercent')/mult+off)>10)lines.push('Reverse result is above 10 CGPA, outside the 10-point scale.');
         if(pct<0)return resultBox(out,'Below this rule usable range',['That CGPA is below the offset in '+label+', so the rule gives no usable percentage. Use your institution rule.']);
         resultBox(out,fmt(pct,2)+'%',lines);
       },
       apCalc: function () {
         var fmtSel=s('format'), total=(fmtSel==='earlier-45'||fmtSel==='45')?45:42;
         var mcq=v('mcqCorrect'), frq=[v('frq1'),v('frq2'),v('frq3'),v('frq4'),v('frq5'),v('frq6')];
-        if(!isFinite(mcq)||mcq<0||mcq>total||frq.some(function(x){return !isFinite(x)||x<0||x>9;}))
+        if(!isFinite(mcq)||mcq<0||mcq>total||Math.floor(mcq)!==mcq||frq.some(function(x){return !isFinite(x)||x<0||x>9;}))
           return resultBox(out,'Enter MCQ correct (0 to '+total+') and FRQ points (0 to 9 each)',[]);
         var frqTotal=frq.reduce(function(a,b){return a+b;},0);
         var comp=mcq/total*50+frqTotal/54*50;
         var bc=s('exam')==='bc';
-        var lines5=bc?[[62.96,5,'extremely well qualified'],[51.85,4,'very well qualified'],[38.89,3,'qualified'],[32.41,2,'possibly qualified'],[0,1,'no recommendation']]
+        var lines5=bc?[[63,5,'extremely well qualified'],[52,4,'very well qualified'],[39,3,'qualified'],[32,2,'possibly qualified'],[0,1,'no recommendation']]
                      :[[64.8,5,'extremely well qualified'],[48.1,4,'very well qualified'],[35.2,3,'qualified'],[25,2,'possibly qualified'],[0,1,'no recommendation']];
         var hit=lines5.filter(function(l){return comp>=l[0];})[0];
         var idx=lines5.indexOf(hit), next=idx>0?lines5[idx-1]:null;
         var lines=['Composite: '+fmt(comp,2)+' of 100 (MCQ '+fmt(mcq/total*50,2)+' + FRQ '+fmt(frqTotal/54*50,2)+')',
           'Unofficial estimate from past released exams, not a College Board cutoff.'];
-        if(next)lines.push(fmt(next[0]-comp,2)+' composite points below the estimated '+next[1]+' line, about '+Math.ceil((next[0]-comp)/(50/total))+' more MCQ or '+Math.ceil((next[0]-comp)/(50/54))+' more FRQ points.');
+        if(next)lines.push(fmt(next[0]-comp,2)+' composite points below the estimated '+next[1]+' line, about '+Math.ceil((next[0]-comp)/(50/total))+' more MCQ or '+Math.ceil((next[0]-comp)/(50/54))+' more FRQ points.'+((next[0]-comp)<=3?' Borderline: read it as between scores.':''));
+        else if(comp-hit[0]<=3)lines.push('Borderline above the estimated '+hit[1]+' line: read it as between scores.');
         resultBox(out,'Estimated AP score: '+hit[1]+' ('+hit[2]+')',lines);
       },
       bowling: function () {
@@ -1123,7 +1132,7 @@ if (typeof document !== 'undefined') {
           for(var i=0;i<tok.length;i++){var c=tok[i];
             if(c==='X')out.push(10);
             else if(c==='/'){if(!out.length||out[out.length-1]===10)return null;out.push(10-out[out.length-1]);}
-            else if(c==='-'||c==='F')out.push(0);
+            else if(c==='-'||c==='\u2013'||c==='F')out.push(0);
             else if(/[0-9]/.test(c))out.push(parseInt(c,10));
             else return null;}
           return out;
@@ -1133,6 +1142,7 @@ if (typeof document !== 'undefined') {
           if(f<9){if(b[0]===10&&b.length!==1)return resultBox(out,'Frame '+(f+1)+': a strike is one ball (X)',[]);
             if(b[0]<10&&(b.length!==2||b[0]+b[1]>10))return resultBox(out,'Frame '+(f+1)+': two balls, at most 10 pins',[]);}
           else{if(b.length<2||b.length>3)return resultBox(out,'10th frame needs 2 or 3 balls',[]);
+            if((b[0]===10||b[0]+b[1]===10)&&b.length!==3)return resultBox(out,'10th frame: a strike or spare needs a fill ball (3 balls total)',[]);
             if(b[0]<10&&b[0]+b[1]>10)return resultBox(out,'10th frame: first two balls at most 10 pins',[]);
             if(b[0]<10&&b[0]+b[1]<10&&b.length===3)return resultBox(out,'10th frame: an open frame ends the game',[]);
             if(b[0]===10&&b[1]<10&&b.length===3&&b[1]+b[2]>10)return resultBox(out,'10th frame: after X then '+b[1]+', last ball is capped at '+(10-b[1]),[]);}
@@ -1163,6 +1173,8 @@ if (typeof document !== 'undefined') {
            'Use the weighted figure when groups, points or credits differ in size.']);
       },
       psatScore: function () {
+        var showPsat=s('mode')==='exact'?['rwScore','mathScore']:['rwCorrect','mathCorrect'];
+        ['rwCorrect','mathCorrect','rwScore','mathScore'].forEach(function(id){var el=document.getElementById('f-'+id);if(el&&el.closest('label'))el.closest('label').style.display=showPsat.indexOf(id)>-1?'':'none';});
         if(s('mode')==='exact'){var rw=v('rwScore'),ma=v('mathScore');
           if(!isFinite(rw)||!isFinite(ma)||rw<160||rw>760||ma<160||ma>760||rw%10!==0||ma%10!==0)return resultBox(out,'Enter official section scores from 160 to 760, in 10-point steps',[]);
           return resultBox(out,'Total '+(rw+ma),['Selection Index: '+fmt((2*rw+ma)/10,0),'Exact from the section scores you entered.']);}
@@ -1171,7 +1183,7 @@ if (typeof document !== 'undefined') {
         var rwEst=Math.round((160+rc/54*600)/10)*10, maEst=Math.round((160+mc/44*600)/10)*10;
         resultBox(out,'Estimated total '+(rwEst+maEst),
           ['Reading and Writing about '+rwEst+' (±30) · Math about '+maEst+' (±30)',
-           'Estimated Selection Index: '+fmt((2*rwEst+maEst)/10,0),
+           'Estimated total range: about '+(rwEst+maEst-60)+' to '+(rwEst+maEst+60)+' · Estimated Selection Index: '+fmt((2*rwEst+maEst)/10,0)+' (about ±9)',
            'Unofficial estimate. The digital PSAT is adaptive, so raw correct does not map to one official score.']);
       },
       gradeChart: function () {
@@ -1179,12 +1191,12 @@ if (typeof document !== 'undefined') {
         var used=s('rounding')==='round'?Math.round(p):p;
         var letter=s('scale')==='plain'?(used>=90?'A':used>=80?'B':used>=70?'C':used>=60?'D':'F'):letterFor(used);
         var rev=s('letter');
-        var ranges={'A+':'97-100','A':'93-96','A-':'90-92','B+':'87-89','B':'83-86','B-':'80-82','C+':'77-79','C':'73-76','C-':'70-72','D+':'67-69','D':'63-66','D-':'60-62','F':'below 60'};
+        var ranges={'A+':'97 and above','A':'93 to below 97','A-':'90 to below 93','B+':'87 to below 90','B':'83 to below 87','B-':'80 to below 83','C+':'77 to below 80','C':'73 to below 77','C-':'70 to below 73','D+':'67 to below 70','D':'63 to below 67','D-':'60 to below 63','F':'below 60'};
         var floors=[[97,'A+'],[93,'A'],[90,'A-'],[87,'B+'],[83,'B'],[80,'B-'],[77,'C+'],[73,'C'],[70,'C-'],[67,'D+'],[63,'D'],[60,'D-'],[0,'F']];
         var pm=letterFor(used), fi=floors.findIndex(function(r){return r[1]===pm;});
         var plainC=used>=90?'A':used>=80?'B':used>=70?'C':used>=60?'D':'F';
-        var mids={'A+':98.5,'A':94.5,'A-':91,'B+':88,'B':84.5,'B-':81,'C+':78,'C':74.5,'C-':71,'D+':68,'D':64.5,'D-':61};
-        var clines=['GPA points: '+fmt(pointsForPercent(used),1)+' · Plain letter: '+plainC+' · Band: '+ranges[pm]+'%'
+        var mids={'A+':98.5,'A':95,'A-':91.5,'B+':88.5,'B':85,'B-':81.5,'C+':78.5,'C':75,'C-':71.5,'D+':68.5,'D':65,'D-':61.5};
+        var clines=[(s('scale')==='plain'?'Plain-scale GPA points: '+fmt(plainC==='A'?4:plainC==='B'?3:plainC==='C'?2:plainC==='D'?1:0,1):'Plus/minus GPA points: '+fmt(pointsForPercent(used),1))+' · Plain letter: '+plainC+' · Band: '+ranges[pm]+'%'
           +(fi>0?' · '+fmt(floors[fi-1][0]-used,1)+' points below the '+floors[fi-1][1]+' band':'')
           +(p>100?' · Above 100% is extra credit.':''),
           'Reverse lookup: '+rev+' is the '+ranges[rev]+'% range on the plus/minus chart'
@@ -1196,20 +1208,20 @@ if (typeof document !== 'undefined') {
         extra.innerHTML='<h3>Grade percentage chart</h3><div class="table-wrap"><table class="data-table"><thead><tr><th>Percentage</th><th>Letter</th><th>GPA points</th></tr></thead><tbody>'+body+'</tbody></table></div>';
       },
       marksCalc: function () {
-        var subs=[['Maths',v('s1Obtained'),v('s1Total')],['English',v('s2Obtained'),v('s2Total')],['Science',v('s3Obtained'),v('s3Total')],['History',v('s4Obtained'),v('s4Total')]];
+        var subs=[['English Literature',v('s1Obtained'),v('s1Total')],['Mathematics',v('s2Obtained'),v('s2Total')],['Physics',v('s3Obtained'),v('s3Total')],['Art',v('s4Obtained'),v('s4Total')]];
         var obt=0,tot=0,lines=[];
         subs.forEach(function(x){if(isFinite(x[1])&&isFinite(x[2])&&x[2]>0){obt+=x[1];tot+=x[2];
           lines.push(x[0]+': '+fmt(x[1],1)+' of '+fmt(x[2],1)+' = '+fmt(x[1]/x[2]*100,1)+'%'+(x[1]>x[2]?' (over total: extra credit or a typo)':''));}});
         if(tot<=0)return resultBox(out,'Enter marks obtained and total marks',[]);
         var pct=obt/tot*100;
         if(s('gradeSystem')==='us')lines.push('Grade: <strong>'+letterFor(pct)+'</strong> on the US plus/minus example scale');
-        if(s('gradeSystem')==='cbse-example')lines.push('CBSE school example bands are illustrative only, not board grades.');
+        if(s('gradeSystem')==='cbse-example')lines.push('Illustrative example band only (not a board grade): '+(pct>=91?'A1 range':pct>=81?'A2 range':pct>=71?'B1 range':pct>=61?'B2 range':pct>=51?'C1 range':pct>=41?'C2 range':pct>=33?'D range':'E range')+'. Check your board marksheet for the official grade.');
         lines.push('Marks lost: '+fmt(tot-obt,1));
         if(isFinite(v('targetPercent'))&&isFinite(v('remainingTotal'))&&v('remainingTotal')>0){
-          var need=Math.ceil(v('targetPercent')*(tot+v('remainingTotal'))/100)-obt;
+          var need=Math.ceil((v('targetPercent')*(tot+v('remainingTotal'))/100-obt)*2)/2;
           lines.push(need<=0?'Target already reached.':need>v('remainingTotal')?'Target needs '+need+' of '+fmt(v('remainingTotal'),0)+' remaining marks, more than available.':
             'Planner: score '+need+' of the remaining '+fmt(v('remainingTotal'),0)+' marks ('+fmt(need/v('remainingTotal')*100,1)+'%) to reach '+fmt(v('targetPercent'),1)+'%.');}
-        resultBox(out,fmt(obt,0)+' of '+fmt(tot,0)+' = '+fmt(pct,2)+'%',lines);
+        resultBox(out,fmt(obt,1)+' of '+fmt(tot,1)+' = '+fmt(pct,2)+'%',lines);
       },
       gapCalc: function () {
         var pace=v('paceMinutes')*60+v('paceSeconds'), grad=v('gradient');
@@ -1219,15 +1231,20 @@ if (typeof document !== 'undefined') {
         function paceFmt(sec){var m=Math.floor(sec/60),ss=Math.round(sec%60);if(ss===60){m++;ss=0;}return m+':'+(ss<10?'0':'')+ss;}
         var perMile=s('unit')==='km'?outSec*1.609344:outSec, perKm=s('unit')==='km'?outSec:outSec/1.609344;
         resultBox(out,paceFmt(perMile)+' per mile',
-          ['Grade adjusted pace: '+paceFmt(perMile)+' per mile · '+paceFmt(perKm)+' per kilometre',
+          [(s('direction')==='flatToSlope'?'Slope pace at the same effort: ':'Grade adjusted pace: ')+paceFmt(perMile)+' per mile · '+paceFmt(perKm)+' per kilometre',
            'Energy cost '+fmt(cr,2)+' J/kg/m, '+fmt(cr/3.6,2)+'x flat cost (Minetti et al. 2002). Effort equivalence, not a holdable pace.']);
       },
       percentGpa: function () {
         var p=v('percent');if(!isFinite(p)||p<0)return resultBox(out,'Enter a percentage from 0 up',[]);
         var pts=pointsForPercent(p), linear=Math.min(4,p/25);
         var head=s('method')==='linear'?fmt(linear,2)+' GPA (linear estimate)':fmt(pts,1)+' GPA points';
-        resultBox(out,head,['Letter mapping: '+fmt(p,1)+'% = '+letterFor(p)+' = '+fmt(pts,1)+' GPA points.',
-          'Linear estimate: '+fmt(linear,2)+' (labelled estimate, not an official conversion).']);
+        var floors=[[97,'A+'],[93,'A'],[90,'A-'],[87,'B+'],[83,'B'],[80,'B-'],[77,'C+'],[73,'C'],[70,'C-'],[67,'D+'],[63,'D'],[60,'D-'],[0,'F']];
+        var fi=floors.findIndex(function(r){return r[1]===letterFor(p);});
+        var glines=['Letter mapping: '+fmt(p,1)+'% = '+letterFor(p)+' = '+fmt(pts,1)+' GPA points.',
+          'Linear estimate: '+fmt(linear,2)+(p>100?' (capped at 4.0; above 100% is extra credit)':'')+' (labelled estimate, not an official conversion).'];
+        if(fi>0)glines.push(fmt(floors[fi-1][0]-p,1)+' percentage points to the next letter band ('+floors[fi-1][1]+' at '+floors[fi-1][0]+'%).');
+        if(letterFor(p)!=='F')glines.push(fmt(p-floors[fi][0],1)+' points above the '+letterFor(p)+' floor (cushion).');
+        resultBox(out,head,glines);
       },
       percentGrade: function () {
         var p=v('percent');if(!isFinite(p)||p<0)return resultBox(out,'Enter a percentage from 0 up',[]);
@@ -1235,9 +1252,12 @@ if (typeof document !== 'undefined') {
         var head=s('scale')==='plain'?plain:pm;
         var floors=[[97,'A+'],[93,'A'],[90,'A-'],[87,'B+'],[83,'B'],[80,'B-'],[77,'C+'],[73,'C'],[70,'C-'],[67,'D+'],[63,'D'],[60,'D-'],[0,'F']];
         var fi=floors.findIndex(function(r){return r[1]===pm;});
-        var lines=['Plus/minus: '+pm+' · Plain scale: '+plain+' · GPA points: '+fmt(pointsForPercent(p),1)+(p>100?' · Above 100% is extra credit.':'')];
-        if(fi>0)lines.push(fmt(floors[fi-1][0]-p,1)+' points to the next grade up ('+floors[fi-1][1]+' at '+floors[fi-1][0]+'%).');
-        if(pm!=='F')lines.push(fmt(p-floors[fi][0],1)+' points above the '+pm+' floor ('+floors[fi][0]+'%).');
+        var lines=['Plus/minus: '+pm+' · Plain scale: '+plain+' · '+(s('scale')==='plain'?'Plain-scale GPA points: '+fmt(plain==='A'?4:plain==='B'?3:plain==='C'?2:plain==='D'?1:0,1):'Plus/minus GPA points: '+fmt(pointsForPercent(p),1))+(p>100?' · Above 100% is extra credit.':'')];
+        if(s('scale')==='plain'){var pf=[[90,'A'],[80,'B'],[70,'C'],[60,'D'],[0,'F']];var pi=pf.findIndex(function(r){return r[1]===plain;});
+          if(pi>0)lines.push(fmt(pf[pi-1][0]-p,1)+' points to the next plain grade up ('+pf[pi-1][1]+' at '+pf[pi-1][0]+'%).');
+          if(plain!=='F')lines.push(fmt(p-pf[pi][0],1)+' points above the plain '+plain+' floor ('+pf[pi][0]+'%).');}
+        else{if(fi>0)lines.push(fmt(floors[fi-1][0]-p,1)+' points to the next grade up ('+floors[fi-1][1]+' at '+floors[fi-1][0]+'%).');
+        if(pm!=='F')lines.push(fmt(p-floors[fi][0],1)+' points above the '+pm+' floor ('+floors[fi][0]+'%).');}
         resultBox(out,fmt(p,1)+'% = '+head,lines);
       },
       attendance: function () {
@@ -1258,7 +1278,7 @@ if (typeof document !== 'undefined') {
        optional fields are ignored; filled out-of-range values stop the
        calculation with a clear message instead of a nonsense result. */
     var FIELD_RULES = {
-      needed: [['current','Current grade',0,null],['desired','Target grade',0,100],['weight','Final weight',0,100,true],
+      needed: [['current','Current grade',0,null],['desired','Target grade',0,100],['weight','Remaining assessment weight',0,100,true],
         ['expected','Expected final score',0,null],['passGrade','Passing grade',0,100],['mustPass','Must-pass final score',0,100],
         ['adv-testsWeight','Tests category weight',0,100,true],['adv-testsTaken','Tests taken',0,null],
         ['adv-countsAs','Final counts as (tests)',0,null,true],['adv-testsAverage','Tests average',0,null],
@@ -1312,16 +1332,16 @@ if (typeof document !== 'undefined') {
         ['frq3','Free-response Q3',0,9],['frq4','Free-response Q4',0,9],['frq5','Free-response Q5',0,9],['frq6','Free-response Q6',0,9]],
       bowling: [['totalPins','Total pins',0,null],['games','Games bowled',0,null,true],
         ['basis','Handicap basis score',0,null,true],['handicapPercent','Handicap percentage',0,100]],
-      averagePercentage: [['percent1','Percentage 1',0,null],['weight1','Weight 1',0,null],
-        ['percent2','Percentage 2',0,null],['weight2','Weight 2',0,null],
-        ['percent3','Percentage 3',0,null],['weight3','Weight 3',0,null]],
+      averagePercentage: [['percent1','Percentage 1',-1000,null],['weight1','Weight 1',0,null],
+        ['percent2','Percentage 2',-1000,null],['weight2','Weight 2',0,null],
+        ['percent3','Percentage 3',-1000,null],['weight3','Weight 3',0,null]],
       psatScore: [['rwCorrect','Reading and Writing correct',0,54],['mathCorrect','Math correct',0,44],
         ['rwScore','Reading and Writing score',160,760],['mathScore','Math score',160,760]],
       gradeChart: [['percent','Percentage',0,null]],
-      marksCalc: [['s1Obtained','Maths marks obtained',0,null],['s1Total','Maths total marks',0,null,true],
-        ['s2Obtained','English marks obtained',0,null],['s2Total','English total marks',0,null,true],
-        ['s3Obtained','Science marks obtained',0,null],['s3Total','Science total marks',0,null,true],
-        ['s4Obtained','History marks obtained',0,null],['s4Total','History total marks',0,null,true],
+      marksCalc: [['s1Obtained','English Literature marks obtained',0,null],['s1Total','English Literature total marks',0,null],
+        ['s2Obtained','Mathematics marks obtained',0,null],['s2Total','Mathematics total marks',0,null],
+        ['s3Obtained','Physics marks obtained',0,null],['s3Total','Physics total marks',0,null],
+        ['s4Obtained','Art marks obtained',0,null],['s4Total','Art total marks',0,null],
         ['targetPercent','Target overall percentage',0,100],['remainingTotal','Total marks still to come',0,null]],
       gapCalc: [['paceMinutes','Pace minutes',0,null],['paceSeconds','Pace seconds',0,59],['gradient','Gradient',-45,45]],
       percentGpa: [['percent','Percentage',0,null]],
@@ -1406,6 +1426,7 @@ if (typeof document !== 'undefined') {
       if (cfg.engine === 'gapCalc')
         crossCheck(isFinite(v('paceMinutes')) && isFinite(v('paceSeconds')) && v('paceMinutes') * 60 + v('paceSeconds') <= 0,
           'Pace must be above 0.', 'paceMinutes');
+      if (cfg.engine === 'winPct') crossCheck(['wins','losses','ties'].some(function(id){return isFinite(v(id))&&v(id)%1!==0;}), 'Wins, losses and ties must be whole numbers.', 'wins');
       if (cfg.engine === 'pctDecrease')
         crossCheck(v('start') === 0, 'Starting value cannot be 0 for a percentage decrease.', 'start');
       if (cross.length) {

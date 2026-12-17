@@ -54,7 +54,7 @@
 - [ACT Score Calculator](https://gpaandgrade.com/act-score-calculator/): ACT score calculator: enter English, Math and Reading section scores (1–36) to get your composite score, with optional Science shown separately.
 - [Win Percentage Calculator](https://gpaandgrade.com/win-percentage-calculator/): Win percentage calculator: enter wins, losses and ties to get your win percentage and .682-style decimal, with NFL, MLB and soccer tie rules explained.
 - [Final Exam Calculator](https://gpaandgrade.com/final-exam-calculator/): Work out the exam score itself: enter current grade, final weight and desired grade for the exact final exam score needed, pass line and what-if scores.
-- [Letter Grade Scale](https://gpaandgrade.com/letter-grade-scale/): Letter grade scale chart: plain A-F bands, plus/minus bands with GPA points, boundary and rounding rules, and NCES vs College Board scales compared.
+- [Letter Grade Scale](https://gpaandgrade.com/letter-grade-scale/): Letter grade scale chart: plain A-F bands, plus/minus bands with GPA points, and boundary and rounding rules. Your school scale is final.
 - [Grade Weight Calculator](https://gpaandgrade.com/grade-weight-calculator/): Grade weight calculator: see how much an assignment moves your grade, the weight or score you need for a target, and one item's share of a category.
 - [Final Exam Grade Calculator](https://gpaandgrade.com/final-exam-grade-calculator/): Final exam grade calculator: turn final exam points into a percentage and letter grade, see points needed for an A or to pass, and the grade you need.
 - [GPA to Letter Grade](https://gpaandgrade.com/gpa-to-letter-grade/): GPA to letter grade converter and chart: 2.5 GPA is a C+/B− average, 3.4 is B+, 3.0 is B, 2.0 is C. Standard 4.0 scale, honest halfway answers.
@@ -64,7 +64,7 @@
 - [Grade Conversion Calculator](https://gpaandgrade.com/grade-conversion-calculator/): Convert grades between percentage, letter, GPA 4.0, 5.0 weighted and ECTS. Honest chart: 84% is B 3.0, weighted GPAs convert as a range.
 - [GPA Calculator 4.0 Scale](https://gpaandgrade.com/gpa-calculator-4.0-scale/): GPA calculator on the standard 4.0 scale: A is 4.0, B is 3.0. A 4.0 GPA is straight As, typically 93-100%. Weighted 4.0 explained. Free, no sign-up.
 - [What Is My Grade Calculator](https://gpaandgrade.com/what-is-my-grade-calculator/): What is my grade right now? Add graded points for your class percentage and letter, and check how your syllabus counts. Free.
-- [Homework Grade Calculator](https://gpaandgrade.com/homework-grade-calculator/): Homework grade calculator: average homework scores, with drop-lowest, missing-zero and course-weight examples explained. Free, no sign-up.
+- [Homework Grade Calculator](https://gpaandgrade.com/homework-grade-calculator/): Homework grade calculator: average homework percentages, with points, drop-lowest, missing-zero and course-weight methods explained. Free.
 - [CGPA to Percentage Calculator](https://gpaandgrade.com/cgpa-to-percentage-calculator/): CGPA to percentage calculator: 8.5 CGPA is 80.75% by CBSE ×9.5, 85% by ×10. Pick your university formula, there is no universal multiplier.
 - [AP Calc AB Score Calculator](https://gpaandgrade.com/ap-calc-ab-score-calculator/): AP Calc AB score calculator: enter multiple-choice and free-response points for a composite out of 100 and an estimated 1–5 score. Unofficial estimate.
 - [Bowling Score Calculator](https://gpaandgrade.com/bowling-score-calculator/): Bowling score calculator: enter a complete game in score-sheet notation for frame totals, strike and spare bonuses, average and handicap.
@@ -79,12 +79,12 @@
 - [Grade Calculators](https://gpaandgrade.com/grade-calculators/): Grade calculators: 29 free tools for class grades by category weight, points or letter, plus what you need on the final exam.
 - [GPA Calculators](https://gpaandgrade.com/gpa-calculators/): GPA calculators: 16 free tools for semester, cumulative, weighted and unweighted GPA for school and college, with conversions.
 - [Exam Score Calculators](https://gpaandgrade.com/exam-score-calculators/): Exam score calculators: 7 free tools to estimate AP, ACT, PSAT and IB scores from published scales. Estimates only, not affiliated.
-- [Percentage & Math Calculators](https://gpaandgrade.com/percentage-math-calculators/): Percentage and math calculators: 10 free tools for percentages, marks, averages and the math students and teachers use weekly.
+- [Percentage & Math Calculators](https://gpaandgrade.com/percentage-math-calculators/): Percentage and math calculators: 10 free tools for percentages, marks, averages and the math students and teachers use.
 - [Teacher & Classroom](https://gpaandgrade.com/teacher-classroom-calculators/): Teacher and classroom calculators: 8 free tools for gradebooks, homework, quizzes, attendance and portal grade checks.
 - [School, Age & Sport](https://gpaandgrade.com/school-age-sport-calculators/): School, age and sport calculators: age by grade, bowling scoring and grade adjusted pace, free with worked examples.
-- [About GPA & Grade](https://gpaandgrade.com/about/): Free grade and GPA calculators for US students, teachers and parents, with formulas and worked examples on every tool page.
-- [Sources and data](https://gpaandgrade.com/sources/): Official sources behind GPAandGrade scales and data, with check dates.
-- [Affiliate disclosure](https://gpaandgrade.com/affiliate-disclosure/): How GPAandGrade makes money: ads, affiliate links, paid kits and sponsorship, always labelled.
+- [About GPA & Grade](https://gpaandgrade.com/about/): Free grade and GPA calculators for students, teachers and parents, with formulas and worked examples on every tool page.
+- [Sources and data](https://gpaandgrade.com/sources/): Publisher and reference sources behind GPA & Grade scales and data, with check dates.
+- [Affiliate disclosure](https://gpaandgrade.com/affiliate-disclosure/): How GPA & Grade may make money in future: ads, affiliate links, paid kits and sponsorship, always labelled.
 - [Contact](https://gpaandgrade.com/contact/): Contact GPAandGrade about corrections, sponsorship and service leads.
 - [Sponsor a calculator](https://gpaandgrade.com/sponsor/): Sponsor a GPAandGrade tool or page. Placements are labelled as sponsored.
 - [Privacy](https://gpaandgrade.com/privacy/): GPAandGrade calculators run in your browser. Grades you enter are not sent to us.
