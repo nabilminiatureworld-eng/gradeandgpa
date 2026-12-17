@@ -1170,8 +1170,8 @@ if (typeof document !== 'undefined') {
         if(!isFinite(cg)||cg<0||cg>10)return resultBox(out,'Enter a CGPA from 0 to 10',[]);
         var mult=9.5,off=0,label='CBSE indicative (x 9.5)';
         if(rule==='times-10'){mult=10;label='x 10 rule';}
-        if(rule==='minus-0.75-times-10'){mult=10;off=0.75;label='(CGPA - 0.75) x 10 rule';}
-        if(rule==='minus-0.5-times-10'){mult=10;off=0.5;label='(CGPA - 0.5) x 10 rule';}
+        if(rule==='minus-0.75-times-10'){mult=10;off=0.75;label='example offset rule (CGPA - 0.75) x 10';}
+        if(rule==='minus-0.5-times-10'){mult=10;off=0.5;label='example offset rule (CGPA - 0.5) x 10';}
         if(rule==='custom'){mult=v('customMultiplier');off=isFinite(v('customOffset'))?v('customOffset'):0;label='your custom rule: (CGPA - '+fmt(off,2)+') x '+fmt(mult,2);if(off<-2||off>2)return resultBox(out,'Custom offset must be between -2 and 2',['Check your institution rule; a larger offset is almost certainly a typing error.']);}
         if(!isFinite(mult)||mult<=0)return resultBox(out,'Enter a custom multiplier above 0',[]);
         var pct=(cg-off)*mult, lines=['Rule: '+label+'. No universal CGPA to percentage formula exists; use your institution rule.'];
@@ -1536,6 +1536,16 @@ if (typeof document !== 'undefined') {
       return runEngine();
     }
     $$('input,select', root).forEach(function (i) { i.addEventListener('input', run); });
+    if (cfg.engine === 'gradeConversion') {
+      var modeSel = $('#f-mode', root);
+      if (modeSel) modeSel.addEventListener('change', function () {
+        var valEl = $('#f-value', root);
+        if (!valEl) return;
+        if (modeSel.value === 'scale') { valEl.value = 8.5; var sm=$('#f-sourceMax',root), tm=$('#f-targetMax',root); if(sm)sm.value=10; if(tm)tm.value=4; }
+        else if (modeSel.value === 'percent') { valEl.value = 84; }
+        run();
+      });
+    }
     var resetBtn = $('.reset-fields', root);
     if (resetBtn) resetBtn.addEventListener('click', function(){ $$('input',root).forEach(function(i){i.value='';}); $$('select',root).forEach(function(sel){ var d=sel.querySelector('option[selected]'); sel.value=d?d.value:sel.options[0].value; }); var ex=document.querySelector('.example-pill'); if(ex)ex.remove(); run(); });
     if (cfg.engine === 'needed' && cfg.finalPack) {
