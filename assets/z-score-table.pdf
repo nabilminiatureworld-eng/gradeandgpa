@@ -51,7 +51,7 @@ BT /F2 17 Tf 1 1 1 rg 44 752 Td (Z Score Table - Percentile and Area for Common 
 BT /F2 17 Tf 1 1 1 rg 44 732 Td (Values) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 638 Td (z = [x - mean] / standard deviation. Preset: [85 - 70] / 10 = 1.5.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 616 Td (Percentile = area left of z x 100. z=1.5: left 0.9332, right 0.0668,) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (93.32nd percentile [calculator displays 93.3].) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 594 Td (93.3rd percentile [calculator displays 93.32].) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (z: -3 0.13% | -2 2.28% | -1 15.87% | 0 50% | 1 84.13% | 1.5 93.32%) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (1.645 95% | 1.96 97.5% | 2 97.72% | 2.576 99.5% | 3 99.87%.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Source: standard normal CDF, NIST/SEMATECH e-Handbook table,) Tj ET

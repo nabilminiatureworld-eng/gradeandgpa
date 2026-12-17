@@ -49,7 +49,7 @@
 - [Percentage Decrease Calculator](https://gpaandgrade.com/percentage-decrease-calculator/): Percentage decrease calculator: enter starting and ending values to find the percent drop, difference and formula. 80 to 60 is a 25% decrease.
 - [What Grade Is a 10 Year Old In?](https://gpaandgrade.com/what-grade-is-a-10-year-old-in/): A 10 year old is typically in 5th grade in the US, but birthday and cutoff can mean 4th or 6th. Check the age-by-grade chart and confirm with your district.
 - [Percentage Off Calculator](https://gpaandgrade.com/percentage-off-calculator/): Percentage off calculator: enter the original price and discount to get the sale price and savings, plus optional sales tax on the discounted price.
-- [Z Score Calculator](https://gpaandgrade.com/z-score-calculator/): Z score calculator: enter a score, mean and standard deviation for the z-score and percentile — 85 vs a mean of 70 (SD 10) is z = 1.5, 93.32nd percentile.
+- [Z Score Calculator](https://gpaandgrade.com/z-score-calculator/): Z score calculator: enter a score, mean and standard deviation for the z-score and percentile — 85 vs a mean of 70 (SD 10) is z = 1.5, 93.3rd percentile.
 - [College Grade Calculator](https://gpaandgrade.com/college-grade-calculator/): Free college grade calculator: enter midterm, final, projects and homework with syllabus weights. 82, 88, 91 and 94 at 25/35/25/15% = 88.15%, a B+.
 - [ACT Score Calculator](https://gpaandgrade.com/act-score-calculator/): ACT score calculator: enter English, Math and Reading section scores (1–36) to get your composite score, with optional Science shown separately.
 - [Win Percentage Calculator](https://gpaandgrade.com/win-percentage-calculator/): Win percentage calculator: enter wins, losses and ties to get your win percentage and .682-style decimal, with NFL, MLB and soccer tie rules explained.
@@ -58,7 +58,7 @@
 - [Grade Weight Calculator](https://gpaandgrade.com/grade-weight-calculator/): Grade weight calculator: see how much an assignment moves your grade, the weight or score you need for a target, and one item's share of a category.
 - [Final Exam Grade Calculator](https://gpaandgrade.com/final-exam-grade-calculator/): Final exam grade calculator: turn final exam points into a percentage and letter grade, see points needed for an A or to pass, and the grade you need.
 - [GPA to Letter Grade](https://gpaandgrade.com/gpa-to-letter-grade/): GPA to letter grade converter and chart: 2.5 GPA is a C+/B− average, 3.4 is B+, 3.0 is B, 2.0 is C. Standard 4.0 scale, honest halfway answers.
-- [Test Percentage Calculator](https://gpaandgrade.com/test-percentage-calculator/): Test percentage calculator: 15/20 is 75%, 16/20 is 80%, 11/13 is 84.62%. Enter correct answers or points for %, letter grade, wrong count and chart.
+- [Test Percentage Calculator](https://gpaandgrade.com/test-percentage-calculator/): Test percentage calculator: 15/20 is 75%, 16/20 is 80%, 11/13 is 84.62%. Enter correct answers or points for % and letter grade.
 - [Teacher Grade Calculator](https://gpaandgrade.com/teacher-grade-calculator/): Teacher grade calculator: check a weighted course grade and what a student still needs, with a quick stack check by number wrong. Free, no sign-up.
 - [Gradebook Calculator](https://gpaandgrade.com/gradebook-calculator/): Gradebook calculator: enter homework, quizzes and tests points and weights for one student, plus class mean and median. Free, no sign-up.
 - [Grade Conversion Calculator](https://gpaandgrade.com/grade-conversion-calculator/): Convert grades between percentage, letter, GPA 4.0, 5.0 weighted and ECTS. Honest chart: 84% is B 3.0, weighted GPAs convert as a range.
@@ -81,11 +81,11 @@
 - [Exam Score Calculators](https://gpaandgrade.com/exam-score-calculators/): Exam score calculators: 7 free tools to estimate AP, ACT, PSAT and IB scores from published scales. Estimates only, not affiliated.
 - [Percentage & Math Calculators](https://gpaandgrade.com/percentage-math-calculators/): Percentage and math calculators: 10 free tools for percentages, marks, averages and the math students and teachers use.
 - [Teacher & Classroom](https://gpaandgrade.com/teacher-classroom-calculators/): Teacher and classroom calculators: 8 free tools for gradebooks, homework, quizzes, attendance and portal grade checks.
-- [School, Age & Sport](https://gpaandgrade.com/school-age-sport-calculators/): School, age and sport calculators: age by grade, bowling scoring and grade adjusted pace, free with worked examples.
+- [School, Age & Sport](https://gpaandgrade.com/school-age-sport-calculators/): School, age and sport calculators: 3 free tools for age by grade, bowling scoring and grade adjusted pace, with worked examples.
 - [About GPA & Grade](https://gpaandgrade.com/about/): Free grade and GPA calculators for students, teachers and parents, with formulas and worked examples on every tool page.
 - [Sources and data](https://gpaandgrade.com/sources/): Publisher and reference sources behind GPA & Grade scales and data, with check dates.
 - [Affiliate disclosure](https://gpaandgrade.com/affiliate-disclosure/): How GPA & Grade may make money in future: ads, affiliate links, paid kits and sponsorship, always labelled.
-- [Contact](https://gpaandgrade.com/contact/): Contact GPAandGrade about corrections, sponsorship and service leads.
+- [Contact](https://gpaandgrade.com/contact/): Contact GPA & Grade about corrections and sponsorship. Feedback is public on GitHub Issues.
 - [Sponsor a calculator](https://gpaandgrade.com/sponsor/): Sponsor a GPAandGrade tool or page. Placements are labelled as sponsored.
 - [Privacy](https://gpaandgrade.com/privacy/): GPAandGrade calculators run in your browser. Grades you enter are not sent to us.
 - [Terms of use](https://gpaandgrade.com/terms/): Free calculators for guidance. Confirm official grades with your school.
