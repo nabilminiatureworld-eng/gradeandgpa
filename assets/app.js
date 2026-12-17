@@ -1353,16 +1353,16 @@ if (typeof document !== 'undefined') {
           :'Grade adjusted pace (flat equivalent): ';
         resultBox(out,headline,
           [label+paceFmt(perMile)+' per mile · '+paceFmt(perKm)+' per kilometre',
-           'Energy cost '+fmt(cr,2)+' J/kg/m, '+fmt(cr/3.6,2)+'x flat cost (Minetti et al. 2002). Effort equivalence, not a holdable pace.']);
+           'Energy cost '+fmt(cr,2)+' J/kg/m, '+fmt(cr/3.6,2)+'x flat cost (Minetti et al. 2002). '+(s('direction')==='flatToSlope'?'That slope pace is the pace to run at the same effort.':'Effort equivalence, not a holdable pace.')]);
       },
       percentGpa: function () {
         var p=v('percent');if(!isFinite(p)||p<0)return resultBox(out,'Enter a percentage from 0 up',[]);
         var pts=pointsForPercent(p), linear=Math.min(4,p/25);
-        var head=s('method')==='linear'?fmt(linear,2)+' GPA (linear estimate)':fixedHalfUp(pts,1)+' GPA points';
+        var head=s('method')==='linear'?fixedHalfUp(linear,2)+' GPA (linear estimate)':fixedHalfUp(pts,1)+' GPA points';
         var floors=[[97,'A+'],[93,'A'],[90,'A-'],[87,'B+'],[83,'B'],[80,'B-'],[77,'C+'],[73,'C'],[70,'C-'],[67,'D+'],[63,'D'],[60,'D-'],[0,'F']];
         var fi=floors.findIndex(function(r){return r[1]===letterFor(p);});
         var glines=['Letter mapping: '+fmt(p,1)+'% = '+letterFor(p)+' = '+fixedHalfUp(pts,1)+' GPA points.',
-          'Linear estimate: '+fmt(linear,2)+(p>100?' (capped at 4.0; above 100% is extra credit)':'')+' (labelled estimate, not an official conversion).'];
+          'Linear estimate: '+fixedHalfUp(linear,2)+(p>100?' (capped at 4.0; above 100% is extra credit)':'')+' (labelled estimate, not an official conversion).'];
         if(fi>0){var toNext=floors[fi-1][0]-p;glines.push(fmt(toNext,1)+(fixedHalfUp(toNext,1)==='1.0'?' percentage point':' percentage points')+' to the next letter band ('+floors[fi-1][1]+' at '+floors[fi-1][0]+'%).');}
         if(letterFor(p)!=='F'){var cushion=p-floors[fi][0];glines.push(fmt(cushion,1)+(fixedHalfUp(cushion,1)==='1.0'?' point':' points')+' above the '+letterFor(p)+' floor (cushion).');}
         resultBox(out,head,glines);
