@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 4218 >>
+<< /Length 4253 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -68,14 +68,14 @@ BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Unofficial estimate. Independent,
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (College Board. AP is a College Board trademark. Checked 17 Dec 2026.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (FORMAT FROM MAY 2027 [both AB and BC]) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (Section I: 42 MCQ, 1h40, 50% [Part A 29 no calculator,) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (Part B 13 graphing calculator].) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (Part B 13, graphing calculator required for some questions].) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (Section II: 6 FRQ, 1h30, 50% [Part A 2 calculator-required,) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (Part B 4 no calculator]. Total 3h10, hybrid digital.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (May 2026 and earlier: 45 MCQ in 1h45. Divide by 45 for those.) Tj ET
 0.965 0.843 0.478 rg 44 347 26 4 re f
 BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 352 Td (COMPOSITE) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (Composite/100 = MCQ correct / MCQ total x 50 + FRQ points / 54 x 50) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (Example: 28/42 MCQ [33.33] + FRQ 29/54 [26.85] = 60.19, est. 4.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (BC example: 30/42 MCQ [35.71] + FRQ 31/54 [28.70] = 64.42, est. BC 5.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (One MCQ correct is about 1.19 composite [2027]; one FRQ point 0.93.) Tj ET
 0.965 0.843 0.478 rg 44 237 26 4 re f
 BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 242 Td (YOUR NUMBERS:) Tj ET
@@ -94,7 +94,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 3964 >>
+<< /Length 3898 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -132,8 +132,8 @@ stream
 0.965 0.843 0.478 rg 548 746 m 548 758 558 768 570 768 c 582 768 592 758 592 746 c 592 734 582 724 570 724 c 558 724 548 734 548 746 c f
 BT /F2 15 Tf 0.145 0.039 0.369 rg 558 740 Td (A+) Tj ET
 BT /F2 10 Tf 0.965 0.843 0.478 rg 44 770 Td (GPAandGrade.com  -  free grade and GPA calculators) Tj ET
-BT /F2 17 Tf 1 1 1 rg 44 752 Td (ESTIMATED SCORE LINES [estimates, boundaries move) Tj ET
-BT /F2 17 Tf 1 1 1 rg 44 732 Td (yearly]) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 752 Td (ESTIMATED SCORE LINES [unsourced planning estimates,) Tj ET
+BT /F2 17 Tf 1 1 1 rg 44 732 Td (not cutoffs]) Tj ET
 BT /F2 10 Tf 0.165 0.039 0.369 rg 44 678 Td (PLUS/MINUS GRADE SCALE - A- FROM 90, A FROM 93) Tj ET
 0.624 0.890 0.733 rg 44 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 52 648 Td (A-/A) Tj ET
@@ -150,22 +150,21 @@ BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
 0.949 0.643 0.620 rg 468 628 100 38 re f
 BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
 BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (AB default: 5 from 64.8, 4 from 48.1, 3 from 35.2, 2 from 25.0.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (BC default [rounded]: 5 from about 63, 4 from about 52, 3 from about 39, 2 from about) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (32.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Within 3 composite points of a line = borderline; either score) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (is in play. College Board publishes no current raw cutoffs.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (SCORE MEANINGS [College Board scale]) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (5 extremely well qualified, 4 very well qualified, 3 qualified,) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (2 possibly qualified, 1 no recommendation.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (BC takers also get an AB subscore [about 60% AB topics]; totals) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (cannot estimate it. AB takers get no subscore.) Tj ET
-0.965 0.843 0.478 rg 44 303 26 4 re f
-BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 308 Td (PRACTICE LOG) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (Date ______ Exam AB/BC ______ Format 42/45 ______) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (MCQ correct ______  FRQ Q1-Q6 __ __ __ __ __ __  Total /54 ______) Tj ET
-BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (Composite ______  Estimated score ______  Borderline? ______) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (gpaandgrade.com/ap-calc-score-calculator/) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (AB planning lines: 5 from 64.8, 4 from 48.1, 3 from 35.2, 2 from 25.0.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (BC planning lines: 5 from 63, 4 from 52, 3 from 39, 2 from 32.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Within 3 composite points of a line = borderline; either score) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (is in play. College Board publishes no current raw cutoffs.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (SCORE MEANINGS [College Board scale]) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (5 extremely well qualified, 4 very well qualified, 3 qualified,) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (2 possibly qualified, 1 no recommendation.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (BC takers also get an AB subscore [about 60% AB topics]; totals) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (cannot estimate it. AB takers get no subscore.) Tj ET
+0.965 0.843 0.478 rg 44 325 26 4 re f
+BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 330 Td (PRACTICE LOG) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (Date ______ Exam AB/BC ______ Format 42/45 ______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (MCQ correct ______  FRQ Q1-Q6 __ __ __ __ __ __  Total /54 ______) Tj ET
+BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (Composite ______  Estimated score ______  Borderline? ______) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (gpaandgrade.com/ap-calc-score-calculator/) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
 BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve.) Tj ET
@@ -188,13 +187,13 @@ xref
 0000000058 00000 n 
 0000000121 00000 n 
 0000000267 00000 n 
-0000004537 00000 n 
-0000004683 00000 n 
-0000008699 00000 n 
-0000008769 00000 n 
-0000008844 00000 n 
+0000004572 00000 n 
+0000004718 00000 n 
+0000008668 00000 n 
+0000008738 00000 n 
+0000008813 00000 n 
 trailer
 << /Size 10 /Root 1 0 R >>
 startxref
-8912
+8881
 %%EOF
