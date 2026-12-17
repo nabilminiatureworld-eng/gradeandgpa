@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 4149 >>
+<< /Length 4121 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -71,8 +71,8 @@ BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 506 Td (THE FORMULA) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (Overall % = [sum of marks obtained / sum of total marks] x 100) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (Add marks first, divide once. Never average subject percentages) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (when totals differ.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (Example: 85/100 + 78/100 + 92/100 + 70/80 = 325/380 = 85.53%.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (Averaging 85, 78, 92 and 87.5 gives 85.63% - close here, wrong) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (Example: 62/75 + 88/100 + 41/60 + 36/40 = 227/275 = 82.55%.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 396 Td (Averaging 82.67, 88, 68.33 and 90 gives 82.25% - close here, wrong) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (in principle.) Tj ET
 0.965 0.843 0.478 rg 44 325 26 4 re f
 BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 330 Td (MARKSHEET) Tj ET
@@ -85,7 +85,7 @@ BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (_________________  ________   ___
 BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 176 Td (Totals: obtained ________  total ________  overall ______%) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
-BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve.) Tj ET
 BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues/new   |   gpaandgrade.com) Tj ET
 endstream
 endobj
@@ -93,7 +93,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 4103 >>
+<< /Length 4082 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -156,19 +156,19 @@ BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (Obtained so far ______   Still ne
 BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (Marks remaining ______   Needed as % of remaining ______%) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (If still needed is more than marks remaining, the target is) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (impossible - lower it or check retake rules.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (Example: done 325/380, remaining 120, target 85% of 500.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (Needed overall 425, still needed 100 of 120 = 83.33% of the rest.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (A 95% target would need 150 of 120 - impossible.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 374 Td (Example: done 227/275, remaining 125, target 85% of 400.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (Needed overall 340, still needed 113 of 125 = 90.4% of the rest.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 330 Td (A 95% target would need 153 of 125 - impossible.) Tj ET
 0.965 0.843 0.478 rg 44 281 26 4 re f
 BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 286 Td (GRADE SYSTEMS - READ THE LABEL) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (US plus/minus example: 85.53% is a B [83-86].) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (US plus/minus example: 82.55% is a B- [80 to below 83].) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (CBSE board grades are positional [A1 = top eighth of passed) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 220 Td (candidates]; fixed bands are school/internal examples only.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 198 Td (No universal pass percentage or marks-to-grade conversion exists.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td (gpaandgrade.com/marks-calculator/) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
-BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve.) Tj ET
 BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues/new   |   gpaandgrade.com) Tj ET
 endstream
 endobj
@@ -188,13 +188,13 @@ xref
 0000000058 00000 n 
 0000000121 00000 n 
 0000000267 00000 n 
-0000004468 00000 n 
-0000004614 00000 n 
-0000008769 00000 n 
-0000008839 00000 n 
-0000008914 00000 n 
+0000004440 00000 n 
+0000004586 00000 n 
+0000008720 00000 n 
+0000008790 00000 n 
+0000008865 00000 n 
 trailer
 << /Size 10 /Root 1 0 R >>
 startxref
-8982
+8933
 %%EOF

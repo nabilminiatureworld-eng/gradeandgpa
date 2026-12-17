@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 3941 >>
+<< /Length 3910 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -65,8 +65,8 @@ BT /F1 10 Tf 0.165 0.039 0.369 rg 370 634 Td (60-69) Tj ET
 BT /F2 15 Tf 0.165 0.039 0.369 rg 476 648 Td (F) Tj ET
 BT /F1 10 Tf 0.165 0.039 0.369 rg 476 634 Td (Below 60) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 572 Td (Formula: semester grade = Q1 x w1 + Q2 x w2 + exam x we, divided by total weight.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (Common example 40/40/20: 89 x 0.4 + 92 x 0.4 + 85 x 0.2 = 89.4%, a B+.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Other common examples: 45/45/10, 37.5/37.5/25, 50/50 no exam, trimester thirds.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 550 Td (Example 40/40/20: 89 x 0.4 + 92 x 0.4 + 85 x 0.2 = 89.4%, a B+.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Other examples on this page: 45/45/10, 37.5/37.5/25, 50/50 no exam, trimester thirds.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Your handbook or syllabus split is the authority; there is no national standard.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (Plus/minus scale: A+ 97, A 93, A- 90, B+ 87, B 83, B- 80, C+ 77, C 73, C- 70,) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (D+ 67, D 63, D- 60, F below 60. Letter from exact percentage.) Tj ET
@@ -81,7 +81,7 @@ BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (_________________________________
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (Notes: __________________________________) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
-BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve.) Tj ET
 BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues/new   |   gpaandgrade.com) Tj ET
 endstream
 endobj
@@ -89,7 +89,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 3984 >>
+<< /Length 3954 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -162,7 +162,7 @@ BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (_________________________________
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (Notes: __________________________________) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
-BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve.) Tj ET
 BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues/new   |   gpaandgrade.com) Tj ET
 endstream
 endobj
@@ -182,13 +182,13 @@ xref
 0000000058 00000 n 
 0000000121 00000 n 
 0000000267 00000 n 
-0000004260 00000 n 
-0000004406 00000 n 
-0000008442 00000 n 
-0000008512 00000 n 
-0000008587 00000 n 
+0000004229 00000 n 
+0000004375 00000 n 
+0000008381 00000 n 
+0000008451 00000 n 
+0000008526 00000 n 
 trailer
 << /Size 10 /Root 1 0 R >>
 startxref
-8655
+8594
 %%EOF

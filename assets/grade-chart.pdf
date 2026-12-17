@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 3972 >>
+<< /Length 3942 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -85,7 +85,7 @@ BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 154 Td (plus/minus cut-offs vary by schoo
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 132 Td (Calculator: https://gpaandgrade.com/) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
-BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve.) Tj ET
 BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues/new   |   gpaandgrade.com) Tj ET
 endstream
 endobj
@@ -93,7 +93,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 3656 >>
+<< /Length 3626 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -163,7 +163,7 @@ BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (Missing work to turn in: ________
 BT /F3 10.5 Tf 0.165 0.039 0.369 rg 44 242 Td (Lowest score dropped?  Yes / No   Extra credit: __________) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
-BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve.) Tj ET
 BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues/new   |   gpaandgrade.com) Tj ET
 endstream
 endobj
@@ -183,13 +183,13 @@ xref
 0000000058 00000 n 
 0000000121 00000 n 
 0000000267 00000 n 
-0000004291 00000 n 
-0000004437 00000 n 
-0000008145 00000 n 
-0000008215 00000 n 
-0000008290 00000 n 
+0000004261 00000 n 
+0000004407 00000 n 
+0000008085 00000 n 
+0000008155 00000 n 
+0000008230 00000 n 
 trailer
 << /Size 10 /Root 1 0 R >>
 startxref
-8358
+8298
 %%EOF

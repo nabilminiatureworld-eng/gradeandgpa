@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 3851 >>
+<< /Length 3821 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -81,7 +81,7 @@ BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 308 Td (_________________________________
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (Notes: __________________________________) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
-BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve.) Tj ET
 BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues/new   |   gpaandgrade.com) Tj ET
 endstream
 endobj
@@ -89,7 +89,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 3962 >>
+<< /Length 3898 >>
 stream
 1 0.976 0.886 rg 0 0 612 792 re f
 0.855 0.729 0.427 RG 0.7 w
@@ -150,8 +150,8 @@ BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 528 Td (Late penalty: 10% of score turns 
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 506 Td (Extra credit counts in full here: 52/50 = 104%, worth 10.4 points at 10% weight.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 484 Td (Inside a category the weight is shared: 20% homework / 8 items = 2.5% each.) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 462 Td (Missing zero on a 10% assignment loses all 10 course points; 50% recovers 5.) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (Sources: Canvas assignment-group weighting guide; UChicago Canvas weighting) Tj ET
-BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (guide, accessed 17 Dec 2026. Teacher scale and policy decide official grades.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 440 Td (Source: Canvas assignment-group weighting guide, accessed 17 Dec 2026.) Tj ET
+BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 418 Td (Teacher scale and policy decide official grades.) Tj ET
 0.965 0.843 0.478 rg 44 369 26 4 re f
 BT /F2 12.5 Tf 0.145 0.039 0.369 rg 78 374 Td (YOUR NUMBERS:) Tj ET
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 352 Td (________________________________________) Tj ET
@@ -161,7 +161,7 @@ BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 286 Td (_________________________________
 BT /F1 10.5 Tf 0.165 0.039 0.369 rg 44 264 Td (Notes: __________________________________) Tj ET
 0.145 0.039 0.369 rg 0 0 612 54 re f
 0.965 0.843 0.478 rg 0 54 612 4 re f
-BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve - a human reads every message.) Tj ET
+BT /F2 11 Tf 0.965 0.843 0.478 rg 44 34 Td (Tell us what to improve.) Tj ET
 BT /F1 9.5 Tf 1 1 1 rg 44 18 Td (Feedback: github.com/nabilminiatureworld-eng/gradeandgpa/issues/new   |   gpaandgrade.com) Tj ET
 endstream
 endobj
@@ -181,13 +181,13 @@ xref
 0000000058 00000 n 
 0000000121 00000 n 
 0000000267 00000 n 
-0000004170 00000 n 
-0000004316 00000 n 
-0000008330 00000 n 
-0000008400 00000 n 
-0000008475 00000 n 
+0000004140 00000 n 
+0000004286 00000 n 
+0000008236 00000 n 
+0000008306 00000 n 
+0000008381 00000 n 
 trailer
 << /Size 10 /Root 1 0 R >>
 startxref
-8543
+8449
 %%EOF
