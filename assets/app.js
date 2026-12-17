@@ -553,7 +553,7 @@ if (typeof document !== 'undefined') {
         else {
           hl.push('Total weight entered: ' + fmt(hr.totalWeight,1) + '%');
           hr.contributions.forEach(function(c){ if(c.name) hl.push(c.name + ' adds ' + fmt(c.points,2) + ' points to your grade'); });
-          if (Math.abs(hr.totalWeight-100)>0.01) hl.push('Weights do not add to 100% yet, so this is your grade on entered work; remaining weight: ' + fmt(hr.remainingWeight,1) + '%');
+          if (hr.totalWeight>100.01) hl.push('Weights add up to more than 100%; check for a typo.'); else if (hr.totalWeight<99.99) hl.push('Weights do not add to 100% yet, so this is your grade on entered work; remaining weight: ' + fmt(hr.remainingWeight,1) + '%');
           if (hr.needed != null) hl.push(hr.needed>100 ? 'Target needs ' + fmt(hr.needed,1) + '% on remaining work, above 100%, not reachable without extra credit.' : hr.needed<=0 ? 'Target already secured even with 0% on remaining work.' : 'Average needed on remaining work for your target: <strong>' + fmt(hr.needed,1) + '%</strong>');
           if (hr.projected != null) hl.push('What-if projected final grade: <strong>' + fmt(hr.projected,1) + '% (' + letterFor(hr.projected) + ')</strong>');
           if (mode!=='points') hl.push('Letter entries use the midpoint of each band as an estimate; percents stay exact.');
@@ -565,7 +565,7 @@ if (typeof document !== 'undefined') {
         var r = weightedAverage(rows);
         if (!r) return resultBox(out, 'Enter grades and weights', []);
         var lines = ['Letter grade: <strong>' + letterFor(r.average) + '</strong>', 'Total weight entered: ' + fmt(r.totalWeight, 1) + '%'];
-        if (Math.abs(r.totalWeight - 100) > 0.01) lines.push('Weights do not add up to 100% yet, so this is the average of what you entered so far.');
+        if (r.totalWeight > 100.01) lines.push('Weights add up to more than 100%; check for a typo.'); else if (r.totalWeight < 99.99) lines.push('Weights do not add up to 100% yet, so this is the average of what you entered so far.');
         if (rows.some(function (x) { return isFinite(x.grade) && x.grade > 100; })) lines.push('A category grade above 100% was entered. That is right only for extra credit; if you typed points earned, enter the category percentage instead.');
         return resultBox(out, fmt(r.average) + '%', lines);
       }
@@ -608,7 +608,7 @@ if (typeof document !== 'undefined') {
           var pr = weightedAverage(prows);
           if (!pr) return resultBox(out, 'Enter category grades and weights', []);
           var pl = ['Letter grade: <strong>' + letterFor(pr.average) + '</strong>', 'Mode: category weighting (each category percentage rounded to a whole number first, as PowerSchool does), total weight entered ' + fmt(pr.totalWeight, 1) + '%'];
-          if (Math.abs(pr.totalWeight - 100) > 0.01) pl.push('Weights do not add up to 100% yet, so this is the average of what you entered so far.');
+          if (pr.totalWeight > 100.01) pl.push('Weights add up to more than 100%; check for a typo.'); else if (pr.totalWeight < 99.99) pl.push('Weights do not add up to 100% yet, so this is the average of what you entered so far.');
           if ($$('tr', tbody).some(function (tr) { var g1 = num($('.r-a', tr).value); return isFinite(g1) && g1 > 100; }))
             pl.push('A category grade above 100% was entered. That is right only for extra credit; if you typed points earned, switch to total points mode or enter the category percentage instead.');
           return resultBox(out, fmt(pr.average) + '%', pl);
