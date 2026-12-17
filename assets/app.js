@@ -1014,8 +1014,8 @@ if (typeof document !== 'undefined') {
         var r = zScoreCalc(v('x'), v('mean'), v('sd'));
         if (!r) return resultBox(out, 'Enter a score, mean and standard deviation', []);
         resultBox(out, 'z = ' + fmt(r.z, 3), [
-          'Percentile: ' + fmt(r.percentile, 2) + ' (about ' + fmt(r.percentile, 2) + '% of values fall below this score)',
-          'Area to the left: ' + fmt(r.areaLeft, 4) + ' · Area to the right: ' + fmt(r.areaRight, 4)]);
+          (r.percentile>99.99?'Percentile: > 99.99 (more than 99.99% of values fall below this score)':r.percentile<0.01?'Percentile: < 0.01 (fewer than 0.01% of values fall below this score)':'Percentile: ' + fmt(r.percentile, 2) + ' (about ' + fmt(r.percentile, 2) + '% of values fall below this score)'),
+          'Area to the left: ' + (r.areaLeft>0.9999?'> 0.9999':r.areaLeft<0.0001?'< 0.0001':fmt(r.areaLeft, 4)) + ' · Area to the right: ' + (r.areaRight>0.9999?'> 0.9999':r.areaRight<0.0001?'< 0.0001':fmt(r.areaRight, 4))]);
       },
       actScore: function () {
         var secs=[v('english'),v('math'),v('reading'),v('science')];
@@ -1055,7 +1055,7 @@ if (typeof document !== 'undefined') {
         var plain=used>=90?'A':used>=80?'B':used>=70?'C':used>=60?'D':'F';
         var idx=bands.indexOf(hit), next=idx>0?bands[idx-1]:null;
         var bandTxt = hit[1]==='F' ? 'below '+bands[idx-1][0]+'%' : (next ? hit[0]+' to below '+next[0]+'%' : hit[0]+'% and above');
-        resultBox(out, fmt(p,1)+'% = '+hit[1], ['GPA points: '+fmt(hit[2],2)+' · Band: '+bandTxt+' · Plain scale: '+plain+(next?(' · '+fmt(next[0]-used,1)+' points below the '+next[1]+' band'):'')+(s('rounding')==='wholeFirst'&&used!==p?(' · Rounded to '+fmt(used,0)+'% first; exact '+fmt(p,1)+'% without rounding is '+(bands.filter(function(b){return p>=b[0];})[0]||bands[bands.length-1])[1]):'')+(p>100?' · Above 100% is extra credit.':'')]);
+        resultBox(out, (Math.round(p*100)/100).toString()+'% = '+hit[1], ['GPA points: '+fmt(hit[2],2)+' · Band: '+bandTxt+' · Plain scale: '+plain+(next?(' · '+fmt(next[0]-used,1)+' points below the '+next[1]+' band'):'')+(s('rounding')==='wholeFirst'&&used!==p?(' · Rounded to '+fmt(used,0)+'% first; exact '+(Math.round(p*100)/100).toString()+'% without rounding is '+(bands.filter(function(b){return p>=b[0];})[0]||bands[bands.length-1])[1]):'')+(p>100?' · Above 100% is extra credit.':'')]);
       },
       gradeWeight: function () {
         var mode=s('mode'), cur=v('current'), score=v('score'), wt=v('weight'), target=v('target');
@@ -1067,7 +1067,7 @@ if (typeof document !== 'undefined') {
         if(!isFinite(cur)||!isFinite(score)||!isFinite(wt)||wt<0||wt>100) return resultBox(out,'Enter current grade, score and weight (0 to 100)',[]);
         if(mode==='neededWeight'){if(isFinite(target)&&target<=cur)return resultBox(out,'0% Weight Needed',['Already there: your current grade is at or above the target, so no positive weight is needed.']);
           if(score===cur)return resultBox(out,'Score equals current grade',['No weight changes the grade.']);
-          var nw=(target-cur)/(score-cur)*100;var verdict=nw<0?'Already there: no positive weight is needed.':(nw>100?'Not possible: that would need over 100% weight.':'Possible at that weight.');return resultBox(out,fmt(Math.max(0,nw),1)+'% Weight Needed',['To move from '+fmt(cur,1)+'% to '+fmt(target,1)+'% with a '+fmt(score,1)+'% score.',verdict]);}
+          if(score<=cur)return resultBox(out,'Not reachable',['A '+fmt(score,1)+'% score can only lower or hold an '+fmt(cur,1)+'% grade, so no weight on it reaches '+fmt(target,1)+'%.']);var nw=(target-cur)/(score-cur)*100;var verdict=nw>100?'Not possible: that would need over 100% weight.':'Possible at that weight.';return resultBox(out,fmt(Math.max(0,nw),1)+'% Weight Needed',['To move from '+fmt(cur,1)+'% to '+fmt(target,1)+'% with a '+fmt(score,1)+'% score.',verdict]);}
         if(mode==='neededScore'){if(wt<=0)return resultBox(out,'Weight must be above 0',[]);
           var ns=(target-cur*(1-wt/100))/(wt/100);var verdict2=ns<=0?'Already secured even with 0.':(ns>100?'Out of reach: needs over 100%.':'Reachable.');return resultBox(out,fmt(Math.max(0,ns),1)+'% Score Needed',['At '+fmt(wt,1)+'% weight to finish at '+fmt(target,1)+'%.',verdict2]);}
         var nw2=cur*(1-wt/100)+score*wt/100;
